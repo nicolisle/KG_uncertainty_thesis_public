@@ -1,0 +1,48 @@
+
+Loading: C:\Users\Nicol\OneDrive\Datalogi\10. Semester\Code\KG_uncertainty_thesis\Test framework\FINAL_relation_matchings_found\iKraph-OpenTargets\ikraph_drug_disease_opentargets_single_sentence_finalprob.json_enriched.json
+Total entries in file:  7,424
+Entries with mapping_success=True: 7,424
+Inferred phase: Phase 4_3_2  ->  44,831 approved OT pairs (ground truth)
+
+============================================================
+  1. Precision - Recall - F1
+============================================================
+  Total entries in file                      7424
+  Total mapped entries                       7424
+  Total OT positives (ground truth)          44831
+  True Positives  (in OT = True)             1475
+  False Positives (in OT = False)            5949
+  False Negatives (OT pairs missed)          43356
+  Precision                                  0.1987
+  Adjusted recall (accounting for unmapped entries) 0.0329
+  F1 Score                                   0.0565
+
+============================================================
+  2. Score & Probability Statistics
+============================================================
+  Metric                                      In OT   Not in OT
+  --------------------------------------------------------------
+  Count (n)                                    1475        5949
+  Mean of avg_final_certainty                0.8216      0.7937
+  Mean of max_final_certainty                0.9022      0.8604
+  Max  of max_final_certainty                0.9323      0.9317
+
+============================================================
+  3. Certainty Label Contingency Table
+============================================================
+                                       Certain          Probable          Doubtful             Total
+  --------------------------------------------------------------------------------------------------
+  In OpenTargets                61,733 (89.4%)      2,480 (3.6%)      4,805 (7.0%)            69,018
+  Not in OpenTargets            25,543 (78.1%)      2,562 (7.8%)     4,598 (14.1%)            32,703
+  --------------------------------------------------------------------------------------------------
+  Total                                 87,276             5,042             9,403           101,721
+
+============================================================
+  4. Factuality Label Contingency Table
+============================================================
+                                          Fact          Probable          Possible       Uncommitted             Total
+  --------------------------------------------------------------------------------------------------------------------
+  In OpenTargets                60,758 (88.0%)      5,145 (7.5%)      2,583 (3.7%)        532 (0.8%)            69,018
+  Not in OpenTargets            25,068 (76.7%)     3,974 (12.2%)      3,218 (9.8%)        443 (1.4%)            32,703
+  --------------------------------------------------------------------------------------------------------------------
+  Total                                 85,826             9,119             5,801               975           101,721

@@ -1,0 +1,3796 @@
+Best iKraph → Factuality matches  (271 entries)
+================================================================================
+Article    : 10024325
+iKraph     : Amlodipine  --[negative]-->  Heart Failure
+  key      : 363100.3053.0.12
+  types    : Chemical → Disease
+  prob     : 0.5746
+  all_factuality_equal : True  (uniform label: Fact)
+Factuality : E7 [USES]
+  subject  : T54 "oral       amlodipine administration" [TherapeuticOrPreventiveProcedure]
+  object   : T53 "amlodipine" [OrganicChemical]
+  Amlodipine matched : T53 "amlodipine" [OrganicChemical]
+  Heart Failure matched  : no match
+  label    : Fact
+  match    : partial  |  score=0.500  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10037184
+iKraph     : Emodin  --[negative]-->  tyrosine kinase
+  key      : 1530950.15489.0.12
+  types    : Chemical → Gene
+  prob     : 0.8182
+  all_factuality_equal : False
+Factuality : E1 [ISA]
+  subject  : T2 "emodin" [BiologicallyActiveSubstance]
+  object   : T1 "Tyrosine kinase inhibitor" [PharmacologicSubstance]
+  Emodin matched : T2 "emodin" [BiologicallyActiveSubstance]
+  tyrosine kinase matched  : T1 "Tyrosine kinase inhibitor" [PharmacologicSubstance]
+  label    : Fact
+  match    : full  |  score=0.875  |  dir_ok=True
+--------------------------------------------------------------------------------
+Article    : 10048507
+iKraph     : Metformin  --[negative]-->  Type 2 Diabetes
+  key      : 320982.2899.0.12
+  types    : Chemical → Disease
+  prob     : 0.5746
+  all_factuality_equal : False
+Factuality : E4 [TREATS]
+  subject  : T29 "metformin" [OrganicChemical]
+  object   : T22 "type 2 diabetes" [DiseaseOrSyndrome]
+  Metformin matched : T29 "metformin" [OrganicChemical]
+  Type 2 Diabetes matched  : T22 "type 2 diabetes" [DiseaseOrSyndrome]
+  label    : Fact
+  match    : full  |  score=1.200  |  dir_ok=True
+--------------------------------------------------------------------------------
+Article    : 10048507
+iKraph     : insulin  --[negative]-->  Type 2 Diabetes
+  key      : 2899.1306.0.21
+  types    : Gene → Disease
+  prob     : 0.4407
+  all_factuality_equal : False
+Factuality : E1 [TREATS]
+  subject  : T4 "drugs" [PharmacologicSubstance]
+  object   : T5 "type 2 diabetes" [DiseaseOrSyndrome]
+  insulin matched : no match
+  Type 2 Diabetes matched  : T5 "type 2 diabetes" [DiseaseOrSyndrome]
+  label    : Fact
+  match    : partial  |  score=0.700  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10048507
+iKraph     : Metformin  --[positive]-->  Hypoglycemia
+  key      : 320982.41323.2.12
+  types    : Chemical → Disease
+  prob     : 0.7846
+  all_factuality_equal : False
+Factuality : E2 [CAUSES]
+  subject  : T14 "glibenclamide" [OrganicChemical]
+  object   : T15 "hypoglycaemia" [DiseaseOrSyndrome]
+  Metformin matched : no match
+  Hypoglycemia matched  : T15 "hypoglycaemia" [DiseaseOrSyndrome]
+  label    : Probable
+  match    : partial  |  score=0.700  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10064571
+iKraph     : 4-OHA  --[negative]-->  aromatase
+  key      : 190626.139583.0.12
+  types    : Chemical → Gene
+  prob     : 0.8182
+  all_factuality_equal : False
+Factuality : E18 [INHIBITS]
+  subject  : T106 "4-OH" [ElementIonOrIsotope]
+  object   : T109 "CYP3A" [AminoAcidPeptideOrProtein]
+  4-OHA matched : T106 "4-OH" [ElementIonOrIsotope]
+  aromatase matched  : no match
+  label    : Probable
+  match    : partial  |  score=0.644  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10069357
+iKraph     : Metformin  --[negative]-->  Type 2 Diabetes
+  key      : 320982.2899.0.12
+  types    : Chemical → Disease
+  prob     : 0.4407
+  all_factuality_equal : False
+Factuality : E19 [TREATS]
+  subject  : T67 "beta-adrenergic blockers" [PharmacologicSubstance]
+  object   : T71 "type 2 diabetes" [DiseaseOrSyndrome]
+  Metformin matched : no match
+  Type 2 Diabetes matched  : T71 "type 2 diabetes" [DiseaseOrSyndrome]
+  label    : Uncommitted
+  match    : partial  |  score=0.700  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10069357
+iKraph     : Metformin  --[negative]-->  Dyslipidemia
+  key      : 320982.133348.0.12
+  types    : Chemical → Disease
+  prob     : 0.7308
+  all_factuality_equal : False
+Factuality : E7 [COEXISTS_WITH]
+  subject  : T17 "dyslipidemia" [DiseaseOrSyndrome]
+  object   : T15 "hyperinsulinemia" [DiseaseOrSyndrome]
+  Metformin matched : no match
+  Dyslipidemia matched  : T17 "dyslipidemia" [DiseaseOrSyndrome]
+  label    : Fact
+  match    : partial  |  score=0.500  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10069357
+iKraph     : Metformin  --[negative]-->  Hypertension
+  key      : 320982.3108.0.12
+  types    : Chemical → Disease
+  prob     : 0.7308
+  all_factuality_equal : False
+Factuality : E3 [COEXISTS_WITH]
+  subject  : T16 "hypertension" [DiseaseOrSyndrome]
+  object   : T15 "hyperinsulinemia" [DiseaseOrSyndrome]
+  Metformin matched : no match
+  Hypertension matched  : T16 "hypertension" [DiseaseOrSyndrome]
+  label    : Fact
+  match    : partial  |  score=0.500  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10069876
+iKraph     : Salbutamol  --[negative]-->  Asthma
+  key      : 2384.12082.0.12
+  types    : Chemical → Disease
+  prob     : 0.8182
+  all_factuality_equal : True  (uniform label: Fact)
+Factuality : E9 [PROCESS_OF]
+  subject  : T129 "asthma" [DiseaseOrSyndrome]
+  object   : T128 "patients" [PatientOrDisabledGroup]
+  Salbutamol matched : no match
+  Asthma matched  : T129 "asthma" [DiseaseOrSyndrome]
+  label    : Fact
+  match    : partial  |  score=0.500  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10079776
+iKraph     : t-PA  --[negative]-->  Infarct
+  key      : 6225.6768.0.21
+  types    : Gene → Disease
+  prob     : 0.7308
+  all_factuality_equal : False
+Factuality : E21 [TREATS]
+  subject  : T123 "t-PA" [AminoAcidPeptideOrProtein]
+  object   : T124 "patients" [PatientOrDisabledGroup]
+  t-PA matched : T123 "t-PA" [AminoAcidPeptideOrProtein]
+  Infarct matched  : no match
+  label    : Fact
+  match    : partial  |  score=0.700  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10082500
+iKraph     : ACE  --[negative]-->  Hypertension
+  key      : 3108.4252.0.21
+  types    : Gene → Disease
+  prob     : 0.8560
+  all_factuality_equal : False
+Factuality : E4 [TREATS]
+  subject  : T14 "ACE inhibitors" [PharmacologicSubstance]
+  object   : T16 "hypertension" [DiseaseOrSyndrome]
+  ACE matched : no match
+  Hypertension matched  : T16 "hypertension" [DiseaseOrSyndrome]
+  label    : Uncommitted
+  match    : partial  |  score=0.700  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10082500
+iKraph     : Quinapril  --[negative]-->  ACE
+  key      : 440924.4252.0.12
+  types    : Chemical → Gene
+  prob     : 0.7308
+  all_factuality_equal : False
+Factuality : E14 [ISA]
+  subject  : T117 "quinapril" [OrganicChemical]
+  object   : T120 "antihypertensive drugs" [PharmacologicSubstance]
+  Quinapril matched : T117 "quinapril" [OrganicChemical]
+  ACE matched  : no match
+  label    : Fact
+  match    : partial  |  score=0.500  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10082500
+iKraph     : Quinapril  --[negative]-->  albumin
+  key      : 440924.261.0.12
+  types    : Chemical → Gene
+  prob     : 0.4245
+  all_factuality_equal : False
+Factuality : E14 [ISA]
+  subject  : T117 "quinapril" [OrganicChemical]
+  object   : T120 "antihypertensive drugs" [PharmacologicSubstance]
+  Quinapril matched : T117 "quinapril" [OrganicChemical]
+  albumin matched  : no match
+  label    : Fact
+  match    : partial  |  score=0.500  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10087017
+iKraph     : ACE  --[negative]-->  Heart Failure
+  key      : 3053.4252.0.21
+  types    : Gene → Disease
+  prob     : 0.8560
+  all_factuality_equal : False
+Factuality : E6 [TREATS]
+  subject  : T18 "therapy" [TherapeuticOrPreventiveProcedure]
+  object   : T20 "cardiac       failure" [DiseaseOrSyndrome]
+  ACE matched : no match
+  Heart Failure matched  : T20 "cardiac       failure" [DiseaseOrSyndrome]
+  label    : Probable
+  match    : partial  |  score=0.700  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10087017
+iKraph     : Perindopril  --[negative]-->  ACE
+  key      : 2720427.4252.0.12
+  types    : Chemical → Gene
+  prob     : 0.7308
+  all_factuality_equal : False
+Factuality : E30 [PREVENTS]
+  subject  : T84 "perindopril" [OrganicChemical]
+  object   : T86 "cardiac hypertrophy" [PathologicFunction]
+  Perindopril matched : T84 "perindopril" [OrganicChemical]
+  ACE matched  : no match
+  label    : Counterfact
+  match    : partial  |  score=0.700  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10087017
+iKraph     : Ecadotril  --[negative]-->  CD10
+  key      : 583671.93174.0.12
+  types    : Chemical → Gene
+  prob     : 0.7308
+  all_factuality_equal : False
+Factuality : E29 [PREVENTS]
+  subject  : T85 "ecadotril" [AminoAcidPeptideOrProtein]
+  object   : T86 "cardiac hypertrophy" [PathologicFunction]
+  Ecadotril matched : T85 "ecadotril" [AminoAcidPeptideOrProtein]
+  CD10 matched  : no match
+  label    : Counterfact
+  match    : partial  |  score=0.700  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10087189
+iKraph     : Calcium  --[positive]-->  CD40L
+  key      : 21341.433678.2.12
+  types    : Chemical → Gene
+  prob     : 0.6872
+  all_factuality_equal : False
+Factuality : E7 [STIMULATES]
+  subject  : T44 "calcium ionophore" [IndicatorReagentOrDiagnosticAid]
+  object   : T49 "CD40L" [AminoAcidPeptideOrProtein]
+  Calcium matched : no match
+  CD40L matched  : T49 "CD40L" [AminoAcidPeptideOrProtein]
+  label    : Fact
+  match    : partial  |  score=0.700  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10087189
+iKraph     : cAMP  --[positive]-->  CD40L
+  key      : 334.433678.2.12
+  types    : Chemical → Gene
+  prob     : 0.8182
+  all_factuality_equal : False
+Factuality : E7 [STIMULATES]
+  subject  : T44 "calcium ionophore" [IndicatorReagentOrDiagnosticAid]
+  object   : T49 "CD40L" [AminoAcidPeptideOrProtein]
+  cAMP matched : no match
+  CD40L matched  : T49 "CD40L" [AminoAcidPeptideOrProtein]
+  label    : Fact
+  match    : partial  |  score=0.700  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10088773
+iKraph     : IL-1ra  --[negative]-->  RA
+  key      : 6124.409627.0.21
+  types    : Gene → Disease
+  prob     : 0.8182
+  all_factuality_equal : False
+Factuality : E24 [TREATS]
+  subject  : T139 "IL-1Ra" [AminoAcidPeptideOrProtein]
+  object   : T137 "RA" [DiseaseOrSyndrome]
+  IL-1ra matched : T139 "IL-1Ra" [AminoAcidPeptideOrProtein]
+  RA matched  : T137 "RA" [DiseaseOrSyndrome]
+  label    : Fact
+  match    : full  |  score=1.200  |  dir_ok=True
+--------------------------------------------------------------------------------
+Article    : 10088773
+iKraph     : IL-1ra  --[negative]-->  Joint Swelling
+  key      : 53449.409627.0.21
+  types    : Gene → Disease
+  prob     : 0.5746
+  all_factuality_equal : False
+Factuality : E9 [AFFECTS]
+  subject  : T60 "IL-1Ra" [AminoAcidPeptideOrProtein]
+  object   : T61 "joint swelling" [SignOrSymptom]
+  IL-1ra matched : T60 "IL-1Ra" [AminoAcidPeptideOrProtein]
+  Joint Swelling matched  : T61 "joint swelling" [SignOrSymptom]
+  label    : Fact
+  match    : full  |  score=1.000  |  dir_ok=True
+--------------------------------------------------------------------------------
+Article    : 10090345
+iKraph     : Endotoxin  --[positive]-->  iNOS
+  key      : 2312.9428.2.12
+  types    : Chemical → Gene
+  prob     : 0.8182
+  all_factuality_equal : False
+Factuality : E10 [CONVERTS_TO]
+  subject  : T124 "iNOS" [AminoAcidPeptideOrProtein]
+  object   : T123 "NO" [BiologicallyActiveSubstance]
+  Endotoxin matched : no match
+  iNOS matched  : T124 "iNOS" [AminoAcidPeptideOrProtein]
+  label    : Fact
+  match    : partial  |  score=0.700  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10090348
+iKraph     : ACE  --[negative]-->  Hypertension
+  key      : 3108.4252.0.21
+  types    : Gene → Disease
+  prob     : 0.8560
+  all_factuality_equal : False
+Factuality : E10 [TREATS]
+  subject  : T24 "enalapril" [AminoAcidPeptideOrProtein]
+  object   : T31 "hypertension" [DiseaseOrSyndrome]
+  ACE matched : no match
+  Hypertension matched  : T31 "hypertension" [DiseaseOrSyndrome]
+  label    : Fact
+  match    : partial  |  score=0.700  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10090348
+iKraph     : Enalapril  --[negative]-->  ACE
+  key      : 547752.4252.0.12
+  types    : Chemical → Gene
+  prob     : 0.7308
+  all_factuality_equal : False
+Factuality : E1 [TREATS]
+  subject  : T3 "enalapril" [AminoAcidPeptideOrProtein]
+  object   : T5 "patients" [PatientOrDisabledGroup]
+  Enalapril matched : T3 "enalapril" [AminoAcidPeptideOrProtein]
+  ACE matched  : no match
+  label    : Fact
+  match    : partial  |  score=0.700  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10090351
+iKraph     : converting enzyme  --[negative]-->  Heart Failure
+  key      : 3053.40589.0.21
+  types    : Gene → Disease
+  prob     : 0.8560
+  all_factuality_equal : False
+Factuality : E5 [TREATS]
+  subject  : T14 "Angiotensin converting enzyme inhibitors" [PharmacologicSubstance]
+  object   : T16 "heart failure" [DiseaseOrSyndrome]
+  converting enzyme matched : no match
+  Heart Failure matched  : T16 "heart failure" [DiseaseOrSyndrome]
+  label    : Fact
+  match    : partial  |  score=0.700  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10090351
+iKraph     : Angiotensin-Converting Enzyme Inhibitors  --[negative]-->  converting enzyme
+  key      : 37463.40589.0.12
+  types    : Chemical → Gene
+  prob     : 0.7308
+  all_factuality_equal : False
+Factuality : E6 [TREATS]
+  subject  : T14 "Angiotensin converting enzyme inhibitors" [PharmacologicSubstance]
+  object   : T18 "microalbuminuria" [DiseaseOrSyndrome]
+  Angiotensin-Converting Enzyme Inhibitors matched : T14 "Angiotensin converting enzyme inhibitors" [PharmacologicSubstance]
+  converting enzyme matched  : no match
+  label    : Fact
+  match    : partial  |  score=0.700  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10090351
+iKraph     : Fosinopril  --[negative]-->  VCAM-1
+  key      : 5899561.433181.0.12
+  types    : Chemical → Gene
+  prob     : 0.7308
+  all_factuality_equal : False
+Factuality : E22 [DISRUPTS]
+  subject  : T119 "VCAM-1" [AminoAcidPeptideOrProtein]
+  object   : T122 "microalbuminuria" [DiseaseOrSyndrome]
+  Fosinopril matched : no match
+  VCAM-1 matched  : T119 "VCAM-1" [AminoAcidPeptideOrProtein]
+  label    : Uncommitted
+  match    : partial  |  score=0.700  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10092983
+iKraph     : Beta-Blockers  --[negative]-->  ET-1
+  key      : 6947.408703.0.12
+  types    : Chemical → Gene
+  prob     : 0.5746
+  all_factuality_equal : True  (uniform label: Fact)
+Factuality : E14 [TREATS]
+  subject  : T95 "beta-blockers" [PharmacologicSubstance]
+  object   : T98 "heart       failure" [DiseaseOrSyndrome]
+  Beta-Blockers matched : T95 "beta-blockers" [PharmacologicSubstance]
+  ET-1 matched  : no match
+  label    : Fact
+  match    : partial  |  score=0.700  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10092983
+iKraph     : Propranolol  --[negative]-->  ET-1
+  key      : 18447.408703.0.12
+  types    : Chemical → Gene
+  prob     : 0.8182
+  all_factuality_equal : True  (uniform label: Fact)
+Factuality : E4 [ISA]
+  subject  : T42 "propranolol" [OrganicChemical]
+  object   : T41 "beta-blocker" [PharmacologicSubstance]
+  Propranolol matched : T42 "propranolol" [OrganicChemical]
+  ET-1 matched  : no match
+  label    : Fact
+  match    : partial  |  score=0.500  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10092983
+iKraph     : Metoprolol  --[negative]-->  ET-1
+  key      : 159076.408703.0.12
+  types    : Chemical → Gene
+  prob     : 0.8182
+  all_factuality_equal : True  (uniform label: Fact)
+Factuality : E5 [ISA]
+  subject  : T44 "metoprolol" [OrganicChemical]
+  object   : T43 "beta 1-blocker" [PharmacologicSubstance]
+  Metoprolol matched : T44 "metoprolol" [OrganicChemical]
+  ET-1 matched  : no match
+  label    : Fact
+  match    : partial  |  score=0.500  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10092983
+iKraph     : Celiprolol  --[negative]-->  ET-1
+  key      : 780545.408703.0.12
+  types    : Chemical → Gene
+  prob     : 0.8182
+  all_factuality_equal : True  (uniform label: Fact)
+Factuality : E5 [ISA]
+  subject  : T44 "metoprolol" [OrganicChemical]
+  object   : T43 "beta 1-blocker" [PharmacologicSubstance]
+  Celiprolol matched : T44 "metoprolol" [OrganicChemical]
+  ET-1 matched  : no match
+  label    : Fact
+  match    : partial  |  score=0.350  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10097243
+iKraph     : ACE  --[negative]-->  Congestive Heart Failure
+  key      : 4266.4252.0.21
+  types    : Gene → Disease
+  prob     : 0.8560
+  all_factuality_equal : True  (uniform label: Fact)
+Factuality : E11 [TREATS]
+  subject  : T60 "ACE inhibitors" [PharmacologicSubstance]
+  object   : T59 "heart failure" [DiseaseOrSyndrome]
+  ACE matched : no match
+  Congestive Heart Failure matched  : T59 "heart failure" [DiseaseOrSyndrome]
+  label    : Fact
+  match    : partial  |  score=0.551  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10097243
+iKraph     : ACE  --[negative]-->  Heart Failure
+  key      : 3053.4252.0.21
+  types    : Gene → Disease
+  prob     : 0.8560
+  all_factuality_equal : True  (uniform label: Fact)
+Factuality : E11 [TREATS]
+  subject  : T60 "ACE inhibitors" [PharmacologicSubstance]
+  object   : T59 "heart failure" [DiseaseOrSyndrome]
+  ACE matched : no match
+  Heart Failure matched  : T59 "heart failure" [DiseaseOrSyndrome]
+  label    : Fact
+  match    : partial  |  score=0.700  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10097243
+iKraph     : ACE  --[negative]-->  Left Ventricular Dysfunction
+  key      : 3781.4252.0.21
+  types    : Gene → Disease
+  prob     : 0.8560
+  all_factuality_equal : True  (uniform label: Fact)
+Factuality : E8 [PROCESS_OF]
+  subject  : T50 "LV       dysfunction" [PathologicFunction]
+  object   : T49 "patients" [PatientOrDisabledGroup]
+  ACE matched : no match
+  Left Ventricular Dysfunction matched  : T50 "LV       dysfunction" [PathologicFunction]
+  label    : Fact
+  match    : partial  |  score=0.500  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10097243
+iKraph     : ACE  --[negative]-->  Infarct
+  key      : 6225.4252.0.21
+  types    : Gene → Disease
+  prob     : 0.8560
+  all_factuality_equal : True  (uniform label: Fact)
+Factuality : E12 [PROCESS_OF]
+  subject  : T63 "infarctions" [PathologicFunction]
+  object   : T57 "Patients" [PatientOrDisabledGroup]
+  ACE matched : no match
+  Infarct matched  : T63 "infarctions" [PathologicFunction]
+  label    : Fact
+  match    : partial  |  score=0.500  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10098848
+iKraph     : Amlodipine  --[negative]-->  Stroke
+  key      : 363100.42268.0.12
+  types    : Chemical → Disease
+  prob     : 0.7308
+  all_factuality_equal : False
+Factuality : E18 [TREATS]
+  subject  : T119 "amlodipine" [OrganicChemical]
+  object   : T129 "cerebrovascular       stroke" [DiseaseOrSyndrome]
+  Amlodipine matched : T119 "amlodipine" [OrganicChemical]
+  Stroke matched  : T129 "cerebrovascular       stroke" [DiseaseOrSyndrome]
+  label    : Probable
+  match    : full  |  score=1.200  |  dir_ok=True
+--------------------------------------------------------------------------------
+Article    : 10098848
+iKraph     : Amlodipine  --[negative]-->  Neurodegeneration
+  key      : 363100.12114.0.12
+  types    : Chemical → Disease
+  prob     : 0.7308
+  all_factuality_equal : False
+Factuality : E19 [TREATS]
+  subject  : T119 "amlodipine" [OrganicChemical]
+  object   : T130 "neurodegenerative diseases" [DiseaseOrSyndrome]
+  Amlodipine matched : T119 "amlodipine" [OrganicChemical]
+  Neurodegeneration matched  : T130 "neurodegenerative diseases" [DiseaseOrSyndrome]
+  label    : Probable
+  match    : full  |  score=1.200  |  dir_ok=True
+--------------------------------------------------------------------------------
+Article    : 10098848
+iKraph     : Amlodipine  --[negative]-->  -sensitive Ca2+ channels
+  key      : 363100.487449.0.12
+  types    : Chemical → Gene
+  prob     : 0.7308
+  all_factuality_equal : False
+Factuality : E18 [TREATS]
+  subject  : T119 "amlodipine" [OrganicChemical]
+  object   : T129 "cerebrovascular       stroke" [DiseaseOrSyndrome]
+  Amlodipine matched : T119 "amlodipine" [OrganicChemical]
+  -sensitive Ca2+ channels matched  : no match
+  label    : Probable
+  match    : partial  |  score=0.700  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10098943
+iKraph     : Estrogen  --[negative]-->  AD
+  key      : 2508.3651.0.12
+  types    : Chemical → Disease
+  prob     : 0.5746
+  all_factuality_equal : True  (uniform label: Fact)
+Factuality : E6 [TREATS]
+  subject  : T15 "estrogen" [Hormone]
+  object   : T18 "Alzheimer's disease" [DiseaseOrSyndrome]
+  Estrogen matched : T15 "estrogen" [Hormone]
+  AD matched  : T18 "Alzheimer's disease" [DiseaseOrSyndrome]
+  label    : Fact
+  match    : full  |  score=1.200  |  dir_ok=True
+--------------------------------------------------------------------------------
+Article    : 10160096
+iKraph     : ACE  --[negative]-->  Heart Failure
+  key      : 3053.4252.0.21
+  types    : Gene → Disease
+  prob     : 0.5746
+  all_factuality_equal : False
+Factuality : E4 [PREVENTS]
+  subject  : T37 "ACE inhibitors" [PharmacologicSubstance]
+  object   : T39 "heart        failure" [DiseaseOrSyndrome]
+  ACE matched : no match
+  Heart Failure matched  : T39 "heart        failure" [DiseaseOrSyndrome]
+  label    : Fact
+  match    : partial  |  score=0.700  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10168173
+iKraph     : Metformin  --[negative]-->  Diabetes
+  key      : 320982.820.0.12
+  types    : Chemical → Disease
+  prob     : 0.4245
+  all_factuality_equal : True  (uniform label: Fact)
+Factuality : E11 [TREATS]
+  subject  : T52 "metformin" [OrganicChemical]
+  object   : T58 "Type II DM" [DiseaseOrSyndrome]
+  Metformin matched : T52 "metformin" [OrganicChemical]
+  Diabetes matched  : no match
+  label    : Fact
+  match    : partial  |  score=0.700  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10168173
+iKraph     : Metformin  --[negative]-->  Type 2 Diabetes
+  key      : 320982.2899.0.12
+  types    : Chemical → Disease
+  prob     : 0.7308
+  all_factuality_equal : True  (uniform label: Fact)
+Factuality : E11 [TREATS]
+  subject  : T52 "metformin" [OrganicChemical]
+  object   : T58 "Type II DM" [DiseaseOrSyndrome]
+  Metformin matched : T52 "metformin" [OrganicChemical]
+  Type 2 Diabetes matched  : no match
+  label    : Fact
+  match    : partial  |  score=0.700  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10193691
+iKraph     : Troglitazone  --[positive]-->  insulin
+  key      : 590809.1306.2.12
+  types    : Chemical → Gene
+  prob     : 0.5746
+  all_factuality_equal : True  (uniform label: Fact)
+Factuality : E9 [LOCATION_OF]
+  subject  : T38 "serum" [BodySubstance]
+  object   : T39 "insulin" [AminoAcidPeptideOrProtein]
+  Troglitazone matched : no match
+  insulin matched  : T39 "insulin" [AminoAcidPeptideOrProtein]
+  label    : Fact
+  match    : partial  |  score=0.500  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10193871
+iKraph     : L-Arginine  --[positive]-->  GH
+  key      : 3303.2525.2.12
+  types    : Chemical → Gene
+  prob     : 0.4245
+  all_factuality_equal : False
+Factuality : E18 [USES]
+  subject  : T191 "treatment" [TherapeuticOrPreventiveProcedure]
+  object   : T192 "GH" [AminoAcidPeptideOrProtein]
+  L-Arginine matched : no match
+  GH matched  : T192 "GH" [AminoAcidPeptideOrProtein]
+  label    : Fact
+  match    : partial  |  score=0.500  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10193871
+iKraph     : Clonidine  --[positive]-->  GH
+  key      : 527513.2525.2.12
+  types    : Chemical → Gene
+  prob     : 0.5746
+  all_factuality_equal : False
+Factuality : E18 [USES]
+  subject  : T191 "treatment" [TherapeuticOrPreventiveProcedure]
+  object   : T192 "GH" [AminoAcidPeptideOrProtein]
+  Clonidine matched : no match
+  GH matched  : T192 "GH" [AminoAcidPeptideOrProtein]
+  label    : Fact
+  match    : partial  |  score=0.500  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10193871
+iKraph     : Levodopa  --[positive]-->  GH
+  key      : 21312.2525.2.12
+  types    : Chemical → Gene
+  prob     : 0.5025
+  all_factuality_equal : False
+Factuality : E18 [USES]
+  subject  : T191 "treatment" [TherapeuticOrPreventiveProcedure]
+  object   : T192 "GH" [AminoAcidPeptideOrProtein]
+  Levodopa matched : no match
+  GH matched  : T192 "GH" [AminoAcidPeptideOrProtein]
+  label    : Fact
+  match    : partial  |  score=0.500  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10193871
+iKraph     : Glucose  --[negative]-->  GH
+  key      : 5616.2525.0.12
+  types    : Chemical → Gene
+  prob     : 0.5746
+  all_factuality_equal : False
+Factuality : E20 [TREATS]
+  subject  : T203 "GH" [AminoAcidPeptideOrProtein]
+  object   : T207 "obesity" [DiseaseOrSyndrome]
+  Glucose matched : no match
+  GH matched  : T203 "GH" [AminoAcidPeptideOrProtein]
+  label    : Possible
+  match    : partial  |  score=0.700  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10193871
+iKraph     : Free Fatty Acids  --[negative]-->  GH
+  key      : 219.2525.0.12
+  types    : Chemical → Gene
+  prob     : 0.7308
+  all_factuality_equal : False
+Factuality : E20 [TREATS]
+  subject  : T203 "GH" [AminoAcidPeptideOrProtein]
+  object   : T207 "obesity" [DiseaseOrSyndrome]
+  Free Fatty Acids matched : no match
+  GH matched  : T203 "GH" [AminoAcidPeptideOrProtein]
+  label    : Possible
+  match    : partial  |  score=0.700  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10199154
+iKraph     : insulin  --[negative]-->  Diabetic Complications
+  key      : 44458.1306.0.21
+  types    : Gene → Disease
+  prob     : 0.7222
+  all_factuality_equal : True  (uniform label: Fact)
+Factuality : E1 [PROCESS_OF]
+  subject  : T12 "diabetic microvascular complications" [DiseaseOrSyndrome]
+  object   : T13 "patients" [PatientOrDisabledGroup]
+  insulin matched : no match
+  Diabetic Complications matched  : T12 "diabetic microvascular complications" [DiseaseOrSyndrome]
+  label    : Fact
+  match    : partial  |  score=0.379  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10206434
+iKraph     : TNF-α  --[positive]-->  Hyperandrogenism
+  key      : 89696.50375.2.21
+  types    : Gene → Disease
+  prob     : 0.8360
+  all_factuality_equal : False
+Factuality : E59 [PROCESS_OF]
+  subject  : T194 "hyperandrogenism" [DiseaseOrSyndrome]
+  object   : T196 "women" [PopulationGroup]
+  TNF-α matched : no match
+  Hyperandrogenism matched  : T194 "hyperandrogenism" [DiseaseOrSyndrome]
+  label    : Fact
+  match    : partial  |  score=0.500  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10227583
+iKraph     : Pramipexole  --[negative]-->  PD
+  key      : 493519.8518.0.12
+  types    : Chemical → Disease
+  prob     : 0.8182
+  all_factuality_equal : False
+Factuality : E3 [TREATS]
+  subject  : T7 "Pramipexole" [OrganicChemical]
+  object   : T12 "Parkinson's disease" [DiseaseOrSyndrome]
+  Pramipexole matched : T7 "Pramipexole" [OrganicChemical]
+  PD matched  : T12 "Parkinson's disease" [DiseaseOrSyndrome]
+  label    : Fact
+  match    : full  |  score=1.200  |  dir_ok=True
+--------------------------------------------------------------------------------
+Article    : 10230731
+iKraph     : Glucocorticoid  --[positive]-->  Sp1
+  key      : 3087.17409.2.12
+  types    : Chemical → Gene
+  prob     : 0.7846
+  all_factuality_equal : False
+Factuality : E10 [STIMULATES]
+  subject  : T46 "glucocorticoids" [Hormone]
+  object   : T49 "surfactant" [BiologicallyActiveSubstance]
+  Glucocorticoid matched : T46 "glucocorticoids" [Hormone]
+  Sp1 matched  : no match
+  label    : Fact
+  match    : partial  |  score=0.700  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10230731
+iKraph     : GR  --[negative]-->  Inflammatory
+  key      : 1540.4545.0.21
+  types    : Gene → Disease
+  prob     : 0.8560
+  all_factuality_equal : False
+Factuality : E9 [INHIBITS]
+  subject  : T28 "glucocorticoid receptors" [AminoAcidPeptideOrProtein]
+  object   : T36 "mRNA" [BiologicallyActiveSubstance]
+  GR matched : T28 "glucocorticoid receptors" [AminoAcidPeptideOrProtein]
+  Inflammatory matched  : no match
+  label    : Fact
+  match    : partial  |  score=0.700  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10231062
+iKraph     : Troglitazone  --[negative]-->  insulin
+  key      : 590809.1306.0.12
+  types    : Chemical → Gene
+  prob     : 0.2000
+  all_factuality_equal : True  (uniform label: Fact)
+Factuality : E9 [TREATS]
+  subject  : T18 "troglitazone" [OrganicChemical]
+  object   : T23 "woman" [PopulationGroup]
+  Troglitazone matched : T18 "troglitazone" [OrganicChemical]
+  insulin matched  : no match
+  label    : Fact
+  match    : partial  |  score=0.700  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10329704
+iKraph     : Aldehydes  --[positive]-->  AD
+  key      : 71353.3651.2.12
+  types    : Chemical → Disease
+  prob     : 0.7846
+  all_factuality_equal : False
+Factuality : E9 [PREDISPOSES]
+  subject  : T75 "aldehydes" [OrganicChemical]
+  object   : T82 "Alzheimer's disease" [DiseaseOrSyndrome]
+  Aldehydes matched : T75 "aldehydes" [OrganicChemical]
+  AD matched  : T82 "Alzheimer's disease" [DiseaseOrSyndrome]
+  label    : Possible
+  match    : full  |  score=1.200  |  dir_ok=True
+--------------------------------------------------------------------------------
+Article    : 10334315
+iKraph     : Glucocorticoid  --[positive]-->  NPY
+  key      : 3087.408540.2.12
+  types    : Chemical → Gene
+  prob     : 0.7846
+  all_factuality_equal : False
+Factuality : E18 [CAUSES]
+  subject  : T111 "glucocorticoids" [Hormone]
+  object   : T113 "syndrome" [DiseaseOrSyndrome]
+  Glucocorticoid matched : T111 "glucocorticoids" [Hormone]
+  NPY matched  : no match
+  label    : Probable
+  match    : partial  |  score=0.700  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10334315
+iKraph     : Glucocorticoid  --[negative]-->  CRH
+  key      : 3087.8364.0.12
+  types    : Chemical → Gene
+  prob     : 0.7308
+  all_factuality_equal : False
+Factuality : E11 [INTERACTS_WITH]
+  subject  : T54 "corticotropin-releasing hormone" [AminoAcidPeptideOrProtein]
+  object   : T45 "glucocorticoids" [Hormone]
+  Glucocorticoid matched : T45 "glucocorticoids" [Hormone]
+  CRH matched  : T54 "corticotropin-releasing hormone" [AminoAcidPeptideOrProtein]
+  label    : Fact
+  match    : reversed  |  score=1.000  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10334315
+iKraph     : Glucocorticoid  --[negative]-->  UCP1
+  key      : 3087.111107.0.12
+  types    : Chemical → Gene
+  prob     : 0.7308
+  all_factuality_equal : False
+Factuality : E11 [INTERACTS_WITH]
+  subject  : T54 "corticotropin-releasing hormone" [AminoAcidPeptideOrProtein]
+  object   : T45 "glucocorticoids" [Hormone]
+  Glucocorticoid matched : T45 "glucocorticoids" [Hormone]
+  UCP1 matched  : no match
+  label    : Fact
+  match    : partial  |  score=0.500  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10334668
+iKraph     : ACE  --[negative]-->  Hypertension
+  key      : 3108.4252.0.21
+  types    : Gene → Disease
+  prob     : 0.8560
+  all_factuality_equal : False
+Factuality : E23 [TREATS]
+  subject  : T123 "angiotensin-converting enzyme (ACE) inhibitors" [PharmacologicSubstance]
+  object   : T126 "hypertension" [DiseaseOrSyndrome]
+  ACE matched : no match
+  Hypertension matched  : T126 "hypertension" [DiseaseOrSyndrome]
+  label    : Fact
+  match    : partial  |  score=0.700  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10334668
+iKraph     : ACE  --[negative]-->  Heart Failure
+  key      : 3053.4252.0.21
+  types    : Gene → Disease
+  prob     : 0.8560
+  all_factuality_equal : False
+Factuality : E22 [TREATS]
+  subject  : T128 "ACE inhibitor" [PharmacologicSubstance]
+  object   : T130 "heart failure" [DiseaseOrSyndrome]
+  ACE matched : no match
+  Heart Failure matched  : T130 "heart failure" [DiseaseOrSyndrome]
+  label    : Fact
+  match    : partial  |  score=0.700  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10334800
+iKraph     : Metformin  --[negative]-->  Type 2 Diabetes
+  key      : 320982.2899.0.12
+  types    : Chemical → Disease
+  prob     : 0.7308
+  all_factuality_equal : False
+Factuality : E3 [TREATS]
+  subject  : T8 "Metformin" [OrganicChemical]
+  object   : T12 "type 2 diabetes       mellitus" [DiseaseOrSyndrome]
+  Metformin matched : T8 "Metformin" [OrganicChemical]
+  Type 2 Diabetes matched  : T12 "type 2 diabetes       mellitus" [DiseaseOrSyndrome]
+  label    : Fact
+  match    : full  |  score=1.200  |  dir_ok=True
+--------------------------------------------------------------------------------
+Article    : 10334800
+iKraph     : Metformin  --[negative]-->  Hypertensive
+  key      : 320982.1771.0.12
+  types    : Chemical → Disease
+  prob     : 0.8182
+  all_factuality_equal : False
+Factuality : E1 [TREATS]
+  subject  : T1 "Metformin" [OrganicChemical]
+  object   : T4 "hypertension" [DiseaseOrSyndrome]
+  Metformin matched : T1 "Metformin" [OrganicChemical]
+  Hypertensive matched  : T4 "hypertension" [DiseaseOrSyndrome]
+  label    : Fact
+  match    : full  |  score=1.117  |  dir_ok=True
+--------------------------------------------------------------------------------
+Article    : 10334800
+iKraph     : Metformin  --[negative]-->  Hypertension
+  key      : 320982.3108.0.12
+  types    : Chemical → Disease
+  prob     : 0.5746
+  all_factuality_equal : False
+Factuality : E1 [TREATS]
+  subject  : T1 "Metformin" [OrganicChemical]
+  object   : T4 "hypertension" [DiseaseOrSyndrome]
+  Metformin matched : T1 "Metformin" [OrganicChemical]
+  Hypertension matched  : T4 "hypertension" [DiseaseOrSyndrome]
+  label    : Fact
+  match    : full  |  score=1.200  |  dir_ok=True
+--------------------------------------------------------------------------------
+Article    : 10338459
+iKraph     : ACE  --[negative]-->  Heart Failure
+  key      : 3053.4252.0.21
+  types    : Gene → Disease
+  prob     : 0.8560
+  all_factuality_equal : True  (uniform label: Fact)
+Factuality : E2 [PROCESS_OF]
+  subject  : T9 "heart failure" [DiseaseOrSyndrome]
+  object   : T8 "patients" [PatientOrDisabledGroup]
+  ACE matched : no match
+  Heart Failure matched  : T9 "heart failure" [DiseaseOrSyndrome]
+  label    : Fact
+  match    : partial  |  score=0.500  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10344917
+iKraph     : Pramipexole  --[negative]-->  PD
+  key      : 493519.8518.0.12
+  types    : Chemical → Disease
+  prob     : 0.8182
+  all_factuality_equal : False
+Factuality : E1 [TREATS]
+  subject  : T2 "pramipexole" [OrganicChemical]
+  object   : T3 "Parkinson's disease" [DiseaseOrSyndrome]
+  Pramipexole matched : T2 "pramipexole" [OrganicChemical]
+  PD matched  : T3 "Parkinson's disease" [DiseaseOrSyndrome]
+  label    : Fact
+  match    : full  |  score=1.200  |  dir_ok=True
+--------------------------------------------------------------------------------
+Article    : 10347884
+iKraph     : Metoprolol  --[negative]-->  Hypertension
+  key      : 159076.3108.0.12
+  types    : Chemical → Disease
+  prob     : 0.6872
+  all_factuality_equal : True  (uniform label: Fact)
+Factuality : E13 [TREATS]
+  subject  : T24 "metoprolol" [OrganicChemical]
+  object   : T29 "hypertension" [DiseaseOrSyndrome]
+  Metoprolol matched : T24 "metoprolol" [OrganicChemical]
+  Hypertension matched  : T29 "hypertension" [DiseaseOrSyndrome]
+  label    : Fact
+  match    : full  |  score=1.200  |  dir_ok=True
+--------------------------------------------------------------------------------
+Article    : 10348371
+iKraph     : Indomethacin  --[negative]-->  IL-1β
+  key      : 140733.369908.0.12
+  types    : Chemical → Gene
+  prob     : 0.8182
+  all_factuality_equal : False
+Factuality : E16 [INHIBITS]
+  subject  : T52 "Indomethacin" [OrganicChemical]
+  object   : T53 "IL-1" [AminoAcidPeptideOrProtein]
+  Indomethacin matched : T52 "Indomethacin" [OrganicChemical]
+  IL-1β matched  : T53 "IL-1" [AminoAcidPeptideOrProtein]
+  label    : Fact
+  match    : full  |  score=1.200  |  dir_ok=True
+--------------------------------------------------------------------------------
+Article    : 10348371
+iKraph     : Indomethacin  --[negative]-->  AD
+  key      : 140733.3651.0.12
+  types    : Chemical → Disease
+  prob     : 0.8182
+  all_factuality_equal : False
+Factuality : E17 [INHIBITS]
+  subject  : T52 "Indomethacin" [OrganicChemical]
+  object   : T54 "NO" [BiologicallyActiveSubstance]
+  Indomethacin matched : T52 "Indomethacin" [OrganicChemical]
+  AD matched  : no match
+  label    : Fact
+  match    : partial  |  score=0.700  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10350688
+iKraph     : ACE  --[negative]-->  Congestive Heart Failure
+  key      : 4266.4252.0.21
+  types    : Gene → Disease
+  prob     : 0.8560
+  all_factuality_equal : False
+Factuality : E3 [TREATS]
+  subject  : T12 "ACE inhibitors" [PharmacologicSubstance]
+  object   : T13 "congestive heart failure" [DiseaseOrSyndrome]
+  ACE matched : no match
+  Congestive Heart Failure matched  : T13 "congestive heart failure" [DiseaseOrSyndrome]
+  label    : Fact
+  match    : partial  |  score=0.700  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10352397
+iKraph     : Levodopa  --[positive]-->  GH
+  key      : 21312.2525.2.12
+  types    : Chemical → Gene
+  prob     : 0.7308
+  all_factuality_equal : False
+Factuality : E5 [ASSOCIATED_WITH]
+  subject  : T21 "GH" [AminoAcidPeptideOrProtein]
+  object   : T22 "obesity" [DiseaseOrSyndrome]
+  Levodopa matched : no match
+  GH matched  : T21 "GH" [AminoAcidPeptideOrProtein]
+  label    : Fact
+  match    : partial  |  score=0.700  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10352397
+iKraph     : GH  --[negative]-->  Obesity
+  key      : 2147.2525.0.21
+  types    : Gene → Disease
+  prob     : 0.5025
+  all_factuality_equal : False
+Factuality : E11 [TREATS]
+  subject  : T71 "recombinant       human GH" [AminoAcidPeptideOrProtein]
+  object   : T56 "obese" [DiseaseOrSyndrome]
+  GH matched : no match
+  Obesity matched  : T56 "obese" [DiseaseOrSyndrome]
+  label    : Fact
+  match    : partial  |  score=0.700  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10352397
+iKraph     : GH  --[negative]-->  Weight Loss
+  key      : 2374.2525.0.21
+  types    : Gene → Disease
+  prob     : 0.2545
+  all_factuality_equal : False
+Factuality : E17 [AFFECTS]
+  subject  : T143 "GH" [AminoAcidPeptideOrProtein]
+  object   : T148 "GH secretion" [CellFunction]
+  GH matched : T143 "GH" [AminoAcidPeptideOrProtein]
+  Weight Loss matched  : no match
+  label    : Fact
+  match    : partial  |  score=0.500  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10352867
+iKraph     : COMT Inhibitors  --[negative]-->  PD
+  key      : 652782.8518.0.12
+  types    : Chemical → Disease
+  prob     : 0.2545
+  all_factuality_equal : False
+Factuality : E3 [TREATS]
+  subject  : T11 "therapies" [TherapeuticOrPreventiveProcedure]
+  object   : T7 "Parkinson's disease" [DiseaseOrSyndrome]
+  COMT Inhibitors matched : no match
+  PD matched  : T7 "Parkinson's disease" [DiseaseOrSyndrome]
+  label    : Fact
+  match    : partial  |  score=0.700  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10360191
+iKraph     : ACE  --[negative]-->  Ischemia
+  key      : 2239.4252.0.21
+  types    : Gene → Disease
+  prob     : 0.8560
+  all_factuality_equal : True  (uniform label: Fact)
+Factuality : E2 [INHIBITS]
+  subject  : T39 "ACEI" [PharmacologicSubstance]
+  object   : T43 "angiogenesis" [OrganOrTissueFunction]
+  ACE matched : T39 "ACEI" [PharmacologicSubstance]
+  Ischemia matched  : no match
+  label    : Fact
+  match    : partial  |  score=0.629  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10360191
+iKraph     : ACE  --[negative]-->  Cancer
+  key      : 1291.4252.0.21
+  types    : Gene → Disease
+  prob     : 0.8560
+  all_factuality_equal : True  (uniform label: Fact)
+Factuality : E2 [INHIBITS]
+  subject  : T39 "ACEI" [PharmacologicSubstance]
+  object   : T43 "angiogenesis" [OrganOrTissueFunction]
+  ACE matched : T39 "ACEI" [PharmacologicSubstance]
+  Cancer matched  : no match
+  label    : Fact
+  match    : partial  |  score=0.629  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10360191
+iKraph     : ACE  --[negative]-->  Stroke
+  key      : 42268.4252.0.21
+  types    : Gene → Disease
+  prob     : 0.8560
+  all_factuality_equal : True  (uniform label: Fact)
+Factuality : E2 [INHIBITS]
+  subject  : T39 "ACEI" [PharmacologicSubstance]
+  object   : T43 "angiogenesis" [OrganOrTissueFunction]
+  ACE matched : T39 "ACEI" [PharmacologicSubstance]
+  Stroke matched  : no match
+  label    : Fact
+  match    : partial  |  score=0.629  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10361448
+iKraph     : AT1R  --[negative]-->  Essential Hypertension
+  key      : 2440.303126.0.21
+  types    : Gene → Disease
+  prob     : 0.8560
+  all_factuality_equal : True  (uniform label: Fact)
+Factuality : E2 [TREATS]
+  subject  : T4 "angiotensin II receptor       antagonist" [PharmacologicSubstance]
+  object   : T5 "essential hypertension" [DiseaseOrSyndrome]
+  AT1R matched : no match
+  Essential Hypertension matched  : T5 "essential hypertension" [DiseaseOrSyndrome]
+  label    : Fact
+  match    : partial  |  score=0.700  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10362906
+iKraph     : Vitamin A  --[negative]-->  AD
+  key      : 45424.3651.0.12
+  types    : Chemical → Disease
+  prob     : 0.5025
+  all_factuality_equal : True  (uniform label: Fact)
+Factuality : E3 [PROCESS_OF]
+  subject  : T7 "Alzheimer's disease" [DiseaseOrSyndrome]
+  object   : T6 "patients" [PatientOrDisabledGroup]
+  Vitamin A matched : no match
+  AD matched  : T7 "Alzheimer's disease" [DiseaseOrSyndrome]
+  label    : Fact
+  match    : partial  |  score=0.500  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10370911
+iKraph     : Levodopa  --[negative]-->  PD
+  key      : 21312.8518.0.12
+  types    : Chemical → Disease
+  prob     : 0.7846
+  all_factuality_equal : False
+Factuality : E3 [TREATS]
+  subject  : T8 "levodopa" [AminoAcidPeptideOrProtein]
+  object   : T7 "advanced Parkinson's       disease" [Finding]
+  Levodopa matched : T8 "levodopa" [AminoAcidPeptideOrProtein]
+  PD matched  : T7 "advanced Parkinson's       disease" [Finding]
+  label    : Fact
+  match    : full  |  score=1.086  |  dir_ok=True
+--------------------------------------------------------------------------------
+Article    : 10370911
+iKraph     : Dopa Decarboxylase Inhibitor  --[negative]-->  PD
+  key      : 243494.8518.0.12
+  types    : Chemical → Disease
+  prob     : 0.7308
+  all_factuality_equal : False
+Factuality : E14 [TREATS]
+  subject  : T123 "pharmacological treatment" [TherapeuticOrPreventiveProcedure]
+  object   : T124 "Parkinson's disease" [DiseaseOrSyndrome]
+  Dopa Decarboxylase Inhibitor matched : no match
+  PD matched  : T124 "Parkinson's disease" [DiseaseOrSyndrome]
+  label    : Fact
+  match    : partial  |  score=0.700  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10373219
+iKraph     : Heparin  --[positive]-->  HGF
+  key      : 202330.102010.2.12
+  types    : Chemical → Gene
+  prob     : 0.7308
+  all_factuality_equal : False
+Factuality : E10 [STIMULATES]
+  subject  : T58 "heparin" [BiologicallyActiveSubstance]
+  object   : T59 "HGF" [AminoAcidPeptideOrProtein]
+  Heparin matched : T58 "heparin" [BiologicallyActiveSubstance]
+  HGF matched  : T59 "HGF" [AminoAcidPeptideOrProtein]
+  label    : Fact
+  match    : full  |  score=1.200  |  dir_ok=True
+--------------------------------------------------------------------------------
+Article    : 10373219
+iKraph     : Angiotensin II  --[negative]-->  HGF
+  key      : 1589.102010.0.12
+  types    : Chemical → Gene
+  prob     : 0.7846
+  all_factuality_equal : False
+Factuality : E4 [INHIBITS]
+  subject  : T21 "angiotensin II" [AminoAcidPeptideOrProtein]
+  object   : T19 "HGF" [AminoAcidPeptideOrProtein]
+  Angiotensin II matched : T21 "angiotensin II" [AminoAcidPeptideOrProtein]
+  HGF matched  : T19 "HGF" [AminoAcidPeptideOrProtein]
+  label    : Fact
+  match    : full  |  score=1.200  |  dir_ok=True
+--------------------------------------------------------------------------------
+Article    : 10373219
+iKraph     : Angiotensin-Converting Enzyme Inhibitors  --[negative]-->  HGF
+  key      : 37463.102010.0.12
+  types    : Chemical → Gene
+  prob     : 0.8182
+  all_factuality_equal : False
+Factuality : E4 [INHIBITS]
+  subject  : T21 "angiotensin II" [AminoAcidPeptideOrProtein]
+  object   : T19 "HGF" [AminoAcidPeptideOrProtein]
+  Angiotensin-Converting Enzyme Inhibitors matched : no match
+  HGF matched  : T19 "HGF" [AminoAcidPeptideOrProtein]
+  label    : Fact
+  match    : partial  |  score=0.700  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10373219
+iKraph     : HGF  --[negative]-->  Endothelial Dysfunction
+  key      : 97458.102010.0.21
+  types    : Gene → Disease
+  prob     : 0.8560
+  all_factuality_equal : False
+Factuality : E4 [INHIBITS]
+  subject  : T21 "angiotensin II" [AminoAcidPeptideOrProtein]
+  object   : T19 "HGF" [AminoAcidPeptideOrProtein]
+  HGF matched : T19 "HGF" [AminoAcidPeptideOrProtein]
+  Endothelial Dysfunction matched  : no match
+  label    : Fact
+  match    : partial  |  score=0.700  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10374285
+iKraph     : Clenbuterol  --[positive]-->  alpha-adrenoceptor
+  key      : 281267.1405.2.12
+  types    : Chemical → Gene
+  prob     : 0.7846
+  all_factuality_equal : True  (uniform label: Fact)
+Factuality : E4 [ISA]
+  subject  : T17 "clenbuterol" [OrganicChemical]
+  object   : T16 "beta        2-selective adrenergic agonist" [PharmacologicSubstance]
+  Clenbuterol matched : T17 "clenbuterol" [OrganicChemical]
+  alpha-adrenoceptor matched  : no match
+  label    : Fact
+  match    : partial  |  score=0.500  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10377310
+iKraph     : ACE  --[negative]-->  Congestive Heart Failure
+  key      : 4266.4252.0.21
+  types    : Gene → Disease
+  prob     : 0.8560
+  all_factuality_equal : False
+Factuality : E29 [TREATS]
+  subject  : T148 "ACE inhibitor" [PharmacologicSubstance]
+  object   : T146 "heart failure" [DiseaseOrSyndrome]
+  ACE matched : no match
+  Congestive Heart Failure matched  : T146 "heart failure" [DiseaseOrSyndrome]
+  label    : Fact
+  match    : partial  |  score=0.551  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10377310
+iKraph     : ACE  --[negative]-->  Heart Failure
+  key      : 3053.4252.0.21
+  types    : Gene → Disease
+  prob     : 0.8560
+  all_factuality_equal : False
+Factuality : E2 [TREATS]
+  subject  : T6 "ACE inhibitor" [PharmacologicSubstance]
+  object   : T8 "cardiac failure" [DiseaseOrSyndrome]
+  ACE matched : no match
+  Heart Failure matched  : T8 "cardiac failure" [DiseaseOrSyndrome]
+  label    : Fact
+  match    : partial  |  score=0.700  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10377310
+iKraph     : Lisinopril  --[negative]-->  ACE
+  key      : 984387.4252.0.12
+  types    : Chemical → Gene
+  prob     : 0.5746
+  all_factuality_equal : False
+Factuality : E12 [ISA]
+  subject  : T49 "lisinopril" [AminoAcidPeptideOrProtein]
+  object   : T47 "ACE inhibitors" [PharmacologicSubstance]
+  Lisinopril matched : T49 "lisinopril" [AminoAcidPeptideOrProtein]
+  ACE matched  : no match
+  label    : Fact
+  match    : partial  |  score=0.500  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10377310
+iKraph     : Captopril  --[negative]-->  ACE
+  key      : 63422.4252.0.12
+  types    : Chemical → Gene
+  prob     : 0.5746
+  all_factuality_equal : False
+Factuality : E22 [INTERACTS_WITH]
+  subject  : T126 "ACE" [AminoAcidPeptideOrProtein]
+  object   : T128 "AII" [AminoAcidPeptideOrProtein]
+  Captopril matched : no match
+  ACE matched  : T126 "ACE" [AminoAcidPeptideOrProtein]
+  label    : Counterfact
+  match    : partial  |  score=0.500  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10377310
+iKraph     : Enalapril  --[negative]-->  ACE
+  key      : 547752.4252.0.12
+  types    : Chemical → Gene
+  prob     : 0.7308
+  all_factuality_equal : False
+Factuality : E8 [ISA]
+  subject  : T48 "enalapril" [AminoAcidPeptideOrProtein]
+  object   : T47 "ACE inhibitors" [PharmacologicSubstance]
+  Enalapril matched : T48 "enalapril" [AminoAcidPeptideOrProtein]
+  ACE matched  : no match
+  label    : Fact
+  match    : partial  |  score=0.500  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10377310
+iKraph     : Fosinopril  --[negative]-->  ACE
+  key      : 5899561.4252.0.12
+  types    : Chemical → Gene
+  prob     : 0.7308
+  all_factuality_equal : False
+Factuality : E22 [INTERACTS_WITH]
+  subject  : T126 "ACE" [AminoAcidPeptideOrProtein]
+  object   : T128 "AII" [AminoAcidPeptideOrProtein]
+  Fosinopril matched : no match
+  ACE matched  : T126 "ACE" [AminoAcidPeptideOrProtein]
+  label    : Counterfact
+  match    : partial  |  score=0.500  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10379882
+iKraph     : Progesterone  --[positive]-->  STAT5
+  key      : 41267.215753.2.12
+  types    : Chemical → Gene
+  prob     : 0.8182
+  all_factuality_equal : False
+Factuality : E3 [STIMULATES]
+  subject  : T20 "progestins" [Hormone]
+  object   : T22 "cytokine receptors" [AminoAcidPeptideOrProtein]
+  Progesterone matched : T20 "progestins" [Hormone]
+  STAT5 matched  : no match
+  label    : Fact
+  match    : partial  |  score=0.564  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10379882
+iKraph     : Progesterone  --[positive]-->  p38
+  key      : 41267.62749.2.12
+  types    : Chemical → Gene
+  prob     : 0.8182
+  all_factuality_equal : False
+Factuality : E3 [STIMULATES]
+  subject  : T20 "progestins" [Hormone]
+  object   : T22 "cytokine receptors" [AminoAcidPeptideOrProtein]
+  Progesterone matched : T20 "progestins" [Hormone]
+  p38 matched  : no match
+  label    : Fact
+  match    : partial  |  score=0.564  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10379882
+iKraph     : Progesterone  --[positive]-->  JNK
+  key      : 41267.615430.2.12
+  types    : Chemical → Gene
+  prob     : 0.8182
+  all_factuality_equal : False
+Factuality : E3 [STIMULATES]
+  subject  : T20 "progestins" [Hormone]
+  object   : T22 "cytokine receptors" [AminoAcidPeptideOrProtein]
+  Progesterone matched : T20 "progestins" [Hormone]
+  JNK matched  : no match
+  label    : Fact
+  match    : partial  |  score=0.564  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10380688
+iKraph     : ACE  --[negative]-->  Congestive Heart Failure
+  key      : 4266.4252.0.21
+  types    : Gene → Disease
+  prob     : 0.8560
+  all_factuality_equal : False
+Factuality : E3 [TREATS]
+  subject  : T12 "ACE inhibitors" [PharmacologicSubstance]
+  object   : T13 "congestive heart failure" [DiseaseOrSyndrome]
+  ACE matched : no match
+  Congestive Heart Failure matched  : T13 "congestive heart failure" [DiseaseOrSyndrome]
+  label    : Fact
+  match    : partial  |  score=0.700  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10385413
+iKraph     : Dexamethasone  --[positive]-->  leptin
+  key      : 78223.812464.2.12
+  types    : Chemical → Gene
+  prob     : 0.7846
+  all_factuality_equal : True  (uniform label: Fact)
+Factuality : E10 [INTERACTS_WITH]
+  subject  : T55 "leptin" [AminoAcidPeptideOrProtein]
+  object   : T59 "ADX" [GeneOrGenome]
+  Dexamethasone matched : no match
+  leptin matched  : T55 "leptin" [AminoAcidPeptideOrProtein]
+  label    : Fact
+  match    : partial  |  score=0.500  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10386467
+iKraph     : Estrogen  --[negative]-->  Prostate Cancer
+  key      : 2508.4697.0.12
+  types    : Chemical → Disease
+  prob     : 0.6872
+  all_factuality_equal : False
+Factuality : E8 [TREATS]
+  subject  : T109 "estrogen" [Hormone]
+  object   : T107 "cancer" [NeoplasticProcess]
+  Estrogen matched : T109 "estrogen" [Hormone]
+  Prostate Cancer matched  : no match
+  label    : Fact
+  match    : partial  |  score=0.700  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10405199
+iKraph     : erythropoietin  --[positive]-->  Hypertension
+  key      : 3108.6026.2.21
+  types    : Gene → Disease
+  prob     : 0.7846
+  all_factuality_equal : False
+Factuality : E17 [PROCESS_OF]
+  subject  : T103 "hypertension" [DiseaseOrSyndrome]
+  object   : T104 "rats" [Mammal]
+  erythropoietin matched : no match
+  Hypertension matched  : T103 "hypertension" [DiseaseOrSyndrome]
+  label    : Fact
+  match    : partial  |  score=0.500  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10405199
+iKraph     : ETA  --[positive]-->  Hypertension
+  key      : 3108.310432.2.21
+  types    : Gene → Disease
+  prob     : 0.8560
+  all_factuality_equal : False
+Factuality : E17 [PROCESS_OF]
+  subject  : T103 "hypertension" [DiseaseOrSyndrome]
+  object   : T104 "rats" [Mammal]
+  ETA matched : no match
+  Hypertension matched  : T103 "hypertension" [DiseaseOrSyndrome]
+  label    : Fact
+  match    : partial  |  score=0.500  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10405518
+iKraph     : Etanercept  --[negative]-->  TNF-α
+  key      : 2669288.50375.0.12
+  types    : Chemical → Gene
+  prob     : 0.7308
+  all_factuality_equal : False
+Factuality : E11 [PREVENTS]
+  subject  : T72 "etanercept" [AminoAcidPeptideOrProtein]
+  object   : T73 "disease" [DiseaseOrSyndrome]
+  Etanercept matched : T72 "etanercept" [AminoAcidPeptideOrProtein]
+  TNF-α matched  : no match
+  label    : Probable
+  match    : partial  |  score=0.700  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10406832
+iKraph     : Losartan  --[negative]-->  AT1R
+  key      : 441116.303126.0.12
+  types    : Chemical → Gene
+  prob     : 0.7308
+  all_factuality_equal : True  (uniform label: Fact)
+Factuality : E10 [INTERACTS_WITH]
+  subject  : T97 "losartan" [OrganicChemical]
+  object   : T96 "ouabain" [Carbohydrate]
+  Losartan matched : T97 "losartan" [OrganicChemical]
+  AT1R matched  : no match
+  label    : Fact
+  match    : partial  |  score=0.500  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10406832
+iKraph     : Ang II  --[positive]-->  Hypertension
+  key      : 3108.4826.2.21
+  types    : Gene → Disease
+  prob     : 0.8560
+  all_factuality_equal : True  (uniform label: Fact)
+Factuality : E2 [CAUSES]
+  subject  : T33 "ouabain" [Carbohydrate]
+  object   : T31 "hypertension" [DiseaseOrSyndrome]
+  Ang II matched : no match
+  Hypertension matched  : T31 "hypertension" [DiseaseOrSyndrome]
+  label    : Fact
+  match    : partial  |  score=0.700  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10406832
+iKraph     : renin  --[positive]-->  Hypertension
+  key      : 3108.7320.2.21
+  types    : Gene → Disease
+  prob     : 0.8560
+  all_factuality_equal : True  (uniform label: Fact)
+Factuality : E2 [CAUSES]
+  subject  : T33 "ouabain" [Carbohydrate]
+  object   : T31 "hypertension" [DiseaseOrSyndrome]
+  renin matched : no match
+  Hypertension matched  : T31 "hypertension" [DiseaseOrSyndrome]
+  label    : Fact
+  match    : partial  |  score=0.700  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10406832
+iKraph     : Ouabain  --[positive]-->  angiotensin
+  key      : 105887.2439.2.12
+  types    : Chemical → Gene
+  prob     : 0.7308
+  all_factuality_equal : True  (uniform label: Fact)
+Factuality : E2 [CAUSES]
+  subject  : T33 "ouabain" [Carbohydrate]
+  object   : T31 "hypertension" [DiseaseOrSyndrome]
+  Ouabain matched : T33 "ouabain" [Carbohydrate]
+  angiotensin matched  : no match
+  label    : Fact
+  match    : partial  |  score=0.700  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10406832
+iKraph     : Ouabain  --[positive]-->  Ang II
+  key      : 105887.4826.2.12
+  types    : Chemical → Gene
+  prob     : 0.7308
+  all_factuality_equal : True  (uniform label: Fact)
+Factuality : E2 [CAUSES]
+  subject  : T33 "ouabain" [Carbohydrate]
+  object   : T31 "hypertension" [DiseaseOrSyndrome]
+  Ouabain matched : T33 "ouabain" [Carbohydrate]
+  Ang II matched  : no match
+  label    : Fact
+  match    : partial  |  score=0.700  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10410920
+iKraph     : Salbutamol  --[negative]-->  Asthma
+  key      : 2384.12082.0.12
+  types    : Chemical → Disease
+  prob     : 0.6872
+  all_factuality_equal : True  (uniform label: Fact)
+Factuality : E17 [TREATS]
+  subject  : T89 "salbutamol" [OrganicChemical]
+  object   : T96 "asthma" [DiseaseOrSyndrome]
+  Salbutamol matched : T89 "salbutamol" [OrganicChemical]
+  Asthma matched  : T96 "asthma" [DiseaseOrSyndrome]
+  label    : Fact
+  match    : full  |  score=1.200  |  dir_ok=True
+--------------------------------------------------------------------------------
+Article    : 10410920
+iKraph     : Salbutamol  --[negative]-->  Obstruction
+  key      : 2384.20384.0.12
+  types    : Chemical → Disease
+  prob     : 0.5025
+  all_factuality_equal : True  (uniform label: Fact)
+Factuality : E13 [TREATS]
+  subject  : T37 "salbutamol" [OrganicChemical]
+  object   : T42 "obstruction" [PathologicFunction]
+  Salbutamol matched : T37 "salbutamol" [OrganicChemical]
+  Obstruction matched  : T42 "obstruction" [PathologicFunction]
+  label    : Fact
+  match    : full  |  score=1.200  |  dir_ok=True
+--------------------------------------------------------------------------------
+Article    : 10412881
+iKraph     : Alcohol  --[positive]-->  renin
+  key      : 254335.1046.2.12
+  types    : Chemical → Gene
+  prob     : 0.8182
+  all_factuality_equal : True  (uniform label: Fact)
+Factuality : E1 [INTERACTS_WITH]
+  subject  : T4 "alcohol" [OrganicChemical]
+  object   : T2 "propranolol" [OrganicChemical]
+  Alcohol matched : T4 "alcohol" [OrganicChemical]
+  renin matched  : no match
+  label    : Fact
+  match    : partial  |  score=0.500  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10412882
+iKraph     : Amlodipine  --[negative]-->  Hypertension
+  key      : 363100.3108.0.12
+  types    : Chemical → Disease
+  prob     : 0.7308
+  all_factuality_equal : False
+Factuality : E3 [TREATS]
+  subject  : T7 "Amlodipine" [OrganicChemical]
+  object   : T13 "hypertension" [DiseaseOrSyndrome]
+  Amlodipine matched : T7 "Amlodipine" [OrganicChemical]
+  Hypertension matched  : T13 "hypertension" [DiseaseOrSyndrome]
+  label    : Fact
+  match    : full  |  score=1.200  |  dir_ok=True
+--------------------------------------------------------------------------------
+Article    : 10412882
+iKraph     : Amlodipine  --[negative]-->  Hypertensive
+  key      : 363100.1771.0.12
+  types    : Chemical → Disease
+  prob     : 0.4407
+  all_factuality_equal : False
+Factuality : E3 [TREATS]
+  subject  : T7 "Amlodipine" [OrganicChemical]
+  object   : T13 "hypertension" [DiseaseOrSyndrome]
+  Amlodipine matched : T7 "Amlodipine" [OrganicChemical]
+  Hypertensive matched  : T13 "hypertension" [DiseaseOrSyndrome]
+  label    : Fact
+  match    : full  |  score=1.117  |  dir_ok=True
+--------------------------------------------------------------------------------
+Article    : 10418994
+iKraph     : 4-OHA  --[negative]-->  aromatase
+  key      : 190626.18455.0.12
+  types    : Chemical → Gene
+  prob     : 0.6872
+  all_factuality_equal : False
+Factuality : E12 [LOCATION_OF]
+  subject  : T67 "breast" [BodyPartOrganOrOrganComponent]
+  object   : T66 "aromatase" [AminoAcidPeptideOrProtein]
+  4-OHA matched : no match
+  aromatase matched  : T66 "aromatase" [AminoAcidPeptideOrProtein]
+  label    : Fact
+  match    : partial  |  score=0.500  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10424314
+iKraph     : Acarbose  --[negative]-->  HbA1c
+  key      : 166309.28564.0.12
+  types    : Chemical → Gene
+  prob     : 0.8182
+  all_factuality_equal : False
+Factuality : E12 [TREATS]
+  subject  : T164 "acarbose" [Carbohydrate]
+  object   : T163 "Patients" [PatientOrDisabledGroup]
+  Acarbose matched : T164 "acarbose" [Carbohydrate]
+  HbA1c matched  : no match
+  label    : Fact
+  match    : partial  |  score=0.700  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10426813
+iKraph     : Testosterone  --[positive]-->  AR
+  key      : 84494.6786.2.12
+  types    : Chemical → Gene
+  prob     : 0.7846
+  all_factuality_equal : False
+Factuality : E5 [CAUSES]
+  subject  : T32 "testosterone" [Hormone]
+  object   : T35 "mammary cancer" [NeoplasticProcess]
+  Testosterone matched : T32 "testosterone" [Hormone]
+  AR matched  : no match
+  label    : Probable
+  match    : partial  |  score=0.700  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10426813
+iKraph     : Estrogen  --[positive]-->  AR
+  key      : 2508.6786.2.12
+  types    : Chemical → Gene
+  prob     : 0.7846
+  all_factuality_equal : False
+Factuality : E6 [CAUSES]
+  subject  : T31 "oestrogen" [Hormone]
+  object   : T35 "mammary cancer" [NeoplasticProcess]
+  Estrogen matched : T31 "oestrogen" [Hormone]
+  AR matched  : no match
+  label    : Probable
+  match    : partial  |  score=0.671  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10426880
+iKraph     : ACE  --[negative]-->  Myocardial Infarction
+  key      : 2461.4252.0.21
+  types    : Gene → Disease
+  prob     : 0.8560
+  all_factuality_equal : False
+Factuality : E10 [PROCESS_OF]
+  subject  : T52 "myocardial infarction" [DiseaseOrSyndrome]
+  object   : T53 "patients" [PatientOrDisabledGroup]
+  ACE matched : no match
+  Myocardial Infarction matched  : T52 "myocardial infarction" [DiseaseOrSyndrome]
+  label    : Fact
+  match    : partial  |  score=0.500  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10431549
+iKraph     : Troglitazone  --[negative]-->  insulin
+  key      : 590809.1306.0.12
+  types    : Chemical → Gene
+  prob     : 0.6872
+  all_factuality_equal : False
+Factuality : E2 [INHIBITS]
+  subject  : T17 "Troglitazone" [OrganicChemical]
+  object   : T21 "triglycerides" [BiologicallyActiveSubstance]
+  Troglitazone matched : T17 "Troglitazone" [OrganicChemical]
+  insulin matched  : no match
+  label    : Fact
+  match    : partial  |  score=0.700  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10433350
+iKraph     : insulin  --[positive]-->  Weight Gain
+  key      : 6763.1306.2.21
+  types    : Gene → Disease
+  prob     : 0.7308
+  all_factuality_equal : False
+Factuality : E1 [ASSOCIATED_WITH]
+  subject  : T5 "insulin" [AminoAcidPeptideOrProtein]
+  object   : T6 "type 2 diabetes       mellitus" [DiseaseOrSyndrome]
+  insulin matched : T5 "insulin" [AminoAcidPeptideOrProtein]
+  Weight Gain matched  : no match
+  label    : Fact
+  match    : partial  |  score=0.700  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10433350
+iKraph     : Metformin  --[negative]-->  Glycaemic
+  key      : 320982.59256.0.12
+  types    : Chemical → Disease
+  prob     : 0.7308
+  all_factuality_equal : False
+Factuality : E16 [TREATS]
+  subject  : T122 "metformin" [OrganicChemical]
+  object   : T126 "patients" [PatientOrDisabledGroup]
+  Metformin matched : T122 "metformin" [OrganicChemical]
+  Glycaemic matched  : no match
+  label    : Possible
+  match    : partial  |  score=0.700  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10433350
+iKraph     : Metformin  --[negative]-->  Obesity
+  key      : 320982.2147.0.12
+  types    : Chemical → Disease
+  prob     : 0.7308
+  all_factuality_equal : False
+Factuality : E18 [TREATS]
+  subject  : T122 "metformin" [OrganicChemical]
+  object   : T125 "obese" [DiseaseOrSyndrome]
+  Metformin matched : T122 "metformin" [OrganicChemical]
+  Obesity matched  : T125 "obese" [DiseaseOrSyndrome]
+  label    : Possible
+  match    : full  |  score=1.200  |  dir_ok=True
+--------------------------------------------------------------------------------
+Article    : 10433350
+iKraph     : insulin  --[negative]-->  Obesity
+  key      : 2147.1306.0.21
+  types    : Gene → Disease
+  prob     : 0.2545
+  all_factuality_equal : False
+Factuality : E17 [TREATS]
+  subject  : T123 "troglitazone" [OrganicChemical]
+  object   : T125 "obese" [DiseaseOrSyndrome]
+  insulin matched : no match
+  Obesity matched  : T125 "obese" [DiseaseOrSyndrome]
+  label    : Possible
+  match    : partial  |  score=0.700  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10435012
+iKraph     : L-NAME  --[negative]-->  NOS
+  key      : 409544.80291.0.12
+  types    : Chemical → Gene
+  prob     : 0.5746
+  all_factuality_equal : False
+Factuality : E3 [AFFECTS]
+  subject  : T8 "NOS" [AminoAcidPeptideOrProtein]
+  object   : T9 "blood pressure" [Finding]
+  L-NAME matched : no match
+  NOS matched  : T8 "NOS" [AminoAcidPeptideOrProtein]
+  label    : Uncommitted
+  match    : partial  |  score=0.500  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10435012
+iKraph     : eNOS  --[negative]-->  Hypertension
+  key      : 3108.508723.0.21
+  types    : Gene → Disease
+  prob     : 0.8560
+  all_factuality_equal : False
+Factuality : E15 [LOCATION_OF]
+  subject  : T150 "animals" [Animal]
+  object   : T148 "eNOS" [AminoAcidPeptideOrProtein]
+  eNOS matched : T148 "eNOS" [AminoAcidPeptideOrProtein]
+  Hypertension matched  : no match
+  label    : Fact
+  match    : partial  |  score=0.500  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10435012
+iKraph     : NOS  --[negative]-->  Hypertension
+  key      : 3108.80291.0.21
+  types    : Gene → Disease
+  prob     : 0.8560
+  all_factuality_equal : False
+Factuality : E3 [AFFECTS]
+  subject  : T8 "NOS" [AminoAcidPeptideOrProtein]
+  object   : T9 "blood pressure" [Finding]
+  NOS matched : T8 "NOS" [AminoAcidPeptideOrProtein]
+  Hypertension matched  : no match
+  label    : Uncommitted
+  match    : partial  |  score=0.500  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10435012
+iKraph     : eNOS  --[negative]-->  Bradycardia
+  key      : 377.508723.0.21
+  types    : Gene → Disease
+  prob     : 0.8360
+  all_factuality_equal : False
+Factuality : E15 [LOCATION_OF]
+  subject  : T150 "animals" [Animal]
+  object   : T148 "eNOS" [AminoAcidPeptideOrProtein]
+  eNOS matched : T148 "eNOS" [AminoAcidPeptideOrProtein]
+  Bradycardia matched  : no match
+  label    : Fact
+  match    : partial  |  score=0.500  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10435109
+iKraph     : GR  --[negative]-->  Inflammatory
+  key      : 1540.4545.0.21
+  types    : Gene → Disease
+  prob     : 0.8560
+  all_factuality_equal : False
+Factuality : E18 [DISRUPTS]
+  subject  : T93 "GR gene" [GeneOrGenome]
+  object   : T95 "inflammation" [PathologicFunction]
+  GR matched : no match
+  Inflammatory matched  : T95 "inflammation" [PathologicFunction]
+  label    : Possible
+  match    : partial  |  score=0.700  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10441997
+iKraph     : Clarithromycin  --[negative]-->  cytochrome P450
+  key      : 191325.988.0.12
+  types    : Chemical → Gene
+  prob     : 0.7308
+  all_factuality_equal : False
+Factuality : E6 [TREATS]
+  subject  : T22 "clarithromycin" [Antibiotic]
+  object   : T19 "upper respiratory       infection" [DiseaseOrSyndrome]
+  Clarithromycin matched : T22 "clarithromycin" [Antibiotic]
+  cytochrome P450 matched  : no match
+  label    : Probable
+  match    : partial  |  score=0.700  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10442524
+iKraph     : Budesonide  --[negative]-->  IL-8
+  key      : 209667.63644.0.12
+  types    : Chemical → Gene
+  prob     : 0.7846
+  all_factuality_equal : False
+Factuality : E14 [INHIBITS]
+  subject  : T62 "steroids" [Steroid]
+  object   : T68 "IL-6" [AminoAcidPeptideOrProtein]
+  Budesonide matched : no match
+  IL-8 matched  : T68 "IL-6" [AminoAcidPeptideOrProtein]
+  label    : Fact
+  match    : partial  |  score=0.575  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10442524
+iKraph     : Steroid  --[negative]-->  IL-8
+  key      : 3847.63644.0.12
+  types    : Chemical → Gene
+  prob     : 0.6872
+  all_factuality_equal : False
+Factuality : E14 [INHIBITS]
+  subject  : T62 "steroids" [Steroid]
+  object   : T68 "IL-6" [AminoAcidPeptideOrProtein]
+  Steroid matched : T62 "steroids" [Steroid]
+  IL-8 matched  : T68 "IL-6" [AminoAcidPeptideOrProtein]
+  label    : Fact
+  match    : full  |  score=1.075  |  dir_ok=True
+--------------------------------------------------------------------------------
+Article    : 10442524
+iKraph     : Budesonide  --[negative]-->  IL-6
+  key      : 209667.57190.0.12
+  types    : Chemical → Gene
+  prob     : 0.7846
+  all_factuality_equal : False
+Factuality : E14 [INHIBITS]
+  subject  : T62 "steroids" [Steroid]
+  object   : T68 "IL-6" [AminoAcidPeptideOrProtein]
+  Budesonide matched : no match
+  IL-6 matched  : T68 "IL-6" [AminoAcidPeptideOrProtein]
+  label    : Fact
+  match    : partial  |  score=0.700  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10442524
+iKraph     : Fluticasone Propionate  --[negative]-->  IL-8
+  key      : 506526.63644.0.12
+  types    : Chemical → Gene
+  prob     : 0.7846
+  all_factuality_equal : False
+Factuality : E14 [INHIBITS]
+  subject  : T62 "steroids" [Steroid]
+  object   : T68 "IL-6" [AminoAcidPeptideOrProtein]
+  Fluticasone Propionate matched : no match
+  IL-8 matched  : T68 "IL-6" [AminoAcidPeptideOrProtein]
+  label    : Fact
+  match    : partial  |  score=0.575  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10442524
+iKraph     : Fluticasone Propionate  --[negative]-->  IL-6
+  key      : 506526.57190.0.12
+  types    : Chemical → Gene
+  prob     : 0.7846
+  all_factuality_equal : False
+Factuality : E14 [INHIBITS]
+  subject  : T62 "steroids" [Steroid]
+  object   : T68 "IL-6" [AminoAcidPeptideOrProtein]
+  Fluticasone Propionate matched : no match
+  IL-6 matched  : T68 "IL-6" [AminoAcidPeptideOrProtein]
+  label    : Fact
+  match    : partial  |  score=0.700  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10442564
+iKraph     : GH  --[negative]-->  GHD
+  key      : 23029.2525.0.21
+  types    : Gene → Disease
+  prob     : 0.8560
+  all_factuality_equal : False
+Factuality : E16 [TREATS]
+  subject  : T99 "GH" [AminoAcidPeptideOrProtein]
+  object   : T96 "obese" [DiseaseOrSyndrome]
+  GH matched : T99 "GH" [AminoAcidPeptideOrProtein]
+  GHD matched  : T99 "GH" [AminoAcidPeptideOrProtein]
+  label    : Fact
+  match    : full  |  score=1.100  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10442564
+iKraph     : GH  --[negative]-->  Obesity
+  key      : 2147.2525.0.21
+  types    : Gene → Disease
+  prob     : 0.8560
+  all_factuality_equal : False
+Factuality : E16 [TREATS]
+  subject  : T99 "GH" [AminoAcidPeptideOrProtein]
+  object   : T96 "obese" [DiseaseOrSyndrome]
+  GH matched : T99 "GH" [AminoAcidPeptideOrProtein]
+  Obesity matched  : T96 "obese" [DiseaseOrSyndrome]
+  label    : Fact
+  match    : full  |  score=1.200  |  dir_ok=True
+--------------------------------------------------------------------------------
+Article    : 10442679
+iKraph     : ACE  --[negative]-->  Heart Failure
+  key      : 3053.4252.0.21
+  types    : Gene → Disease
+  prob     : 0.8560
+  all_factuality_equal : False
+Factuality : E4 [TREATS]
+  subject  : T42 "angiotensin-converting enzyme (ACE) inhibitor" [PharmacologicSubstance]
+  object   : T35 "heart failure" [DiseaseOrSyndrome]
+  ACE matched : no match
+  Heart Failure matched  : T35 "heart failure" [DiseaseOrSyndrome]
+  label    : Uncommitted
+  match    : partial  |  score=0.700  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10443569
+iKraph     : Glutamate  --[positive]-->  NMDA receptor
+  key      : 75.145187.2.12
+  types    : Chemical → Gene
+  prob     : 0.7846
+  all_factuality_equal : False
+Factuality : E6 [ASSOCIATED_WITH]
+  subject  : T13 "glutamate" [AminoAcidPeptideOrProtein]
+  object   : T20 "cerebral ischemia" [DiseaseOrSyndrome]
+  Glutamate matched : T13 "glutamate" [AminoAcidPeptideOrProtein]
+  NMDA receptor matched  : no match
+  label    : Fact
+  match    : partial  |  score=0.700  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10443569
+iKraph     : Memantine  --[negative]-->  NMDA receptor
+  key      : 61873.145187.0.12
+  types    : Chemical → Gene
+  prob     : 0.6872
+  all_factuality_equal : False
+Factuality : E16 [TREATS]
+  subject  : T66 "Memantine" [OrganicChemical]
+  object   : T68 "Parkinson's disease" [DiseaseOrSyndrome]
+  Memantine matched : T66 "Memantine" [OrganicChemical]
+  NMDA receptor matched  : no match
+  label    : Fact
+  match    : partial  |  score=0.700  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10443569
+iKraph     : Memantine  --[negative]-->  PD
+  key      : 61873.8518.0.12
+  types    : Chemical → Disease
+  prob     : 0.7308
+  all_factuality_equal : False
+Factuality : E16 [TREATS]
+  subject  : T66 "Memantine" [OrganicChemical]
+  object   : T68 "Parkinson's disease" [DiseaseOrSyndrome]
+  Memantine matched : T66 "Memantine" [OrganicChemical]
+  PD matched  : T68 "Parkinson's disease" [DiseaseOrSyndrome]
+  label    : Fact
+  match    : full  |  score=1.200  |  dir_ok=True
+--------------------------------------------------------------------------------
+Article    : 10446033
+iKraph     : insulin  --[negative]-->  Type 2 Diabetes
+  key      : 2899.1306.0.21
+  types    : Gene → Disease
+  prob     : 0.2545
+  all_factuality_equal : False
+Factuality : E1 [TREATS]
+  subject  : T6 "intervention" [HealthCareActivity]
+  object   : T3 "NIDDM" [DiseaseOrSyndrome]
+  insulin matched : no match
+  Type 2 Diabetes matched  : T3 "NIDDM" [DiseaseOrSyndrome]
+  label    : Uncommitted
+  match    : partial  |  score=0.700  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10450252
+iKraph     : Antidepressants  --[negative]-->  Schizophrenia
+  key      : 5558.884.0.12
+  types    : Chemical → Disease
+  prob     : 0.7308
+  all_factuality_equal : False
+Factuality : E15 [TREATS]
+  subject  : T92 "antidepressants" [PharmacologicSubstance]
+  object   : T94 "major depression" [MentalOrBehavioralDysfunction]
+  Antidepressants matched : T92 "antidepressants" [PharmacologicSubstance]
+  Schizophrenia matched  : no match
+  label    : Possible
+  match    : partial  |  score=0.700  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10453751
+iKraph     : Sodium Cromoglycate  --[negative]-->  IgE
+  key      : 2379.2367.0.12
+  types    : Chemical → Gene
+  prob     : 0.2000
+  all_factuality_equal : False
+Factuality : E11 [LOCATION_OF]
+  subject  : T60 "patients" [PatientOrDisabledGroup]
+  object   : T56 "IgE" [GeneOrGenome]
+  Sodium Cromoglycate matched : no match
+  IgE matched  : T56 "IgE" [GeneOrGenome]
+  label    : Fact
+  match    : partial  |  score=0.500  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10453751
+iKraph     : Sodium Cromoglycate  --[negative]-->  ICAM-1
+  key      : 2379.344881.0.12
+  types    : Chemical → Gene
+  prob     : 0.5746
+  all_factuality_equal : False
+Factuality : E1 [ISA]
+  subject  : T4 "disodium cromoglycate" [OrganicChemical]
+  object   : T5 "treatment" [TherapeuticOrPreventiveProcedure]
+  Sodium Cromoglycate matched : T4 "disodium cromoglycate" [OrganicChemical]
+  ICAM-1 matched  : no match
+  label    : Fact
+  match    : partial  |  score=0.475  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10456038
+iKraph     : Levodopa  --[negative]-->  PD
+  key      : 21312.8518.0.12
+  types    : Chemical → Disease
+  prob     : 0.7308
+  all_factuality_equal : True  (uniform label: Fact)
+Factuality : E7 [TREATS]
+  subject  : T25 "Levodopa" [AminoAcidPeptideOrProtein]
+  object   : T29 "Parkinson's disease" [DiseaseOrSyndrome]
+  Levodopa matched : T25 "Levodopa" [AminoAcidPeptideOrProtein]
+  PD matched  : T29 "Parkinson's disease" [DiseaseOrSyndrome]
+  label    : Fact
+  match    : full  |  score=1.200  |  dir_ok=True
+--------------------------------------------------------------------------------
+Article    : 10456038
+iKraph     : Dopamine Agonists  --[positive]-->  dopamine receptors
+  key      : 9222.7870.2.12
+  types    : Chemical → Gene
+  prob     : 0.7846
+  all_factuality_equal : True  (uniform label: Fact)
+Factuality : E8 [STIMULATES]
+  subject  : T39 "Dopamine agonists" [PharmacologicSubstance]
+  object   : T44 "dopamine receptors" [AminoAcidPeptideOrProtein]
+  Dopamine Agonists matched : T39 "Dopamine agonists" [PharmacologicSubstance]
+  dopamine receptors matched  : T44 "dopamine receptors" [AminoAcidPeptideOrProtein]
+  label    : Fact
+  match    : full  |  score=1.200  |  dir_ok=True
+--------------------------------------------------------------------------------
+Article    : 10460759
+iKraph     : SP  --[positive]-->  Bronchoconstriction
+  key      : 6187.745.2.21
+  types    : Gene → Disease
+  prob     : 0.8560
+  all_factuality_equal : True  (uniform label: Fact)
+Factuality : E1 [AUGMENTS]
+  subject  : T9 "Neurokinin A" [AminoAcidPeptideOrProtein]
+  object   : T10 "bronchoconstriction" [OrganOrTissueFunction]
+  SP matched : no match
+  Bronchoconstriction matched  : T10 "bronchoconstriction" [OrganOrTissueFunction]
+  label    : Fact
+  match    : partial  |  score=0.700  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10463513
+iKraph     : Celecoxib  --[negative]-->  COX-2
+  key      : 72134.18560.0.12
+  types    : Chemical → Gene
+  prob     : 0.5746
+  all_factuality_equal : False
+Factuality : E5 [INHIBITS]
+  subject  : T30 "NSAID" [PharmacologicSubstance]
+  object   : T31 "COX-2" [AminoAcidPeptideOrProtein]
+  Celecoxib matched : no match
+  COX-2 matched  : T31 "COX-2" [AminoAcidPeptideOrProtein]
+  label    : Fact
+  match    : partial  |  score=0.700  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10463513
+iKraph     : NSAIDs  --[negative]-->  COX-2
+  key      : 12432.18560.0.12
+  types    : Chemical → Gene
+  prob     : 0.8182
+  all_factuality_equal : False
+Factuality : E5 [INHIBITS]
+  subject  : T30 "NSAID" [PharmacologicSubstance]
+  object   : T31 "COX-2" [AminoAcidPeptideOrProtein]
+  NSAIDs matched : T30 "NSAID" [PharmacologicSubstance]
+  COX-2 matched  : T31 "COX-2" [AminoAcidPeptideOrProtein]
+  label    : Fact
+  match    : full  |  score=1.155  |  dir_ok=True
+--------------------------------------------------------------------------------
+Article    : 10463513
+iKraph     : COX-2 Inhibitors  --[negative]-->  COX-2
+  key      : 1846265.18560.0.12
+  types    : Chemical → Gene
+  prob     : 0.2000
+  all_factuality_equal : False
+Factuality : E5 [INHIBITS]
+  subject  : T30 "NSAID" [PharmacologicSubstance]
+  object   : T31 "COX-2" [AminoAcidPeptideOrProtein]
+  COX-2 Inhibitors matched : no match
+  COX-2 matched  : T31 "COX-2" [AminoAcidPeptideOrProtein]
+  label    : Fact
+  match    : partial  |  score=0.700  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10463513
+iKraph     : NSAID  --[negative]-->  COX-2
+  key      : 6071.18560.0.12
+  types    : Chemical → Gene
+  prob     : 0.7308
+  all_factuality_equal : False
+Factuality : E5 [INHIBITS]
+  subject  : T30 "NSAID" [PharmacologicSubstance]
+  object   : T31 "COX-2" [AminoAcidPeptideOrProtein]
+  NSAID matched : T30 "NSAID" [PharmacologicSubstance]
+  COX-2 matched  : T31 "COX-2" [AminoAcidPeptideOrProtein]
+  label    : Fact
+  match    : full  |  score=1.200  |  dir_ok=True
+--------------------------------------------------------------------------------
+Article    : 10463513
+iKraph     : COX-2  --[positive]-->  AE
+  key      : 12668.18560.2.21
+  types    : Gene → Disease
+  prob     : 0.8560
+  all_factuality_equal : False
+Factuality : E25 [ISA]
+  subject  : T112 "COX-2" [AminoAcidPeptideOrProtein]
+  object   : T113 "therapy" [TherapeuticOrPreventiveProcedure]
+  COX-2 matched : T112 "COX-2" [AminoAcidPeptideOrProtein]
+  AE matched  : no match
+  label    : Fact
+  match    : partial  |  score=0.500  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10463513
+iKraph     : COX-2  --[negative]-->  Arthritis
+  key      : 11078.507414.0.21
+  types    : Gene → Disease
+  prob     : 0.8560
+  all_factuality_equal : False
+Factuality : E5 [INHIBITS]
+  subject  : T30 "NSAID" [PharmacologicSubstance]
+  object   : T31 "COX-2" [AminoAcidPeptideOrProtein]
+  COX-2 matched : T31 "COX-2" [AminoAcidPeptideOrProtein]
+  Arthritis matched  : no match
+  label    : Fact
+  match    : partial  |  score=0.700  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10465709
+iKraph     : Alcohol  --[positive]-->  NF-kappaB
+  key      : 254335.119154.2.12
+  types    : Chemical → Gene
+  prob     : 0.8182
+  all_factuality_equal : False
+Factuality : E9 [CAUSES]
+  subject  : T39 "ethanol" [OrganicChemical]
+  object   : T34 "brain cortical damage" [InjuryOrPoisoning]
+  Alcohol matched : T39 "ethanol" [OrganicChemical]
+  NF-kappaB matched  : no match
+  label    : Fact
+  match    : partial  |  score=0.700  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10465709
+iKraph     : PDTC  --[negative]-->  NF-kappaB
+  key      : 32074.119154.0.12
+  types    : Chemical → Gene
+  prob     : 0.7846
+  all_factuality_equal : False
+Factuality : E4 [INHIBITS]
+  subject  : T11 "Pyrrolidine dithiocarbamate" [OrganicChemical]
+  object   : T14 "NF-kappaB" [AminoAcidPeptideOrProtein]
+  PDTC matched : no match
+  NF-kappaB matched  : T14 "NF-kappaB" [AminoAcidPeptideOrProtein]
+  label    : Fact
+  match    : partial  |  score=0.700  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10465709
+iKraph     : Alcohol  --[positive]-->  inflammatory cytokines
+  key      : 254335.432543.2.12
+  types    : Chemical → Gene
+  prob     : 0.7846
+  all_factuality_equal : False
+Factuality : E9 [CAUSES]
+  subject  : T39 "ethanol" [OrganicChemical]
+  object   : T34 "brain cortical damage" [InjuryOrPoisoning]
+  Alcohol matched : T39 "ethanol" [OrganicChemical]
+  inflammatory cytokines matched  : no match
+  label    : Fact
+  match    : partial  |  score=0.700  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10467627
+iKraph     : ACE  --[negative]-->  Microalbuminuria
+  key      : 437277.4252.0.21
+  types    : Gene → Disease
+  prob     : 0.8560
+  all_factuality_equal : False
+Factuality : E8 [PROCESS_OF]
+  subject  : T49 "microalbuminuria" [DiseaseOrSyndrome]
+  object   : T47 "patients" [PatientOrDisabledGroup]
+  ACE matched : no match
+  Microalbuminuria matched  : T49 "microalbuminuria" [DiseaseOrSyndrome]
+  label    : Fact
+  match    : partial  |  score=0.500  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10477209
+iKraph     : Metformin  --[negative]-->  Impaired Glucose Tolerance
+  key      : 320982.4987.0.12
+  types    : Chemical → Disease
+  prob     : 0.8182
+  all_factuality_equal : True  (uniform label: Fact)
+Factuality : E13 [TREATS]
+  subject  : T29 "metformin" [OrganicChemical]
+  object   : T28 "impaired glucose tolerance" [Finding]
+  Metformin matched : T29 "metformin" [OrganicChemical]
+  Impaired Glucose Tolerance matched  : T28 "impaired glucose tolerance" [Finding]
+  label    : Fact
+  match    : full  |  score=1.200  |  dir_ok=True
+--------------------------------------------------------------------------------
+Article    : 10477209
+iKraph     : Metformin  --[negative]-->  Insulin Resistance
+  key      : 320982.2521.0.12
+  types    : Chemical → Disease
+  prob     : 0.2545
+  all_factuality_equal : True  (uniform label: Fact)
+Factuality : E10 [TREATS]
+  subject  : T29 "metformin" [OrganicChemical]
+  object   : T27 "patients" [PatientOrDisabledGroup]
+  Metformin matched : T29 "metformin" [OrganicChemical]
+  Insulin Resistance matched  : no match
+  label    : Fact
+  match    : partial  |  score=0.700  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10477209
+iKraph     : Metformin  --[negative]-->  Obesity
+  key      : 320982.2147.0.12
+  types    : Chemical → Disease
+  prob     : 0.5746
+  all_factuality_equal : True  (uniform label: Fact)
+Factuality : E10 [TREATS]
+  subject  : T29 "metformin" [OrganicChemical]
+  object   : T27 "patients" [PatientOrDisabledGroup]
+  Metformin matched : T29 "metformin" [OrganicChemical]
+  Obesity matched  : no match
+  label    : Fact
+  match    : partial  |  score=0.700  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10478702
+iKraph     : ACE  --[negative]-->  Hypertension
+  key      : 3108.4252.0.21
+  types    : Gene → Disease
+  prob     : 0.8560
+  all_factuality_equal : True  (uniform label: Fact)
+Factuality : E2 [TREATS]
+  subject  : T18 "combination therapy" [TherapeuticOrPreventiveProcedure]
+  object   : T20 "hypertension" [DiseaseOrSyndrome]
+  ACE matched : no match
+  Hypertension matched  : T20 "hypertension" [DiseaseOrSyndrome]
+  label    : Fact
+  match    : partial  |  score=0.700  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10478702
+iKraph     : ACE  --[negative]-->  Hypertensive
+  key      : 1771.4252.0.21
+  types    : Gene → Disease
+  prob     : 0.8560
+  all_factuality_equal : True  (uniform label: Fact)
+Factuality : E2 [TREATS]
+  subject  : T18 "combination therapy" [TherapeuticOrPreventiveProcedure]
+  object   : T20 "hypertension" [DiseaseOrSyndrome]
+  ACE matched : no match
+  Hypertensive matched  : T20 "hypertension" [DiseaseOrSyndrome]
+  label    : Fact
+  match    : partial  |  score=0.617  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10480343
+iKraph     : G-CSF  --[negative]-->  Breast Cancer
+  key      : 2707.28731.0.21
+  types    : Gene → Disease
+  prob     : 0.7986
+  all_factuality_equal : True  (uniform label: Fact)
+Factuality : E3 [TREATS]
+  subject  : T8 "5-FU" [NucleicAcidNucleosideOrNucleotide]
+  object   : T10 "breast cancer" [NeoplasticProcess]
+  G-CSF matched : no match
+  Breast Cancer matched  : T10 "breast cancer" [NeoplasticProcess]
+  label    : Fact
+  match    : partial  |  score=0.700  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10480527
+iKraph     : Troglitazone  --[positive]-->  insulin
+  key      : 590809.1306.2.12
+  types    : Chemical → Gene
+  prob     : 0.2000
+  all_factuality_equal : True  (uniform label: Fact)
+Factuality : E13 [COEXISTS_WITH]
+  subject  : T52 "antidiabetic drugs" [PharmacologicSubstance]
+  object   : T49 "troglitazone" [OrganicChemical]
+  Troglitazone matched : T49 "troglitazone" [OrganicChemical]
+  insulin matched  : no match
+  label    : Fact
+  match    : partial  |  score=0.500  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10482838
+iKraph     : Glucocorticoid  --[negative]-->  VCAM-1
+  key      : 3087.433181.0.12
+  types    : Chemical → Gene
+  prob     : 0.5746
+  all_factuality_equal : True  (uniform label: Fact)
+Factuality : E1 [DISRUPTS]
+  subject  : T4 "Glucocorticoids" [Hormone]
+  object   : T8 "blood       eosinophil" [Cell]
+  Glucocorticoid matched : T4 "Glucocorticoids" [Hormone]
+  VCAM-1 matched  : no match
+  label    : Fact
+  match    : partial  |  score=0.700  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10485510
+iKraph     : Enalapril  --[negative]-->  ACE
+  key      : 547752.4252.0.12
+  types    : Chemical → Gene
+  prob     : 0.7308
+  all_factuality_equal : False
+Factuality : E20 [ISA]
+  subject  : T133 "enalapril" [AminoAcidPeptideOrProtein]
+  object   : T132 "antihypertensive       agents" [PharmacologicSubstance]
+  Enalapril matched : T133 "enalapril" [AminoAcidPeptideOrProtein]
+  ACE matched  : no match
+  label    : Fact
+  match    : partial  |  score=0.500  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10500312
+iKraph     : uPA  --[negative]-->  Unstable Angina
+  key      : 75378.3832.0.21
+  types    : Gene → Disease
+  prob     : 0.5746
+  all_factuality_equal : False
+Factuality : E4 [AFFECTS]
+  subject  : T11 "urokinase" [AminoAcidPeptideOrProtein]
+  object   : T12 "unstable angina" [DiseaseOrSyndrome]
+  uPA matched : no match
+  Unstable Angina matched  : T12 "unstable angina" [DiseaseOrSyndrome]
+  label    : Uncommitted
+  match    : partial  |  score=0.500  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10501189
+iKraph     : LPS  --[positive]-->  NF-kappaB
+  key      : 2590.119154.2.12
+  types    : Chemical → Gene
+  prob     : 0.7846
+  all_factuality_equal : False
+Factuality : E7 [LOCATION_OF]
+  subject  : T53 "cells" [Cell]
+  object   : T50 "NF-kappaB" [AminoAcidPeptideOrProtein]
+  LPS matched : no match
+  NF-kappaB matched  : T50 "NF-kappaB" [AminoAcidPeptideOrProtein]
+  label    : Fact
+  match    : partial  |  score=0.500  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10501189
+iKraph     : Estrogen  --[negative]-->  NF-kappaB
+  key      : 2508.119154.0.12
+  types    : Chemical → Gene
+  prob     : 0.2000
+  all_factuality_equal : False
+Factuality : E7 [LOCATION_OF]
+  subject  : T53 "cells" [Cell]
+  object   : T50 "NF-kappaB" [AminoAcidPeptideOrProtein]
+  Estrogen matched : no match
+  NF-kappaB matched  : T50 "NF-kappaB" [AminoAcidPeptideOrProtein]
+  label    : Fact
+  match    : partial  |  score=0.500  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10501189
+iKraph     : Sodium Salicylate  --[negative]-->  NF-kappaB
+  key      : 186760.119154.0.12
+  types    : Chemical → Gene
+  prob     : 0.6872
+  all_factuality_equal : False
+Factuality : E7 [LOCATION_OF]
+  subject  : T53 "cells" [Cell]
+  object   : T50 "NF-kappaB" [AminoAcidPeptideOrProtein]
+  Sodium Salicylate matched : no match
+  NF-kappaB matched  : T50 "NF-kappaB" [AminoAcidPeptideOrProtein]
+  label    : Fact
+  match    : partial  |  score=0.500  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10501189
+iKraph     : A Beta  --[positive]-->  NF-kappaB
+  key      : 578297.119154.2.12
+  types    : Chemical → Gene
+  prob     : 0.8182
+  all_factuality_equal : False
+Factuality : E7 [LOCATION_OF]
+  subject  : T53 "cells" [Cell]
+  object   : T50 "NF-kappaB" [AminoAcidPeptideOrProtein]
+  A Beta matched : no match
+  NF-kappaB matched  : T50 "NF-kappaB" [AminoAcidPeptideOrProtein]
+  label    : Fact
+  match    : partial  |  score=0.500  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10501189
+iKraph     : A Beta  --[positive]-->  IL-1β
+  key      : 578297.369908.2.12
+  types    : Chemical → Gene
+  prob     : 0.7846
+  all_factuality_equal : False
+Factuality : E4 [AFFECTS]
+  subject  : T22 "amyloid beta-peptide" [AminoAcidPeptideOrProtein]
+  object   : T28 "inflammation" [PathologicFunction]
+  A Beta matched : T22 "amyloid beta-peptide" [AminoAcidPeptideOrProtein]
+  IL-1β matched  : no match
+  label    : Possible
+  match    : partial  |  score=0.500  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10502218
+iKraph     : Metoprolol  --[negative]-->  Acute Myocardial Infarction
+  key      : 159076.1876.0.12
+  types    : Chemical → Disease
+  prob     : 0.4407
+  all_factuality_equal : False
+Factuality : E9 [USES]
+  subject  : T127 "Long-term treatment" [HealthCareActivity]
+  object   : T129 "metoprolol" [OrganicChemical]
+  Metoprolol matched : T129 "metoprolol" [OrganicChemical]
+  Acute Myocardial Infarction matched  : no match
+  label    : Fact
+  match    : partial  |  score=0.500  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10502218
+iKraph     : Metoprolol  --[negative]-->  Myocardial Infarction
+  key      : 159076.2461.0.12
+  types    : Chemical → Disease
+  prob     : 0.7308
+  all_factuality_equal : False
+Factuality : E9 [USES]
+  subject  : T127 "Long-term treatment" [HealthCareActivity]
+  object   : T129 "metoprolol" [OrganicChemical]
+  Metoprolol matched : T129 "metoprolol" [OrganicChemical]
+  Myocardial Infarction matched  : no match
+  label    : Fact
+  match    : partial  |  score=0.500  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10502218
+iKraph     : Metoprolol  --[negative]-->  Dilated Cardiomyopathy
+  key      : 159076.3772.0.12
+  types    : Chemical → Disease
+  prob     : 0.4407
+  all_factuality_equal : False
+Factuality : E9 [USES]
+  subject  : T127 "Long-term treatment" [HealthCareActivity]
+  object   : T129 "metoprolol" [OrganicChemical]
+  Metoprolol matched : T129 "metoprolol" [OrganicChemical]
+  Dilated Cardiomyopathy matched  : no match
+  label    : Fact
+  match    : partial  |  score=0.500  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10506854
+iKraph     : PGE1  --[negative]-->  ANP
+  key      : 2174.20451.0.12
+  types    : Chemical → Gene
+  prob     : 0.7308
+  all_factuality_equal : False
+Factuality : E17 [INHIBITS]
+  subject  : T146 "PGE1" [Eicosanoid]
+  object   : T147 "ANP" [AminoAcidPeptideOrProtein]
+  PGE1 matched : T146 "PGE1" [Eicosanoid]
+  ANP matched  : T147 "ANP" [AminoAcidPeptideOrProtein]
+  label    : Fact
+  match    : full  |  score=1.200  |  dir_ok=True
+--------------------------------------------------------------------------------
+Article    : 10512913
+iKraph     : rt-PA  --[negative]-->  Ischemic Stroke
+  key      : 49880.75691.0.21
+  types    : Gene → Disease
+  prob     : 0.5746
+  all_factuality_equal : True  (uniform label: Fact)
+Factuality : E1 [TREATS]
+  subject  : T2 "coagulation" [TherapeuticOrPreventiveProcedure]
+  object   : T5 "ischemic stroke" [DiseaseOrSyndrome]
+  rt-PA matched : no match
+  Ischemic Stroke matched  : T5 "ischemic stroke" [DiseaseOrSyndrome]
+  label    : Fact
+  match    : partial  |  score=0.700  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10516884
+iKraph     : Pramipexole  --[negative]-->  PD
+  key      : 493519.8518.0.12
+  types    : Chemical → Disease
+  prob     : 0.8182
+  all_factuality_equal : False
+Factuality : E6 [TREATS]
+  subject  : T10 "pramipexole" [OrganicChemical]
+  object   : T13 "advanced Parkinson's disease" [Finding]
+  Pramipexole matched : T10 "pramipexole" [OrganicChemical]
+  PD matched  : T13 "advanced Parkinson's disease" [Finding]
+  label    : Fact
+  match    : full  |  score=1.086  |  dir_ok=True
+--------------------------------------------------------------------------------
+Article    : 10517339
+iKraph     : MPA  --[negative]-->  PTHrP
+  key      : 77595.433838.0.12
+  types    : Chemical → Gene
+  prob     : 0.8182
+  all_factuality_equal : True  (uniform label: Fact)
+Factuality : E13 [INHIBITS]
+  subject  : T66 "PTHrP" [AminoAcidPeptideOrProtein]
+  object   : T68 "MPA" [Hormone]
+  MPA matched : T68 "MPA" [Hormone]
+  PTHrP matched  : T66 "PTHrP" [AminoAcidPeptideOrProtein]
+  label    : Fact
+  match    : reversed  |  score=1.200  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10520082
+iKraph     : Pranlukast  --[negative]-->  IL-4
+  key      : 409087.20065.0.12
+  types    : Chemical → Gene
+  prob     : 0.8182
+  all_factuality_equal : False
+Factuality : E17 [INHIBITS]
+  subject  : T87 "pranlukast" [OrganicChemical]
+  object   : T83 "leukotriene       receptors" [AminoAcidPeptideOrProtein]
+  Pranlukast matched : T87 "pranlukast" [OrganicChemical]
+  IL-4 matched  : no match
+  label    : Fact
+  match    : partial  |  score=0.700  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10520082
+iKraph     : Pranlukast  --[negative]-->  IL-3
+  key      : 409087.369909.0.12
+  types    : Chemical → Gene
+  prob     : 0.8182
+  all_factuality_equal : False
+Factuality : E17 [INHIBITS]
+  subject  : T87 "pranlukast" [OrganicChemical]
+  object   : T83 "leukotriene       receptors" [AminoAcidPeptideOrProtein]
+  Pranlukast matched : T87 "pranlukast" [OrganicChemical]
+  IL-3 matched  : no match
+  label    : Fact
+  match    : partial  |  score=0.700  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10520082
+iKraph     : Pranlukast  --[negative]-->  GM-CSF
+  key      : 409087.27673.0.12
+  types    : Chemical → Gene
+  prob     : 0.8182
+  all_factuality_equal : False
+Factuality : E17 [INHIBITS]
+  subject  : T87 "pranlukast" [OrganicChemical]
+  object   : T83 "leukotriene       receptors" [AminoAcidPeptideOrProtein]
+  Pranlukast matched : T87 "pranlukast" [OrganicChemical]
+  GM-CSF matched  : no match
+  label    : Fact
+  match    : partial  |  score=0.700  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10520082
+iKraph     : Pranlukast  --[negative]-->  IgG
+  key      : 409087.2650.0.12
+  types    : Chemical → Gene
+  prob     : 0.7308
+  all_factuality_equal : False
+Factuality : E17 [INHIBITS]
+  subject  : T87 "pranlukast" [OrganicChemical]
+  object   : T83 "leukotriene       receptors" [AminoAcidPeptideOrProtein]
+  Pranlukast matched : T87 "pranlukast" [OrganicChemical]
+  IgG matched  : no match
+  label    : Fact
+  match    : partial  |  score=0.700  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10520185
+iKraph     : Prednisolone  --[negative]-->  CD11b
+  key      : 249334.138751.0.12
+  types    : Chemical → Gene
+  prob     : 0.7846
+  all_factuality_equal : True  (uniform label: Fact)
+Factuality : E19 [INHIBITS]
+  subject  : T68 "prednisolone" [PharmacologicSubstance]
+  object   : T70 "CD11b" [GeneOrGenome]
+  Prednisolone matched : T68 "prednisolone" [PharmacologicSubstance]
+  CD11b matched  : T70 "CD11b" [GeneOrGenome]
+  label    : Fact
+  match    : full  |  score=1.200  |  dir_ok=True
+--------------------------------------------------------------------------------
+Article    : 10520445
+iKraph     : NSAID  --[negative]-->  COX-2
+  key      : 6071.507414.0.12
+  types    : Chemical → Gene
+  prob     : 0.7846
+  all_factuality_equal : True  (uniform label: Fact)
+Factuality : E2 [TREATS]
+  subject  : T5 "Nonsteroidal anti-inflammatory drugs" [PharmacologicSubstance]
+  object   : T9 "rheumatoid arthritis" [DiseaseOrSyndrome]
+  NSAID matched : T5 "Nonsteroidal anti-inflammatory drugs" [PharmacologicSubstance]
+  COX-2 matched  : no match
+  label    : Fact
+  match    : partial  |  score=0.700  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10520445
+iKraph     : NSAID  --[negative]-->  COX-1
+  key      : 6071.507416.0.12
+  types    : Chemical → Gene
+  prob     : 0.7308
+  all_factuality_equal : True  (uniform label: Fact)
+Factuality : E2 [TREATS]
+  subject  : T5 "Nonsteroidal anti-inflammatory drugs" [PharmacologicSubstance]
+  object   : T9 "rheumatoid arthritis" [DiseaseOrSyndrome]
+  NSAID matched : T5 "Nonsteroidal anti-inflammatory drugs" [PharmacologicSubstance]
+  COX-1 matched  : no match
+  label    : Fact
+  match    : partial  |  score=0.700  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10521924
+iKraph     : Doxorubicin  --[negative]-->  topoisomerase II
+  key      : 68659.144004.0.12
+  types    : Chemical → Gene
+  prob     : 0.7308
+  all_factuality_equal : False
+Factuality : E1 [ISA]
+  subject  : T19 "adriamycin" [OrganicChemical]
+  object   : T18 "topoisomerase II inhibitor" [PharmacologicSubstance]
+  Doxorubicin matched : no match
+  topoisomerase II matched  : T18 "topoisomerase II inhibitor" [PharmacologicSubstance]
+  label    : Fact
+  match    : partial  |  score=0.381  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10523338
+iKraph     : Amiloride  --[positive]-->  ENaC
+  key      : 1176893.473953.2.12
+  types    : Chemical → Gene
+  prob     : 0.5746
+  all_factuality_equal : True  (uniform label: Fact)
+Factuality : E3 [ASSOCIATED_WITH]
+  subject  : T21 "mutation" [GeneticFunction]
+  object   : T24 "epithelial sodium channel" [AminoAcidPeptideOrProtein]
+  Amiloride matched : no match
+  ENaC matched  : T24 "epithelial sodium channel" [AminoAcidPeptideOrProtein]
+  label    : Fact
+  match    : partial  |  score=0.700  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10524546
+iKraph     : Concanavalin A  --[positive]-->  IL-2
+  key      : 2638.57548.2.12
+  types    : Chemical → Gene
+  prob     : 0.7308
+  all_factuality_equal : False
+Factuality : E8 [INTERACTS_WITH]
+  subject  : T39 "procaterol" [OrganicChemical]
+  object   : T42 "IL-2" [AminoAcidPeptideOrProtein]
+  Concanavalin A matched : no match
+  IL-2 matched  : T42 "IL-2" [AminoAcidPeptideOrProtein]
+  label    : Fact
+  match    : partial  |  score=0.500  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10524546
+iKraph     : Concanavalin A  --[positive]-->  IL-4
+  key      : 2638.20065.2.12
+  types    : Chemical → Gene
+  prob     : 0.7308
+  all_factuality_equal : False
+Factuality : E8 [INTERACTS_WITH]
+  subject  : T39 "procaterol" [OrganicChemical]
+  object   : T42 "IL-2" [AminoAcidPeptideOrProtein]
+  Concanavalin A matched : no match
+  IL-4 matched  : T42 "IL-2" [AminoAcidPeptideOrProtein]
+  label    : Fact
+  match    : partial  |  score=0.375  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10530495
+iKraph     : IL-6  --[positive]-->  IBD
+  key      : 16802.57190.2.21
+  types    : Gene → Disease
+  prob     : 0.8360
+  all_factuality_equal : False
+Factuality : E4 [CAUSES]
+  subject  : T15 "IL-6" [AminoAcidPeptideOrProtein]
+  object   : T18 "inflammatory bowel disease" [DiseaseOrSyndrome]
+  IL-6 matched : T15 "IL-6" [AminoAcidPeptideOrProtein]
+  IBD matched  : T18 "inflammatory bowel disease" [DiseaseOrSyndrome]
+  label    : Possible
+  match    : full  |  score=1.200  |  dir_ok=True
+--------------------------------------------------------------------------------
+Article    : 10534217
+iKraph     : Bromocriptine  --[negative]-->  PD
+  key      : 5519.8518.0.12
+  types    : Chemical → Disease
+  prob     : 0.5746
+  all_factuality_equal : True  (uniform label: Fact)
+Factuality : E6 [TREATS]
+  subject  : T16 "bromocriptine" [OrganicChemical]
+  object   : T17 "Parkinson's disease" [DiseaseOrSyndrome]
+  Bromocriptine matched : T16 "bromocriptine" [OrganicChemical]
+  PD matched  : T17 "Parkinson's disease" [DiseaseOrSyndrome]
+  label    : Fact
+  match    : full  |  score=1.200  |  dir_ok=True
+--------------------------------------------------------------------------------
+Article    : 10539737
+iKraph     : Vitamin E  --[negative]-->  PD
+  key      : 75800.8518.0.12
+  types    : Chemical → Disease
+  prob     : 0.5746
+  all_factuality_equal : False
+Factuality : E12 [TREATS]
+  subject  : T29 "vitamin E" [Lipid]
+  object   : T34 "Parkinson disease" [DiseaseOrSyndrome]
+  Vitamin E matched : T29 "vitamin E" [Lipid]
+  PD matched  : T34 "Parkinson disease" [DiseaseOrSyndrome]
+  label    : Fact
+  match    : full  |  score=1.200  |  dir_ok=True
+--------------------------------------------------------------------------------
+Article    : 10539737
+iKraph     : Vitamin E  --[negative]-->  AD
+  key      : 75800.3651.0.12
+  types    : Chemical → Disease
+  prob     : 0.7308
+  all_factuality_equal : False
+Factuality : E14 [TREATS]
+  subject  : T29 "vitamin E" [Lipid]
+  object   : T35 "Alzheimer disease" [DiseaseOrSyndrome]
+  Vitamin E matched : T29 "vitamin E" [Lipid]
+  AD matched  : T35 "Alzheimer disease" [DiseaseOrSyndrome]
+  label    : Fact
+  match    : full  |  score=1.200  |  dir_ok=True
+--------------------------------------------------------------------------------
+Article    : 10540197
+iKraph     : Thalidomide  --[negative]-->  TNF-α
+  key      : 1112191.50375.0.12
+  types    : Chemical → Gene
+  prob     : 0.8333
+  all_factuality_equal : False
+Factuality : E28 [INHIBITS]
+  subject  : T137 "thalidomide" [HazardousOrPoisonousSubstance]
+  object   : T141 "IL-2" [GeneOrGenome]
+  Thalidomide matched : T137 "thalidomide" [HazardousOrPoisonousSubstance]
+  TNF-α matched  : no match
+  label    : Counterfact
+  match    : partial  |  score=0.700  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10540197
+iKraph     : Thalidomide  --[negative]-->  TNF-α
+  key      : 1112191.432413.0.12
+  types    : Chemical → Gene
+  prob     : 0.5746
+  all_factuality_equal : False
+Factuality : E28 [INHIBITS]
+  subject  : T137 "thalidomide" [HazardousOrPoisonousSubstance]
+  object   : T141 "IL-2" [GeneOrGenome]
+  Thalidomide matched : T137 "thalidomide" [HazardousOrPoisonousSubstance]
+  TNF-α matched  : no match
+  label    : Counterfact
+  match    : partial  |  score=0.700  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10545782
+iKraph     : Mn  --[positive]-->  PD
+  key      : 703002.8518.2.12
+  types    : Chemical → Disease
+  prob     : 0.8182
+  all_factuality_equal : False
+Factuality : E5 [PREDISPOSES]
+  subject  : T9 "iron" [BiologicallyActiveSubstance]
+  object   : T15 "Parkinson's disease" [DiseaseOrSyndrome]
+  Mn matched : no match
+  PD matched  : T15 "Parkinson's disease" [DiseaseOrSyndrome]
+  label    : Probable
+  match    : partial  |  score=0.700  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10545782
+iKraph     : Al  --[positive]-->  PD
+  key      : 190519.8518.2.12
+  types    : Chemical → Disease
+  prob     : 0.8182
+  all_factuality_equal : False
+Factuality : E2 [PREDISPOSES]
+  subject  : T12 "aluminum" [ElementIonOrIsotope]
+  object   : T15 "Parkinson's disease" [DiseaseOrSyndrome]
+  Al matched : T12 "aluminum" [ElementIonOrIsotope]
+  PD matched  : T15 "Parkinson's disease" [DiseaseOrSyndrome]
+  label    : Probable
+  match    : full  |  score=1.200  |  dir_ok=True
+--------------------------------------------------------------------------------
+Article    : 10545782
+iKraph     : Metals  --[positive]-->  PD
+  key      : 2250.8518.2.12
+  types    : Chemical → Disease
+  prob     : 0.8182
+  all_factuality_equal : False
+Factuality : E5 [PREDISPOSES]
+  subject  : T9 "iron" [BiologicallyActiveSubstance]
+  object   : T15 "Parkinson's disease" [DiseaseOrSyndrome]
+  Metals matched : no match
+  PD matched  : T15 "Parkinson's disease" [DiseaseOrSyndrome]
+  label    : Probable
+  match    : partial  |  score=0.700  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10545782
+iKraph     : Iron  --[positive]-->  PD
+  key      : 8945.8518.2.12
+  types    : Chemical → Disease
+  prob     : 0.8182
+  all_factuality_equal : False
+Factuality : E5 [PREDISPOSES]
+  subject  : T9 "iron" [BiologicallyActiveSubstance]
+  object   : T15 "Parkinson's disease" [DiseaseOrSyndrome]
+  Iron matched : T9 "iron" [BiologicallyActiveSubstance]
+  PD matched  : T15 "Parkinson's disease" [DiseaseOrSyndrome]
+  label    : Probable
+  match    : full  |  score=1.200  |  dir_ok=True
+--------------------------------------------------------------------------------
+Article    : 10545782
+iKraph     : Mercury  --[positive]-->  PD
+  key      : 3885.8518.2.12
+  types    : Chemical → Disease
+  prob     : 0.8182
+  all_factuality_equal : False
+Factuality : E4 [PREDISPOSES]
+  subject  : T10 "mercury" [ElementIonOrIsotope]
+  object   : T15 "Parkinson's disease" [DiseaseOrSyndrome]
+  Mercury matched : T10 "mercury" [ElementIonOrIsotope]
+  PD matched  : T15 "Parkinson's disease" [DiseaseOrSyndrome]
+  label    : Probable
+  match    : full  |  score=1.200  |  dir_ok=True
+--------------------------------------------------------------------------------
+Article    : 10545782
+iKraph     : Copper  --[positive]-->  PD
+  key      : 5655.8518.2.12
+  types    : Chemical → Disease
+  prob     : 0.8182
+  all_factuality_equal : False
+Factuality : E5 [PREDISPOSES]
+  subject  : T9 "iron" [BiologicallyActiveSubstance]
+  object   : T15 "Parkinson's disease" [DiseaseOrSyndrome]
+  Copper matched : no match
+  PD matched  : T15 "Parkinson's disease" [DiseaseOrSyndrome]
+  label    : Probable
+  match    : partial  |  score=0.700  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10545782
+iKraph     : Zinc  --[positive]-->  PD
+  key      : 57.8518.2.12
+  types    : Chemical → Disease
+  prob     : 0.8182
+  all_factuality_equal : False
+Factuality : E3 [PREDISPOSES]
+  subject  : T11 "zinc" [BiologicallyActiveSubstance]
+  object   : T15 "Parkinson's disease" [DiseaseOrSyndrome]
+  Zinc matched : T11 "zinc" [BiologicallyActiveSubstance]
+  PD matched  : T15 "Parkinson's disease" [DiseaseOrSyndrome]
+  label    : Probable
+  match    : full  |  score=1.200  |  dir_ok=True
+--------------------------------------------------------------------------------
+Article    : 10545782
+iKraph     : Lead  --[positive]-->  PD
+  key      : 9631.8518.2.12
+  types    : Chemical → Disease
+  prob     : 0.8182
+  all_factuality_equal : False
+Factuality : E5 [PREDISPOSES]
+  subject  : T9 "iron" [BiologicallyActiveSubstance]
+  object   : T15 "Parkinson's disease" [DiseaseOrSyndrome]
+  Lead matched : no match
+  PD matched  : T15 "Parkinson's disease" [DiseaseOrSyndrome]
+  label    : Probable
+  match    : partial  |  score=0.700  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10546697
+iKraph     : leptin  --[negative]-->  Obesity
+  key      : 2147.52846.0.21
+  types    : Gene → Disease
+  prob     : 0.8360
+  all_factuality_equal : False
+Factuality : E11 [TREATS]
+  subject  : T171 "leptin" [AminoAcidPeptideOrProtein]
+  object   : T176 "obesity" [DiseaseOrSyndrome]
+  leptin matched : T171 "leptin" [AminoAcidPeptideOrProtein]
+  Obesity matched  : T176 "obesity" [DiseaseOrSyndrome]
+  label    : Possible
+  match    : full  |  score=1.200  |  dir_ok=True
+--------------------------------------------------------------------------------
+Article    : 10548910
+iKraph     : tPA  --[negative]-->  Stroke
+  key      : 42268.22151.0.21
+  types    : Gene → Disease
+  prob     : 0.4245
+  all_factuality_equal : False
+Factuality : E11 [TREATS]
+  subject  : T60 "t-PA" [AminoAcidPeptideOrProtein]
+  object   : T63 "occlusion" [PathologicFunction]
+  tPA matched : T60 "t-PA" [AminoAcidPeptideOrProtein]
+  Stroke matched  : no match
+  label    : Possible
+  match    : partial  |  score=0.629  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10548910
+iKraph     : tPA  --[negative]-->  Basilar Artery Occlusion
+  key      : 196993.22151.0.21
+  types    : Gene → Disease
+  prob     : 0.5746
+  all_factuality_equal : False
+Factuality : E1 [TREATS]
+  subject  : T2 "tissue plasminogen        activator" [AminoAcidPeptideOrProtein]
+  object   : T1 "basilar artery occlusion" [AnatomicalAbnormality]
+  tPA matched : no match
+  Basilar Artery Occlusion matched  : T1 "basilar artery occlusion" [AnatomicalAbnormality]
+  label    : Fact
+  match    : partial  |  score=0.700  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10559029
+iKraph     : tPA  --[negative]-->  Ischemia
+  key      : 2239.22151.0.21
+  types    : Gene → Disease
+  prob     : 0.5025
+  all_factuality_equal : True  (uniform label: Fact)
+Factuality : E8 [AFFECTS]
+  subject  : T54 "tPA" [AminoAcidPeptideOrProtein]
+  object   : T56 "brain thrombosis" [DiseaseOrSyndrome]
+  tPA matched : T54 "tPA" [AminoAcidPeptideOrProtein]
+  Ischemia matched  : no match
+  label    : Fact
+  match    : partial  |  score=0.500  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10559029
+iKraph     : tPA  --[negative]-->  Stroke
+  key      : 42268.85673.0.21
+  types    : Gene → Disease
+  prob     : 0.8560
+  all_factuality_equal : True  (uniform label: Fact)
+Factuality : E6 [TREATS]
+  subject  : T29 "thrombolytic tPA therapy" [TherapeuticOrPreventiveProcedure]
+  object   : T30 "stroke" [DiseaseOrSyndrome]
+  tPA matched : no match
+  Stroke matched  : T30 "stroke" [DiseaseOrSyndrome]
+  label    : Fact
+  match    : partial  |  score=0.700  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10559029
+iKraph     : tPA  --[negative]-->  Infarct
+  key      : 6225.85673.0.21
+  types    : Gene → Disease
+  prob     : 0.2545
+  all_factuality_equal : True  (uniform label: Fact)
+Factuality : E8 [AFFECTS]
+  subject  : T54 "tPA" [AminoAcidPeptideOrProtein]
+  object   : T56 "brain thrombosis" [DiseaseOrSyndrome]
+  tPA matched : T54 "tPA" [AminoAcidPeptideOrProtein]
+  Infarct matched  : no match
+  label    : Fact
+  match    : partial  |  score=0.500  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10559029
+iKraph     : tPA  --[negative]-->  Cerebral Infarction
+  key      : 6338.85673.0.21
+  types    : Gene → Disease
+  prob     : 0.8560
+  all_factuality_equal : True  (uniform label: Fact)
+Factuality : E4 [TREATS]
+  subject  : T20 "tissue plasminogen activator" [AminoAcidPeptideOrProtein]
+  object   : T26 "cerebral       infarction" [DiseaseOrSyndrome]
+  tPA matched : no match
+  Cerebral Infarction matched  : T26 "cerebral       infarction" [DiseaseOrSyndrome]
+  label    : Fact
+  match    : partial  |  score=0.700  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10562904
+iKraph     : Sildenafil  --[negative]-->  PDE5
+  key      : 2307810.463637.0.12
+  types    : Chemical → Gene
+  prob     : 0.7846
+  all_factuality_equal : False
+Factuality : E3 [INTERACTS_WITH]
+  subject  : T5 "Sildenafil" [OrganicChemical]
+  object   : T9 "vasodilatory" [PharmacologicSubstance]
+  Sildenafil matched : T5 "Sildenafil" [OrganicChemical]
+  PDE5 matched  : no match
+  label    : Fact
+  match    : partial  |  score=0.500  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10567187
+iKraph     : Dopamine  --[positive]-->  glycoprotein
+  key      : 6700.425.2.12
+  types    : Chemical → Gene
+  prob     : 0.4245
+  all_factuality_equal : False
+Factuality : E8 [LOCATION_OF]
+  subject  : T41 "basolateral membranes" [CellComponent]
+  object   : T35 "dopamine receptors" [AminoAcidPeptideOrProtein]
+  Dopamine matched : T35 "dopamine receptors" [AminoAcidPeptideOrProtein]
+  glycoprotein matched  : no match
+  label    : Fact
+  match    : partial  |  score=0.500  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10567187
+iKraph     : Dopamine  --[negative]-->  SP
+  key      : 6700.745.0.12
+  types    : Chemical → Gene
+  prob     : 0.8182
+  all_factuality_equal : False
+Factuality : E8 [LOCATION_OF]
+  subject  : T41 "basolateral membranes" [CellComponent]
+  object   : T35 "dopamine receptors" [AminoAcidPeptideOrProtein]
+  Dopamine matched : T35 "dopamine receptors" [AminoAcidPeptideOrProtein]
+  SP matched  : no match
+  label    : Fact
+  match    : partial  |  score=0.500  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10567187
+iKraph     : SKF 38393  --[positive]-->  glycoprotein
+  key      : 34753.425.2.12
+  types    : Chemical → Gene
+  prob     : 0.5746
+  all_factuality_equal : False
+Factuality : E7 [LOCATION_OF]
+  subject  : T41 "basolateral membranes" [CellComponent]
+  object   : T36 "G proteins" [AminoAcidPeptideOrProtein]
+  SKF 38393 matched : no match
+  glycoprotein matched  : T36 "G proteins" [AminoAcidPeptideOrProtein]
+  label    : Fact
+  match    : partial  |  score=0.364  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10572628
+iKraph     : Con A  --[positive]-->  IL-2
+  key      : 3008.57548.2.12
+  types    : Chemical → Gene
+  prob     : 0.8182
+  all_factuality_equal : False
+Factuality : E11 [STIMULATES]
+  subject  : T75 "Candida antigen" [ImmunologicFactor]
+  object   : T76 "IL-2" [GeneOrGenome]
+  Con A matched : no match
+  IL-2 matched  : T76 "IL-2" [GeneOrGenome]
+  label    : Fact
+  match    : partial  |  score=0.700  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10572628
+iKraph     : Isoproterenol  --[negative]-->  IL-2
+  key      : 13227.57548.0.12
+  types    : Chemical → Gene
+  prob     : 0.4245
+  all_factuality_equal : False
+Factuality : E1 [INTERACTS_WITH]
+  subject  : T2 "isoproterenol" [OrganicChemical]
+  object   : T3 "IL-2" [GeneOrGenome]
+  Isoproterenol matched : T2 "isoproterenol" [OrganicChemical]
+  IL-2 matched  : T3 "IL-2" [GeneOrGenome]
+  label    : Uncommitted
+  match    : full  |  score=1.000  |  dir_ok=True
+--------------------------------------------------------------------------------
+Article    : 10575908
+iKraph     : Folate  --[negative]-->  Pancreatic Cancer
+  key      : 4247.35951.0.12
+  types    : Chemical → Disease
+  prob     : 0.7308
+  all_factuality_equal : True  (uniform label: Fact)
+Factuality : E4 [PREVENTS]
+  subject  : T23 "folate" [OrganicChemical]
+  object   : T25 "macrocytic anemia" [DiseaseOrSyndrome]
+  Folate matched : T23 "folate" [OrganicChemical]
+  Pancreatic Cancer matched  : no match
+  label    : Fact
+  match    : partial  |  score=0.700  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10577446
+iKraph     : Ecadotril  --[negative]-->  CD10
+  key      : 583671.93174.0.12
+  types    : Chemical → Gene
+  prob     : 0.7308
+  all_factuality_equal : False
+Factuality : E6 [TREATS]
+  subject  : T3 "ecadotril" [AminoAcidPeptideOrProtein]
+  object   : T7 "heart failure" [DiseaseOrSyndrome]
+  Ecadotril matched : T3 "ecadotril" [AminoAcidPeptideOrProtein]
+  CD10 matched  : no match
+  label    : Fact
+  match    : partial  |  score=0.700  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10580457
+iKraph     : Celecoxib  --[negative]-->  COX-2
+  key      : 72134.507414.0.12
+  types    : Chemical → Gene
+  prob     : 0.7846
+  all_factuality_equal : False
+Factuality : E2 [INHIBITS]
+  subject  : T12 "celecoxib" [OrganicChemical]
+  object   : T13 "cyclooxygenase 2" [AminoAcidPeptideOrProtein]
+  Celecoxib matched : T12 "celecoxib" [OrganicChemical]
+  COX-2 matched  : T13 "cyclooxygenase 2" [AminoAcidPeptideOrProtein]
+  label    : Fact
+  match    : full  |  score=1.200  |  dir_ok=True
+--------------------------------------------------------------------------------
+Article    : 10580457
+iKraph     : Celecoxib  --[negative]-->  COI
+  key      : 72134.690.0.12
+  types    : Chemical → Gene
+  prob     : 0.2000
+  all_factuality_equal : False
+Factuality : E22 [TREATS]
+  subject  : T138 "celecoxib" [OrganicChemical]
+  object   : T140 "rheumatoid arthritis" [DiseaseOrSyndrome]
+  Celecoxib matched : T138 "celecoxib" [OrganicChemical]
+  COI matched  : no match
+  label    : Fact
+  match    : partial  |  score=0.700  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10590183
+iKraph     : Heparin  --[negative]-->  FPA
+  key      : 202330.53548.0.12
+  types    : Chemical → Gene
+  prob     : 0.7308
+  all_factuality_equal : True  (uniform label: Fact)
+Factuality : E11 [LOCATION_OF]
+  subject  : T80 "patients" [PatientOrDisabledGroup]
+  object   : T75 "FPA" [AminoAcidPeptideOrProtein]
+  Heparin matched : no match
+  FPA matched  : T75 "FPA" [AminoAcidPeptideOrProtein]
+  label    : Fact
+  match    : partial  |  score=0.500  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10600272
+iKraph     : Amlodipine  --[negative]-->  Hypertension
+  key      : 363100.3108.0.12
+  types    : Chemical → Disease
+  prob     : 0.7308
+  all_factuality_equal : True  (uniform label: Fact)
+Factuality : E2 [TREATS]
+  subject  : T7 "amlodipine" [OrganicChemical]
+  object   : T9 "hypertension" [DiseaseOrSyndrome]
+  Amlodipine matched : T7 "amlodipine" [OrganicChemical]
+  Hypertension matched  : T9 "hypertension" [DiseaseOrSyndrome]
+  label    : Fact
+  match    : full  |  score=1.200  |  dir_ok=True
+--------------------------------------------------------------------------------
+Article    : 10600272
+iKraph     : Amlodipine  --[negative]-->  Hypertensive
+  key      : 363100.1771.0.12
+  types    : Chemical → Disease
+  prob     : 0.8182
+  all_factuality_equal : True  (uniform label: Fact)
+Factuality : E27 [TREATS]
+  subject  : T143 "amlodipine" [OrganicChemical]
+  object   : T145 "hypertensive" [Finding]
+  Amlodipine matched : T143 "amlodipine" [OrganicChemical]
+  Hypertensive matched  : T145 "hypertensive" [Finding]
+  label    : Fact
+  match    : full  |  score=1.200  |  dir_ok=True
+--------------------------------------------------------------------------------
+Article    : 10600272
+iKraph     : Amlodipine  --[negative]-->  PAI-1
+  key      : 363100.16885.0.12
+  types    : Chemical → Gene
+  prob     : 0.8182
+  all_factuality_equal : True  (uniform label: Fact)
+Factuality : E27 [TREATS]
+  subject  : T143 "amlodipine" [OrganicChemical]
+  object   : T145 "hypertensive" [Finding]
+  Amlodipine matched : T143 "amlodipine" [OrganicChemical]
+  PAI-1 matched  : no match
+  label    : Fact
+  match    : partial  |  score=0.700  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10600272
+iKraph     : Amlodipine  --[positive]-->  t-PA
+  key      : 363100.6768.2.12
+  types    : Chemical → Gene
+  prob     : 0.5025
+  all_factuality_equal : True  (uniform label: Fact)
+Factuality : E1 [USES]
+  subject  : T8 "treatment" [TherapeuticOrPreventiveProcedure]
+  object   : T7 "amlodipine" [OrganicChemical]
+  Amlodipine matched : T7 "amlodipine" [OrganicChemical]
+  t-PA matched  : no match
+  label    : Fact
+  match    : partial  |  score=0.500  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10604861
+iKraph     : Tolbutamide  --[negative]-->  glutathione reductase
+  key      : 1571699.709.0.12
+  types    : Chemical → Gene
+  prob     : 0.8182
+  all_factuality_equal : False
+Factuality : E12 [INHIBITS]
+  subject  : T64 "TOLB" [OrganicChemical]
+  object   : T66 "GR" [AminoAcidPeptideOrProtein]
+  Tolbutamide matched : no match
+  glutathione reductase matched  : T66 "GR" [AminoAcidPeptideOrProtein]
+  label    : Counterfact
+  match    : partial  |  score=0.600  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10608918
+iKraph     : Acetyl-L-Carnitine  --[negative]-->  AD
+  key      : 307.3651.0.12
+  types    : Chemical → Disease
+  prob     : 0.7308
+  all_factuality_equal : False
+Factuality : E13 [TREATS]
+  subject  : T43 "ALC" [OrganicChemical]
+  object   : T46 "Alzheimer's dementia" [DiseaseOrSyndrome]
+  Acetyl-L-Carnitine matched : no match
+  AD matched  : T46 "Alzheimer's dementia" [DiseaseOrSyndrome]
+  label    : Possible
+  match    : partial  |  score=0.561  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10610744
+iKraph     : ACE  --[negative]-->  Congestive Heart Failure
+  key      : 4266.4252.0.21
+  types    : Gene → Disease
+  prob     : 0.8560
+  all_factuality_equal : True  (uniform label: Fact)
+Factuality : E5 [TREATS]
+  subject  : T6 "therapy" [TherapeuticOrPreventiveProcedure]
+  object   : T8 "congestive heart failure" [DiseaseOrSyndrome]
+  ACE matched : no match
+  Congestive Heart Failure matched  : T8 "congestive heart failure" [DiseaseOrSyndrome]
+  label    : Fact
+  match    : partial  |  score=0.700  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10610744
+iKraph     : ACE  --[negative]-->  Heart Failure
+  key      : 3053.4252.0.21
+  types    : Gene → Disease
+  prob     : 0.8560
+  all_factuality_equal : True  (uniform label: Fact)
+Factuality : E10 [TREATS]
+  subject  : T22 "therapy" [TherapeuticOrPreventiveProcedure]
+  object   : T24 "heart failure" [DiseaseOrSyndrome]
+  ACE matched : no match
+  Heart Failure matched  : T24 "heart failure" [DiseaseOrSyndrome]
+  label    : Fact
+  match    : partial  |  score=0.700  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10614849
+iKraph     : ACE  --[negative]-->  Hypertension
+  key      : 3108.4252.0.21
+  types    : Gene → Disease
+  prob     : 0.8560
+  all_factuality_equal : False
+Factuality : E8 [TREATS]
+  subject  : T39 "angiotensin-converting enzyme inhibitor" [PharmacologicSubstance]
+  object   : T40 "hypertension" [DiseaseOrSyndrome]
+  ACE matched : no match
+  Hypertension matched  : T40 "hypertension" [DiseaseOrSyndrome]
+  label    : Fact
+  match    : partial  |  score=0.700  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10617996
+iKraph     : Nonsteroidal Antiinflammatory Drugs  --[negative]-->  COX-2
+  key      : 66115.18560.0.12
+  types    : Chemical → Gene
+  prob     : 0.7308
+  all_factuality_equal : True  (uniform label: Fact)
+Factuality : E1 [TREATS]
+  subject  : T14 "Nonsteroidal antiinflammatory drugs" [PharmacologicSubstance]
+  object   : T15 "rheumatoid arthritis" [DiseaseOrSyndrome]
+  Nonsteroidal Antiinflammatory Drugs matched : T14 "Nonsteroidal antiinflammatory drugs" [PharmacologicSubstance]
+  COX-2 matched  : no match
+  label    : Fact
+  match    : partial  |  score=0.700  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10623444
+iKraph     : LPS  --[positive]-->  IL-1β
+  key      : 2590.369908.2.12
+  types    : Chemical → Gene
+  prob     : 0.7308
+  all_factuality_equal : True  (uniform label: Fact)
+Factuality : E2 [PRODUCES]
+  subject  : T6 "mononuclear cells" [Cell]
+  object   : T4 "IL-10" [AminoAcidPeptideOrProtein]
+  LPS matched : no match
+  IL-1β matched  : T4 "IL-10" [AminoAcidPeptideOrProtein]
+  label    : Fact
+  match    : partial  |  score=0.644  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10623444
+iKraph     : LPS  --[positive]-->  IL-1β
+  key      : 2978.369908.2.12
+  types    : Chemical → Gene
+  prob     : 0.7846
+  all_factuality_equal : True  (uniform label: Fact)
+Factuality : E2 [PRODUCES]
+  subject  : T6 "mononuclear cells" [Cell]
+  object   : T4 "IL-10" [AminoAcidPeptideOrProtein]
+  LPS matched : no match
+  IL-1β matched  : T4 "IL-10" [AminoAcidPeptideOrProtein]
+  label    : Fact
+  match    : partial  |  score=0.644  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10623444
+iKraph     : Prednisolone  --[negative]-->  IL-1β
+  key      : 249334.369908.0.12
+  types    : Chemical → Gene
+  prob     : 0.7308
+  all_factuality_equal : True  (uniform label: Fact)
+Factuality : E18 [TREATS]
+  subject  : T67 "prednisolone" [PharmacologicSubstance]
+  object   : T66 "patients" [PatientOrDisabledGroup]
+  Prednisolone matched : T67 "prednisolone" [PharmacologicSubstance]
+  IL-1β matched  : no match
+  label    : Fact
+  match    : partial  |  score=0.700  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10623444
+iKraph     : IgG  --[negative]-->  IL-1β
+  key      : 18612.369908.0.12
+  types    : Chemical → Gene
+  prob     : 0.5746
+  all_factuality_equal : True  (uniform label: Fact)
+Factuality : E6 [ISA]
+  subject  : T23 "IL)-1" [AminoAcidPeptideOrProtein]
+  object   : T22 "interleukin" [AminoAcidPeptideOrProtein]
+  IgG matched : no match
+  IL-1β matched  : T23 "IL)-1" [AminoAcidPeptideOrProtein]
+  label    : Fact
+  match    : partial  |  score=0.500  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10630380
+iKraph     : insulin  --[negative]-->  Diabetes Mellitus
+  key      : 1304.1306.0.21
+  types    : Gene → Disease
+  prob     : 0.4375
+  all_factuality_equal : False
+Factuality : E15 [TREATS]
+  subject  : T93 "treatment" [TherapeuticOrPreventiveProcedure]
+  object   : T95 "diabetes mellitus" [DiseaseOrSyndrome]
+  insulin matched : no match
+  Diabetes Mellitus matched  : T95 "diabetes mellitus" [DiseaseOrSyndrome]
+  label    : Possible
+  match    : partial  |  score=0.700  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10630380
+iKraph     : Peptide  --[positive]-->  insulin
+  key      : 240111.1306.2.12
+  types    : Chemical → Gene
+  prob     : 0.2000
+  all_factuality_equal : False
+Factuality : E3 [STIMULATES]
+  subject  : T31 "GLP-1" [AminoAcidPeptideOrProtein]
+  object   : T32 "insulin" [AminoAcidPeptideOrProtein]
+  Peptide matched : no match
+  insulin matched  : T32 "insulin" [AminoAcidPeptideOrProtein]
+  label    : Fact
+  match    : partial  |  score=0.700  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10630380
+iKraph     : glucagon  --[negative]-->  Diabetes Mellitus
+  key      : 1304.7557.0.21
+  types    : Gene → Disease
+  prob     : 0.7308
+  all_factuality_equal : False
+Factuality : E15 [TREATS]
+  subject  : T93 "treatment" [TherapeuticOrPreventiveProcedure]
+  object   : T95 "diabetes mellitus" [DiseaseOrSyndrome]
+  glucagon matched : no match
+  Diabetes Mellitus matched  : T95 "diabetes mellitus" [DiseaseOrSyndrome]
+  label    : Possible
+  match    : partial  |  score=0.700  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10630380
+iKraph     : (7-36)amide  --[negative]-->  glucagon
+  key      : 455656.2171.0.12
+  types    : Chemical → Gene
+  prob     : 0.5746
+  all_factuality_equal : False
+Factuality : E4 [INHIBITS]
+  subject  : T24 "amide" [OrganicChemical]
+  object   : T33 "glucagon" [AminoAcidPeptideOrProtein]
+  (7-36)amide matched : T24 "amide" [OrganicChemical]
+  glucagon matched  : T33 "glucagon" [AminoAcidPeptideOrProtein]
+  label    : Fact
+  match    : full  |  score=1.057  |  dir_ok=True
+--------------------------------------------------------------------------------
+Article    : 10630380
+iKraph     : (7-36)amide  --[positive]-->  insulin
+  key      : 455656.1306.2.12
+  types    : Chemical → Gene
+  prob     : 0.4245
+  all_factuality_equal : False
+Factuality : E3 [STIMULATES]
+  subject  : T31 "GLP-1" [AminoAcidPeptideOrProtein]
+  object   : T32 "insulin" [AminoAcidPeptideOrProtein]
+  (7-36)amide matched : no match
+  insulin matched  : T32 "insulin" [AminoAcidPeptideOrProtein]
+  label    : Fact
+  match    : partial  |  score=0.700  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10630380
+iKraph     : glucagon  --[negative]-->  Type 2 Diabetes
+  key      : 2899.7557.0.21
+  types    : Gene → Disease
+  prob     : 0.7846
+  all_factuality_equal : False
+Factuality : E5 [TREATS]
+  subject  : T33 "glucagon" [AminoAcidPeptideOrProtein]
+  object   : T35 "patients" [PatientOrDisabledGroup]
+  glucagon matched : T33 "glucagon" [AminoAcidPeptideOrProtein]
+  Type 2 Diabetes matched  : no match
+  label    : Fact
+  match    : partial  |  score=0.700  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10634242
+iKraph     : Bromocriptine  --[negative]-->  PD
+  key      : 5519.8518.0.12
+  types    : Chemical → Disease
+  prob     : 0.8182
+  all_factuality_equal : False
+Factuality : E10 [TREATS]
+  subject  : T15 "bromocriptine" [OrganicChemical]
+  object   : T19 "Parkinson's disease" [DiseaseOrSyndrome]
+  Bromocriptine matched : T15 "bromocriptine" [OrganicChemical]
+  PD matched  : T19 "Parkinson's disease" [DiseaseOrSyndrome]
+  label    : Fact
+  match    : full  |  score=1.200  |  dir_ok=True
+--------------------------------------------------------------------------------
+Article    : 10634965
+iKraph     : Metformin  --[negative]-->  Type 2 Diabetes
+  key      : 320982.2899.0.12
+  types    : Chemical → Disease
+  prob     : 0.8182
+  all_factuality_equal : True  (uniform label: Fact)
+Factuality : E2 [TREATS]
+  subject  : T7 "metformin" [OrganicChemical]
+  object   : T6 "type 2 diabetes" [DiseaseOrSyndrome]
+  Metformin matched : T7 "metformin" [OrganicChemical]
+  Type 2 Diabetes matched  : T6 "type 2 diabetes" [DiseaseOrSyndrome]
+  label    : Fact
+  match    : full  |  score=1.200  |  dir_ok=True
+--------------------------------------------------------------------------------
+Article    : 10634965
+iKraph     : Metformin  --[negative]-->  insulin
+  key      : 320982.1306.0.12
+  types    : Chemical → Gene
+  prob     : 0.7986
+  all_factuality_equal : True  (uniform label: Fact)
+Factuality : E2 [TREATS]
+  subject  : T7 "metformin" [OrganicChemical]
+  object   : T6 "type 2 diabetes" [DiseaseOrSyndrome]
+  Metformin matched : T7 "metformin" [OrganicChemical]
+  insulin matched  : no match
+  label    : Fact
+  match    : partial  |  score=0.700  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10634965
+iKraph     : Metformin  --[negative]-->  Insulin Resistance
+  key      : 320982.2521.0.12
+  types    : Chemical → Disease
+  prob     : 0.2941
+  all_factuality_equal : True  (uniform label: Fact)
+Factuality : E2 [TREATS]
+  subject  : T7 "metformin" [OrganicChemical]
+  object   : T6 "type 2 diabetes" [DiseaseOrSyndrome]
+  Metformin matched : T7 "metformin" [OrganicChemical]
+  Insulin Resistance matched  : no match
+  label    : Fact
+  match    : partial  |  score=0.700  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10634965
+iKraph     : Metformin  --[negative]-->  PKD1
+  key      : 320982.437167.0.12
+  types    : Chemical → Gene
+  prob     : 0.8182
+  all_factuality_equal : True  (uniform label: Fact)
+Factuality : E2 [TREATS]
+  subject  : T7 "metformin" [OrganicChemical]
+  object   : T6 "type 2 diabetes" [DiseaseOrSyndrome]
+  Metformin matched : T7 "metformin" [OrganicChemical]
+  PKD1 matched  : no match
+  label    : Fact
+  match    : partial  |  score=0.700  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10641990
+iKraph     : Levodopa  --[negative]-->  PD
+  key      : 21312.8518.0.12
+  types    : Chemical → Disease
+  prob     : 0.8182
+  all_factuality_equal : True  (uniform label: Fact)
+Factuality : E4 [TREATS]
+  subject  : T5 "Levodopa" [AminoAcidPeptideOrProtein]
+  object   : T10 "Parkinson's disease" [DiseaseOrSyndrome]
+  Levodopa matched : T5 "Levodopa" [AminoAcidPeptideOrProtein]
+  PD matched  : T10 "Parkinson's disease" [DiseaseOrSyndrome]
+  label    : Fact
+  match    : full  |  score=1.200  |  dir_ok=True
+--------------------------------------------------------------------------------
+Article    : 10641990
+iKraph     : Dopamine Agonists  --[negative]-->  PD
+  key      : 9222.8518.0.12
+  types    : Chemical → Disease
+  prob     : 0.7308
+  all_factuality_equal : True  (uniform label: Fact)
+Factuality : E1 [TREATS]
+  subject  : T2 "pharmacotherapy" [TherapeuticOrPreventiveProcedure]
+  object   : T3 "Parkinson's disease" [DiseaseOrSyndrome]
+  Dopamine Agonists matched : no match
+  PD matched  : T3 "Parkinson's disease" [DiseaseOrSyndrome]
+  label    : Fact
+  match    : partial  |  score=0.700  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10641990
+iKraph     : Agonist  --[negative]-->  PD
+  key      : 16016.8518.0.12
+  types    : Chemical → Disease
+  prob     : 0.7308
+  all_factuality_equal : True  (uniform label: Fact)
+Factuality : E1 [TREATS]
+  subject  : T2 "pharmacotherapy" [TherapeuticOrPreventiveProcedure]
+  object   : T3 "Parkinson's disease" [DiseaseOrSyndrome]
+  Agonist matched : no match
+  PD matched  : T3 "Parkinson's disease" [DiseaseOrSyndrome]
+  label    : Fact
+  match    : partial  |  score=0.700  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10643226
+iKraph     : Metformin  --[negative]-->  Type 2 Diabetes
+  key      : 320982.2899.0.12
+  types    : Chemical → Disease
+  prob     : 0.7308
+  all_factuality_equal : False
+Factuality : E9 [TREATS]
+  subject  : T50 "metformin" [OrganicChemical]
+  object   : T52 "type II diabetes" [DiseaseOrSyndrome]
+  Metformin matched : T50 "metformin" [OrganicChemical]
+  Type 2 Diabetes matched  : T52 "type II diabetes" [DiseaseOrSyndrome]
+  label    : Fact
+  match    : full  |  score=1.200  |  dir_ok=True
+--------------------------------------------------------------------------------
+Article    : 10643226
+iKraph     : Metformin  --[negative]-->  Insulin Resistance
+  key      : 320982.2521.0.12
+  types    : Chemical → Disease
+  prob     : 0.7308
+  all_factuality_equal : False
+Factuality : E3 [PREVENTS]
+  subject  : T18 "metformin" [OrganicChemical]
+  object   : T20 "insulin resistance" [PathologicFunction]
+  Metformin matched : T18 "metformin" [OrganicChemical]
+  Insulin Resistance matched  : T20 "insulin resistance" [PathologicFunction]
+  label    : Probable
+  match    : full  |  score=1.200  |  dir_ok=True
+--------------------------------------------------------------------------------
+Article    : 10643226
+iKraph     : insulin  --[negative]-->  Type 2 Diabetes
+  key      : 2899.1306.0.21
+  types    : Gene → Disease
+  prob     : 0.5025
+  all_factuality_equal : False
+Factuality : E10 [TREATS]
+  subject  : T49 "insulin" [AminoAcidPeptideOrProtein]
+  object   : T52 "type II diabetes" [DiseaseOrSyndrome]
+  insulin matched : T49 "insulin" [AminoAcidPeptideOrProtein]
+  Type 2 Diabetes matched  : T52 "type II diabetes" [DiseaseOrSyndrome]
+  label    : Fact
+  match    : full  |  score=1.200  |  dir_ok=True
+--------------------------------------------------------------------------------
+Article    : 10643226
+iKraph     : Metformin  --[negative]-->  Weight Gain
+  key      : 320982.6763.0.12
+  types    : Chemical → Disease
+  prob     : 0.7308
+  all_factuality_equal : False
+Factuality : E9 [TREATS]
+  subject  : T50 "metformin" [OrganicChemical]
+  object   : T52 "type II diabetes" [DiseaseOrSyndrome]
+  Metformin matched : T50 "metformin" [OrganicChemical]
+  Weight Gain matched  : no match
+  label    : Fact
+  match    : partial  |  score=0.700  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10643226
+iKraph     : insulin  --[negative]-->  Glycaemic
+  key      : 59256.1306.0.21
+  types    : Gene → Disease
+  prob     : 0.4407
+  all_factuality_equal : False
+Factuality : E10 [TREATS]
+  subject  : T49 "insulin" [AminoAcidPeptideOrProtein]
+  object   : T52 "type II diabetes" [DiseaseOrSyndrome]
+  insulin matched : T49 "insulin" [AminoAcidPeptideOrProtein]
+  Glycaemic matched  : no match
+  label    : Fact
+  match    : partial  |  score=0.700  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10650289
+iKraph     : Amlodipine  --[negative]-->  Heart Failure
+  key      : 363100.3053.0.12
+  types    : Chemical → Disease
+  prob     : 0.7308
+  all_factuality_equal : False
+Factuality : E1 [TREATS]
+  subject  : T2 "calcium channel blockers" [PharmacologicSubstance]
+  object   : T3 "heart failure" [DiseaseOrSyndrome]
+  Amlodipine matched : no match
+  Heart Failure matched  : T3 "heart failure" [DiseaseOrSyndrome]
+  label    : Fact
+  match    : partial  |  score=0.700  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10655721
+iKraph     : iNOS  --[positive]-->  Allergic Rhinitis
+  key      : 10103.9428.2.21
+  types    : Gene → Disease
+  prob     : 0.8560
+  all_factuality_equal : False
+Factuality : E44 [PROCESS_OF]
+  subject  : T181 "allergic rhinitis" [DiseaseOrSyndrome]
+  object   : T180 "patients" [PatientOrDisabledGroup]
+  iNOS matched : no match
+  Allergic Rhinitis matched  : T181 "allergic rhinitis" [DiseaseOrSyndrome]
+  label    : Fact
+  match    : partial  |  score=0.500  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10655721
+iKraph     : Steroid  --[negative]-->  iNOS
+  key      : 3847.9428.0.12
+  types    : Chemical → Gene
+  prob     : 0.4245
+  all_factuality_equal : False
+Factuality : E39 [INHIBITS]
+  subject  : T170 "steroids" [Steroid]
+  object   : T168 "NO" [BiologicallyActiveSubstance]
+  Steroid matched : T170 "steroids" [Steroid]
+  iNOS matched  : no match
+  label    : Fact
+  match    : partial  |  score=0.700  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10661814
+iKraph     : Diazepam  --[positive]-->  acid phosphatase
+  key      : 634.203.2.12
+  types    : Chemical → Gene
+  prob     : 0.7308
+  all_factuality_equal : False
+Factuality : E2 [ISA]
+  subject  : T27 "Diazepam" [OrganicChemical]
+  object   : T29 "drug" [PharmacologicSubstance]
+  Diazepam matched : T27 "Diazepam" [OrganicChemical]
+  acid phosphatase matched  : no match
+  label    : Fact
+  match    : partial  |  score=0.500  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10662829
+iKraph     : Benzyloxycarbonyl-Val-Ala-Asp-Fluoromethylketone  --[negative]-->  caspase
+  key      : 2240350.1863745.0.12
+  types    : Chemical → Gene
+  prob     : 0.7308
+  all_factuality_equal : False
+Factuality : E11 [INHIBITS]
+  subject  : T68 "antisense oligonucleotides" [BiologicallyActiveSubstance]
+  object   : T67 "caspase-2" [AminoAcidPeptideOrProtein]
+  Benzyloxycarbonyl-Val-Ala-Asp-Fluoromethylketone matched : no match
+  caspase matched  : T67 "caspase-2" [AminoAcidPeptideOrProtein]
+  label    : Fact
+  match    : partial  |  score=0.637  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10665127
+iKraph     : Amlodipine  --[negative]-->  Hypertension
+  key      : 363100.3108.0.12
+  types    : Chemical → Disease
+  prob     : 0.7308
+  all_factuality_equal : True  (uniform label: Fact)
+Factuality : E6 [TREATS]
+  subject  : T2 "telmisartan" [OrganicChemical]
+  object   : T6 "hypertension" [DiseaseOrSyndrome]
+  Amlodipine matched : no match
+  Hypertension matched  : T6 "hypertension" [DiseaseOrSyndrome]
+  label    : Fact
+  match    : partial  |  score=0.700  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10665127
+iKraph     : Telmisartan  --[negative]-->  angiotensin receptor
+  key      : 2046559.4828.0.12
+  types    : Chemical → Gene
+  prob     : 0.7308
+  all_factuality_equal : True  (uniform label: Fact)
+Factuality : E3 [TREATS]
+  subject  : T2 "telmisartan" [OrganicChemical]
+  object   : T4 "patients" [PatientOrDisabledGroup]
+  Telmisartan matched : T2 "telmisartan" [OrganicChemical]
+  angiotensin receptor matched  : no match
+  label    : Fact
+  match    : partial  |  score=0.700  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10666408
+iKraph     : Losartan  --[negative]-->  ACE
+  key      : 441116.4252.0.12
+  types    : Chemical → Gene
+  prob     : 0.2000
+  all_factuality_equal : False
+Factuality : E15 [INHIBITS]
+  subject  : T60 "losartan" [OrganicChemical]
+  object   : T61 "angiotensin II" [AminoAcidPeptideOrProtein]
+  Losartan matched : T60 "losartan" [OrganicChemical]
+  ACE matched  : no match
+  label    : Fact
+  match    : partial  |  score=0.700  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10666408
+iKraph     : Captopril  --[negative]-->  NF-kappaB
+  key      : 63422.119154.0.12
+  types    : Chemical → Gene
+  prob     : 0.7308
+  all_factuality_equal : False
+Factuality : E10 [INHIBITS]
+  subject  : T41 "Captopril" [AminoAcidPeptideOrProtein]
+  object   : T42 "TF" [AminoAcidPeptideOrProtein]
+  Captopril matched : T41 "Captopril" [AminoAcidPeptideOrProtein]
+  NF-kappaB matched  : no match
+  label    : Fact
+  match    : partial  |  score=0.700  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10666408
+iKraph     : Endotoxin  --[positive]-->  NF-kappaB
+  key      : 2312.119154.2.12
+  types    : Chemical → Gene
+  prob     : 0.7846
+  all_factuality_equal : False
+Factuality : E18 [INTERACTS_WITH]
+  subject  : T72 "endotoxin" [Carbohydrate]
+  object   : T75 "TF" [AminoAcidPeptideOrProtein]
+  Endotoxin matched : T72 "endotoxin" [Carbohydrate]
+  NF-kappaB matched  : no match
+  label    : Fact
+  match    : partial  |  score=0.500  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10666408
+iKraph     : Captopril  --[negative]-->  ACE
+  key      : 63422.4252.0.12
+  types    : Chemical → Gene
+  prob     : 0.2545
+  all_factuality_equal : False
+Factuality : E10 [INHIBITS]
+  subject  : T41 "Captopril" [AminoAcidPeptideOrProtein]
+  object   : T42 "TF" [AminoAcidPeptideOrProtein]
+  Captopril matched : T41 "Captopril" [AminoAcidPeptideOrProtein]
+  ACE matched  : no match
+  label    : Fact
+  match    : partial  |  score=0.700  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10666408
+iKraph     : Endotoxin  --[positive]-->  TF
+  key      : 2312.19843.2.12
+  types    : Chemical → Gene
+  prob     : 0.7308
+  all_factuality_equal : False
+Factuality : E18 [INTERACTS_WITH]
+  subject  : T72 "endotoxin" [Carbohydrate]
+  object   : T75 "TF" [AminoAcidPeptideOrProtein]
+  Endotoxin matched : T72 "endotoxin" [Carbohydrate]
+  TF matched  : T75 "TF" [AminoAcidPeptideOrProtein]
+  label    : Fact
+  match    : full  |  score=1.000  |  dir_ok=True
+--------------------------------------------------------------------------------
+Article    : 10666408
+iKraph     : ACE  --[negative]-->  Left Ventricular Dysfunction
+  key      : 3781.4252.0.21
+  types    : Gene → Disease
+  prob     : 0.8560
+  all_factuality_equal : False
+Factuality : E5 [PROCESS_OF]
+  subject  : T12 "left ventricular dysfunction" [PathologicFunction]
+  object   : T11 "patients" [PatientOrDisabledGroup]
+  ACE matched : no match
+  Left Ventricular Dysfunction matched  : T12 "left ventricular dysfunction" [PathologicFunction]
+  label    : Fact
+  match    : partial  |  score=0.500  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10666408
+iKraph     : Angiotensin-Converting Enzyme Inhibitors  --[negative]-->  TF
+  key      : 37463.19843.0.12
+  types    : Chemical → Gene
+  prob     : 0.7308
+  all_factuality_equal : False
+Factuality : E1 [INHIBITS]
+  subject  : T1 "Angiotensin-converting enzyme inhibitors" [PharmacologicSubstance]
+  object   : T2 "tissue factor" [AminoAcidPeptideOrProtein]
+  Angiotensin-Converting Enzyme Inhibitors matched : T1 "Angiotensin-converting enzyme inhibitors" [PharmacologicSubstance]
+  TF matched  : no match
+  label    : Fact
+  match    : partial  |  score=0.700  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10666408
+iKraph     : Captopril  --[negative]-->  TF
+  key      : 63422.19843.0.12
+  types    : Chemical → Gene
+  prob     : 0.7846
+  all_factuality_equal : False
+Factuality : E10 [INHIBITS]
+  subject  : T41 "Captopril" [AminoAcidPeptideOrProtein]
+  object   : T42 "TF" [AminoAcidPeptideOrProtein]
+  Captopril matched : T41 "Captopril" [AminoAcidPeptideOrProtein]
+  TF matched  : T42 "TF" [AminoAcidPeptideOrProtein]
+  label    : Fact
+  match    : full  |  score=1.200  |  dir_ok=True
+--------------------------------------------------------------------------------
+Article    : 10666408
+iKraph     : Fosinopril  --[negative]-->  TF
+  key      : 5899561.19843.0.12
+  types    : Chemical → Gene
+  prob     : 0.7308
+  all_factuality_equal : False
+Factuality : E23 [INHIBITS]
+  subject  : T106 "drugs" [PharmacologicSubstance]
+  object   : T108 "TF" [AminoAcidPeptideOrProtein]
+  Fosinopril matched : no match
+  TF matched  : T108 "TF" [AminoAcidPeptideOrProtein]
+  label    : Fact
+  match    : partial  |  score=0.700  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10666408
+iKraph     : Losartan  --[negative]-->  TF
+  key      : 441116.19843.0.12
+  types    : Chemical → Gene
+  prob     : 0.7308
+  all_factuality_equal : False
+Factuality : E23 [INHIBITS]
+  subject  : T106 "drugs" [PharmacologicSubstance]
+  object   : T108 "TF" [AminoAcidPeptideOrProtein]
+  Losartan matched : no match
+  TF matched  : T108 "TF" [AminoAcidPeptideOrProtein]
+  label    : Fact
+  match    : partial  |  score=0.700  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10666823
+iKraph     : ACE  --[negative]-->  Left Ventricular Dysfunction
+  key      : 3781.4252.0.21
+  types    : Gene → Disease
+  prob     : 0.8560
+  all_factuality_equal : True  (uniform label: Fact)
+Factuality : E6 [PROCESS_OF]
+  subject  : T28 "left       ventricular dysfunction" [PathologicFunction]
+  object   : T26 "patients" [PatientOrDisabledGroup]
+  ACE matched : no match
+  Left Ventricular Dysfunction matched  : T28 "left       ventricular dysfunction" [PathologicFunction]
+  label    : Fact
+  match    : partial  |  score=0.500  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10668491
+iKraph     : ER  --[negative]-->  Osteoporosis
+  key      : 32270.4379.0.21
+  types    : Gene → Disease
+  prob     : 0.8560
+  all_factuality_equal : False
+Factuality : E5 [PREVENTS]
+  subject  : T46 "raloxifene" [OrganicChemical]
+  object   : T48 "osteoporosis" [DiseaseOrSyndrome]
+  ER matched : no match
+  Osteoporosis matched  : T48 "osteoporosis" [DiseaseOrSyndrome]
+  label    : Fact
+  match    : partial  |  score=0.700  |  dir_ok=False
+--------------------------------------------------------------------------------

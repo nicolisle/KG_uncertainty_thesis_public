@@ -1,0 +1,191 @@
+[
+  {
+    "gold_label": "Fact",
+    "predicted_label": "Doubtful",
+    "LLM_supporting_sentence": "There was evidence of over-utilization of metformin and glibenclamide in type 2 diabetes patients most at risk of adverse reactions.",
+    "subject": "Metformin",
+    "object": "Type 2 Diabetes",
+    "correlation": "negative",
+    "llm_reasoning": "The sentence states that \"There was evidence of over-utilization of metformin... in type 2 diabetes patients most at risk of adverse reactions.\" This indicates a factual finding about the inappropriate use of metformin leading to adverse reactions in a specific patient population. However, the correlation type requested is \"negative correlation\" between \"Metformin\" and \"Type 2 Diabetes\". In a biological context, a \"negative correlation\" between a chemical (drug) and a disease typically implies that the chemical reduces or ameliorates the disease. The sentence does not describe Metformin reducing or ameliorating Type 2 Diabetes. Instead, it describes a risk of adverse reactions associated with the drug's use in T2D patients. Therefore, the sentence fails to support the specified negative correlation (meaning beneficial effect on the disease)."
+  },
+  {
+    "gold_label": "Probable",
+    "predicted_label": "Possible",
+    "LLM_supporting_sentence": "Agents such as amlodipine that block voltage-sensitive Ca2+ channels and inhibit cellular oxidative stress may be effective in the treatment of cerebrovascular stroke and neurodegenerative diseases associated with excessive apoptosis.",
+    "subject": "Amlodipine",
+    "object": "Stroke",
+    "correlation": "negative",
+    "llm_reasoning": "The sentence uses the phrase \"may be effective,\" which explicitly signals a potential or conditional effect. This aligns with the trigger words for the \"Possible\" factuality label, indicating that the relation is framed as an uncertain prospect rather than a direct finding or established fact."
+  },
+  {
+    "gold_label": "Probable",
+    "predicted_label": "Possible",
+    "LLM_supporting_sentence": "Agents such as amlodipine that block voltage-sensitive Ca2+ channels and inhibit cellular oxidative stress may be effective in the treatment of cerebrovascular stroke and neurodegenerative diseases associated with excessive apoptosis.",
+    "subject": "Amlodipine",
+    "object": "Neurodegeneration",
+    "correlation": "negative",
+    "llm_reasoning": "The sentence uses the phrase \"may be effective in the treatment of,\" which directly indicates a potential or conditional benefit. The word \"may\" is a key trigger for the 'Possible' label, signifying a real but uncertain prospect rather than a direct assertion or strong probability."
+  },
+  {
+    "gold_label": "Fact",
+    "predicted_label": "Probable",
+    "LLM_supporting_sentence": "The neuroactive steroid hormone, estrogen, has been implicated in both the prevention and treatment of Alzheimer's disease.",
+    "subject": "Estrogen",
+    "object": "AD",
+    "correlation": "negative",
+    "llm_reasoning": "The sentence states that estrogen \"has been implicated in\" the prevention and treatment of Alzheimer's disease. The phrase \"implicated in\" is a trigger word for 'Probable', indicating that the relation is supported with mild qualification or indirect framing, suggesting an association rather than a direct, established fact. It is stronger than a mere possibility. Since prevention and treatment imply a negative correlation with the disease, the sentence supports the given negative correlation."
+  },
+  {
+    "gold_label": "Fact",
+    "predicted_label": "Probable",
+    "LLM_supporting_sentence": "It is believed that most patients on long-term levodopa therapy will, sooner or later, develop response fluctuations of varying types and severity (Riley and Lang, 1993).",
+    "subject": "Levodopa",
+    "object": "PD",
+    "correlation": "negative",
+    "llm_reasoning": "The sentence uses the phrase \"It is believed that,\" which indicates a widely held understanding or an established hypothesis rather than a direct, unhedged assertion of a new finding or an observed result by the authors of the paper. This phrasing aligns with \"Probable,\" suggesting the relation is endorsed indirectly through common belief or prior work (as indicated by the citation). Assuming \"response fluctuations\" are considered a negative outcome for PD patients, the sentence supports the idea that long-term levodopa therapy is associated with negative effects related to PD."
+  },
+  {
+    "gold_label": "Fact",
+    "predicted_label": "Possible",
+    "LLM_supporting_sentence": "The GH-mediated reduction in adipose tissue LPL activity may be involved in the reduction in adipose tissue mass commonly seen after prolonged GH treatment in GH-deficient adults and GH treatment in obese subjects.",
+    "subject": "GH",
+    "object": "GHD",
+    "correlation": "negative",
+    "llm_reasoning": "The sentence discusses a mechanism (\"GH-mediated reduction in adipose tissue LPL activity\") that \"may be involved in\" a commonly observed outcome (\"reduction in adipose tissue mass\") after prolonged GH treatment in GH-deficient adults. While the existence of \"GH treatment in GH-deficient adults\" implies a negative correlation between GH and GHD, the specific claim regarding the involvement of the LPL activity is qualified by \"may be involved in\", which is a trigger phrase for 'Possible'. The sentence frames this aspect of the relation as a potential or uncertain prospect."
+  },
+  {
+    "gold_label": "Fact",
+    "predicted_label": "Possible",
+    "LLM_supporting_sentence": "The GH-mediated reduction in adipose tissue LPL activity may be involved in the reduction in adipose tissue mass commonly seen after prolonged GH treatment in GH-deficient adults and GH treatment in obese subjects.",
+    "subject": "GH",
+    "object": "Obesity",
+    "correlation": "negative",
+    "llm_reasoning": "The sentence uses the phrase \"may be involved in\", which indicates a potential or conditional relationship rather than a direct assertion, established fact, or strong probability. While the reduction in adipose tissue mass due to GH treatment is stated as \"commonly seen\", the involvement of the GH-mediated reduction in LPL activity in this process is framed as a possibility. This aligns with the definition of 'Possible'."
+  },
+  {
+    "gold_label": "Fact",
+    "predicted_label": "Possible",
+    "LLM_supporting_sentence": "Dopamine agonists hold promise because of more sustained stimulation of dopamine receptors and possibly an antioxidant effect.",
+    "subject": "Dopamine Agonists",
+    "object": "dopamine receptors",
+    "correlation": "positive",
+    "llm_reasoning": "The sentence states that \"Dopamine agonists hold promise\" and links this to \"more sustained stimulation of dopamine receptors\". The phrase \"hold promise\" indicates potential or future benefit, rather than a confirmed fact or a strongly supported hypothesis. This aligns with the definition of 'Possible', which describes a relation framed as a potential or uncertain prospect. The additional phrase \"and possibly an antioxidant effect\" further reinforces this level of uncertainty with the explicit use of \"possibly\"."
+  },
+  {
+    "gold_label": "Fact",
+    "predicted_label": "Probable",
+    "LLM_supporting_sentence": "Theoretically, an NSAID that inhibits COX-2 selectively should decrease inflammation but not influence normal physiologic functions and thus should cause fewer gastrointestinal side effects.",
+    "subject": "NSAIDs",
+    "object": "COX-2",
+    "correlation": "negative",
+    "llm_reasoning": "The sentence uses the word \"Theoretically\" and phrases like \"should decrease\" and \"should cause\". These indicate that the statement describes a theoretical expectation or hypothesis rather than an observed result or established fact. While it supports the correlation, it does so within a theoretical framework, which aligns with the \"Probable\" label."
+  },
+  {
+    "gold_label": "Fact",
+    "predicted_label": "Possible",
+    "LLM_supporting_sentence": "Theoretically, an NSAID that inhibits COX-2 selectively should decrease inflammation but not influence normal physiologic functions and thus should cause fewer gastrointestinal side effects.",
+    "subject": "NSAID",
+    "object": "COX-2",
+    "correlation": "negative",
+    "llm_reasoning": "The sentence uses the qualifier \"Theoretically,\" and the modal verb \"should,\" indicating a hypothetical or expected outcome based on theory rather than a direct observation, established fact, or strong endorsement. This framing suggests a potential or conditional effect, aligning with the 'Possible' label."
+  },
+  {
+    "gold_label": "Possible",
+    "predicted_label": "Fact",
+    "LLM_supporting_sentence": "The levels of IL-6 and sIL-6R in organ cultures, but not those in the serum, showed a significantly positive correlation with the degree of clinical disease activity in patients with IBD.",
+    "subject": "IL-6",
+    "object": "IBD",
+    "correlation": "positive",
+    "llm_reasoning": "The sentence explicitly states that the levels of IL-6 \"showed a significantly positive correlation\" with clinical disease activity in patients with IBD. The use of \"showed\" and \"significantly\" indicates a direct and observed result, aligning with the criteria for a 'Fact' label."
+  },
+  {
+    "gold_label": "Fact",
+    "predicted_label": "Doubtful",
+    "LLM_supporting_sentence": "OBJECTIVE: To report two cases of chronic constrictive pericarditis that appear to be related to the intake of bromocriptine for Parkinson's disease.",
+    "subject": "Bromocriptine",
+    "object": "PD",
+    "correlation": "negative",
+    "llm_reasoning": "The sentence states that bromocriptine was taken \"for Parkinson's disease,\" indicating its intended therapeutic use. However, the primary assertion of the sentence focuses on the relationship between bromocriptine intake and \"chronic constrictive pericarditis\" (\"appear to be related to\"). The sentence does not provide any evidence or make a claim about a direct negative correlation between bromocriptine and Parkinson's disease itself. It fails to support the given relation."
+  },
+  {
+    "gold_label": "Fact",
+    "predicted_label": "Doubtful",
+    "LLM_supporting_sentence": "Similar doses of vitamin E, however, were not beneficial for delaying the progression of Parkinson disease.",
+    "subject": "Vitamin E",
+    "object": "PD",
+    "correlation": "negative",
+    "llm_reasoning": "The sentence states that vitamin E \"were not beneficial for delaying the progression of Parkinson disease\". This directly indicates a negative finding or a lack of support for the proposed negative correlation (where vitamin E would delay/reduce PD progression). This aligns with trigger words for 'Doubtful' such as \"do not support\" or \"failed to\"."
+  },
+  {
+    "gold_label": "Fact",
+    "predicted_label": "SKIPPED",
+    "LLM_supporting_sentence": "",
+    "subject": "Vitamin E",
+    "object": "AD",
+    "correlation": "negative",
+    "llm_reasoning": "No evidence sentence available."
+  },
+  {
+    "gold_label": "Counterfact",
+    "predicted_label": "Fact",
+    "LLM_supporting_sentence": "Thalidomide, and to a greater extent the new thalidomide analogue CC1069, inhibit monocyte TNF-alpha production both in vitro and in vivo.",
+    "subject": "Thalidomide",
+    "object": "TNF-ÃŽÂ±",
+    "correlation": "negative",
+    "llm_reasoning": "The sentence uses the strong verb \"inhibit\" to directly state the negative correlation between Thalidomide and TNF-alpha production. It further specifies that this inhibition occurs \"both in vitro and in vivo,\" indicating an observed and established result without any hedging or qualification. This direct assertion aligns with the criteria for a 'Fact' label."
+  },
+  {
+    "gold_label": "Counterfact",
+    "predicted_label": "Fact",
+    "LLM_supporting_sentence": "Thalidomide, and to a greater extent the new thalidomide analogue CC1069, inhibit monocyte TNF-alpha production both in vitro and in vivo.",
+    "subject": "Thalidomide",
+    "object": "TNF-ÃŽÂ±",
+    "correlation": "negative",
+    "llm_reasoning": "The sentence uses the strong verb \"inhibit\" to directly state the negative correlation between Thalidomide and TNF-alpha production. It further specifies that this inhibition occurs \"both in vitro and in vivo,\" indicating an observed and established result without any hedging or qualification. This direct assertion aligns with the criteria for a 'Fact' label."
+  },
+  {
+    "gold_label": "Possible",
+    "predicted_label": "Doubtful",
+    "LLM_supporting_sentence": "Recombinant leptin for weight loss in obese and lean adults: a randomized, controlled, dose-escalation trial.",
+    "subject": "leptin",
+    "object": "Obesity",
+    "correlation": "negative",
+    "llm_reasoning": "The sentence describes the purpose and design of a randomized, controlled, dose-escalation trial, investigating \"recombinant leptin for weight loss.\" It states what the trial is *about* and what leptin is being investigated *for*, but it does not present any findings, conclusions, or endorsements about whether leptin actually causes weight loss (i.e., has a negative correlation with obesity). Therefore, the sentence fails to provide any epistemic commitment to the specified relation."
+  },
+  {
+    "gold_label": "Uncommitted",
+    "predicted_label": "Fact",
+    "LLM_supporting_sentence": "ISO, which reduced Con A-induced secretion of IL-2 in a dose-dependent manner, had no effect on Candida-induced secretion of IL-2.",
+    "subject": "Isoproterenol",
+    "object": "IL-2",
+    "correlation": "negative",
+    "llm_reasoning": "The sentence explicitly states that \"ISO, which reduced Con A-induced secretion of IL-2 in a dose-dependent manner\". The word \"reduced\" directly asserts a negative correlation between Isoproterenol (ISO) and IL-2 secretion under a specific condition (Con A-induced). This is a direct observational finding, aligning with trigger words like \"increased\" or \"decreased\"."
+  },
+  {
+    "gold_label": "Fact",
+    "predicted_label": "Doubtful",
+    "LLM_supporting_sentence": "To assess the efficacy and safety of adjunct bromocriptine (BR) compared with placebo in the treatment of patients with Parkinson's disease (PD) who have motor complications.",
+    "subject": "Bromocriptine",
+    "object": "PD",
+    "correlation": "negative",
+    "llm_reasoning": "The sentence states the objective of a study, which is \"To assess the efficacy and safety\" of bromocriptine in the treatment of Parkinson's disease. It does not provide any findings, claims, or even hypotheses about the actual efficacy or safety. Therefore, the sentence fails to support or deny the proposed negative correlation; it merely indicates an intention to investigate it. This constitutes withholding endorsement of the relation."
+  },
+  {
+    "gold_label": "Probable",
+    "predicted_label": "Possible",
+    "LLM_supporting_sentence": "The rationale for adding metformin in these cases is that it can reduce insulin resistance.",
+    "subject": "Metformin",
+    "object": "Insulin Resistance",
+    "correlation": "negative",
+    "llm_reasoning": "The sentence states \"it **can** reduce insulin resistance.\" The word \"can\" indicates a potential or capability, aligning with the definition of \"Possible\" where the relation is framed as a potential or conditional effect. It does not directly assert the reduction as an established fact (\"Fact\") nor does it frame it as supporting a hypothesis (\"Probable\")."
+  },
+  {
+    "gold_label": "Fact",
+    "predicted_label": "Probable",
+    "LLM_supporting_sentence": "Reverse transcriptase-polymerase chain reaction indicated that endotoxin-mediated increased levels of TF mRNA were inhibited by ACE inhibitors.",
+    "subject": "Endotoxin",
+    "object": "TF",
+    "correlation": "positive",
+    "llm_reasoning": "The sentence uses the phrase \"indicated that\", which is listed as a trigger word for 'Probable'. While the phrase \"endotoxin-mediated increased levels\" describes the specific effect, the overall epistemic commitment of the sentence is governed by \"indicated\", which suggests mild qualification or an indirect framing of the finding, rather than a direct, unhedged assertion. Therefore, the relation is supported, but with a degree of qualification."
+  }
+]

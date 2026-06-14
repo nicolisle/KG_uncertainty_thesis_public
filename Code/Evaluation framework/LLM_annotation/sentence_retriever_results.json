@@ -1,0 +1,290 @@
+[
+  {
+    "relation_key": "6951.433762.2.12",
+    "subject_names": [
+      "(4R,5R,6S)-2,4,5-Trihydroxyoxane-2,6-Dicarboxylic Acid",
+      "DHA"
+    ],
+    "object_names": [
+      "IL10",
+      "IL-10"
+    ],
+    "article_id": "24837990",
+    "pub_date": "2014-05-17",
+    "score": 0.8182,
+    "title": "Eicosapentaenoic and docosahexaenoic acid ethyl esters differentially enhance B-cell activity in murine obesity.",
+    "abstract": "EPA and DHA are not biologically equivalent; however, their individual activity on B cells is unknown. We previously reported fish oil enhanced murine B-cell activity in obesity. To distinguish between the effects of EPA and DHA, we studied the ethyl esters of EPA and DHA on murine B-cell function as a function of time. We first demonstrate that EPA and DHA maintained the obese phenotype, with no improvements in fat mass, adipose inflammatory cytokines, fasting insulin, or glucose clearance. We then tested the hypothesis that EPA and DHA would increase the frequency of splenic B cells. EPA and DHA differentially enhanced the frequency and/or percentage of select B-cell subsets, correlating with increased natural serum IgM and cecal IgA. We next determined the activities of EPA and DHA on ex vivo production of cytokines upon lipopolysaccharide stimulation of B cells. EPA and DHA, in a time-dependent manner, enhanced B-cell cytokines with DHA notably increasing IL-10. At the molecular level, EPA and DHA differentially enhanced the formation of ordered microdomains but had no effect on Toll-like receptor 4 mobility. Overall, the results establish differential effects of EPA and DHA in a time-dependent manner on B-cell activity in obesity, which has implications for future clinical studies.",
+    "sentence": "EPA and DHA, in a time-dependent manner, enhanced B-cell cytokines with DHA notably increasing IL-10.",
+    "reasoning": "The sentence explicitly states that DHA (docosahexaenoic acid ethyl esters) notably increases IL-10, directly indicating a positive correlation between DHA and IL-10. The subject entity is identified as DHA and the object entity as IL-10."
+  },
+  {
+    "relation_key": "6951.433762.2.12",
+    "subject_names": [
+      "(4R,5R,6S)-2,4,5-Trihydroxyoxane-2,6-Dicarboxylic Acid",
+      "DHA"
+    ],
+    "object_names": [
+      "IL10",
+      "IL-10"
+    ],
+    "article_id": "21178084",
+    "pub_date": "2010-12-22",
+    "score": 0.8182,
+    "title": "Algal docosahexaenoic acid affects plasma lipoprotein particle size distribution in overweight and obese adults.",
+    "abstract": "Fish oils containing both EPA and DHA have been shown to have beneficial cardiovascular effects, but less is known about the independent effects of DHA. This study was designed to examine the effects of DHA on plasma lipid and lipoprotein concentrations and other biomarkers of cardiovascular risk in the absence of weight loss. In this randomized, controlled, double-blind trial, 36 overweight or obese adults were treated with 2 g/d of algal DHA or placebo for 4.5 mo. Markers of cardiovascular risk were assessed before and after treatment. In the DHA-supplemented group, the decrease in mean VLDL particle size (P ≤ 0.001) and increases in mean LDL (P ≤ 0.001) and HDL (P ≤ 0.001) particle sizes were significantly greater than changes in the placebo group. DHA supplementation also increased the concentrations of large LDL (P ≤ 0.001) and large HDL particles (P = 0.001) and decreased the concentrations of small LDL (P = 0.009) and medium HDL particles (P = 0.001). As calculated using NMR-derived data, DHA supplementation reduced VLDL TG (P = 0.009) and total TG concentrations (P = 0.006). Plasma IL-10 increased with DHA supplementation to a greater extent than placebo (P = 0.021), but no other significant changes were observed in glucose metabolism, insulin sensitivity, blood pressure, or markers of inflammation with DHA. In summary, DHA supplementation resulted in potentially beneficial changes in some markers of cardiometabolic risk, whereas other markers were unchanged.",
+    "sentence": "Plasma IL-10 increased with DHA supplementation to a greater extent than placebo (P = 0.021), but no other significant changes were observed in glucose metabolism, insulin sensitivity, blood pressure, or markers of inflammation with DHA.",
+    "reasoning": "The sentence \"Plasma IL-10 increased with DHA supplementation to a greater extent than placebo (P = 0.021), but no other significant changes were observed in glucose metabolism, insulin sensitivity, blood pressure, or markers of inflammation with DHA\" directly states that IL-10 levels increased due to DHA supplementation, indicating a positive correlation between DHA and IL-10. 'DHA' is mentioned as 'DHA supplementation', and 'IL10' is mentioned as 'IL-10'."
+  },
+  {
+    "relation_key": "3529927.177226.0.12",
+    "subject_names": [
+      "Methyl (4aS,6aR,6bS,8aR,12aS,14aR,14bS)-11-Cyano-2,2,6a,6b,9,9,12a-Heptamethyl-10,14-Dioxo-1,3,4,5,6,7,8,8a,14a,14b-Decahydropicene-4a-Carboxylate",
+      "CDDO-Me"
+    ],
+    "object_names": [
+      "CCL2",
+      "MCP-1"
+    ],
+    "article_id": "28886135",
+    "pub_date": "2017-09-08",
+    "score": 0.8182,
+    "title": "Differential regulation of innate immune cytokine production through pharmacological activation of Nuclear Factor-Erythroid-2-Related Factor 2 (NRF2) in burn patient immune cells and monocytes.",
+    "abstract": "Burn patients suffer from immunological dysfunction for which there are currently no successful interventions. Similar to previous observations, we find that burn shock patients (≥15% Total Burn Surface Area (TBSA) injury) have elevated levels of the innate immune cytokines Interleukin-6 (IL-6) and Monocyte Chemoattractant Protein-1 (MCP-1)/CC-motif Chemokine Ligand 2(CCL2) early after hospital admission (0-48 Hours Post-hospital Admission (HPA). Functional immune assays with patient Peripheral Blood Mononuclear Cells (PBMCs) revealed that burn shock patients (≥15% TBSA) produced elevated levels of MCP-1/CCL2 after innate immune stimulation ex vivo relative to mild burn patients. Interestingly, treatment of patient PBMCs with the Nuclear Factor-Erythroid-2-Related Factor 2 (NRF2) agonist, CDDO-Me(bardoxolone methyl), reduced MCP-1 production but not IL-6 or Interleukin-10 (IL-10) secretion. In enriched monocytes from healthy donors, CDDO-Me(bardoxolone methyl) also reduced LPS-induced MCP1/CCL2 production but did not alter IL-6 or IL-10 secretion. Similar immunomodulatory effects were observed with Compound 7, which activates the NRF2 pathway through a different and non-covalent Mechanism Of Action (MOA). Hence, our findings with CDDO-Me(bardoxolone methyl) and Compound 7 are likely to reflect a generalizable aspect of NRF2 activation. These observed effects were not specific to LPS-induced immune responses, as NRF2 activation also reduced MCP-1/CCL2 production after stimulation with IL-6. Pharmacological NRF2 activation reduced Mcp-1/Ccl2 transcript accumulation without inhibiting either Il-6 or Il-10 transcript levels. Hence, we describe a novel aspect of NRF2 activation that may contribute to the beneficial effects of NRF2 agonists during disease. Our work also demonstrates that the NRF2 pathway is retained and can be modulated to regulate important immunomodulatory functions in burn patient immune cells.",
+    "sentence": "Interestingly, treatment of patient PBMCs with the Nuclear Factor-Erythroid-2-Related Factor 2 (NRF2) agonist, CDDO-Me(bardoxolone methyl), reduced MCP-1 production but not IL-6 or Interleukin-10 (IL-10) secretion.",
+    "reasoning": "The abstract explicitly states that \"treatment of patient PBMCs with the Nuclear Factor-Erythroid-2-Related Factor 2 (NRF2) agonist, CDDO-Me(bardoxolone methyl), reduced MCP-1 production\". This sentence directly names the subject (CDDO-Me, using its alias bardoxolone methyl), the object (MCP-1, an alias for CCL2), and expresses a negative correlation (\"reduced\"). This sentence is a direct and specific statement of the requested relation."
+  },
+  {
+    "relation_key": "3529927.177226.0.12",
+    "subject_names": [
+      "Methyl (4aS,6aR,6bS,8aR,12aS,14aR,14bS)-11-Cyano-2,2,6a,6b,9,9,12a-Heptamethyl-10,14-Dioxo-1,3,4,5,6,7,8,8a,14a,14b-Decahydropicene-4a-Carboxylate",
+      "CDDO-Me"
+    ],
+    "object_names": [
+      "CCL2",
+      "MCP-1"
+    ],
+    "article_id": "35265066",
+    "pub_date": "2022-02-21",
+    "score": 0.5746,
+    "title": "T Cells and CDDO-Me Attenuate Immunosuppressive Activation of Human Melanoma-Conditioned Macrophages.",
+    "abstract": "Melanoma tumors are highly immunogenic, making them an attractive target for immunotherapy. However, many patients do not mount robust clinical responses to targeted therapies, which is attributable, at least in part, to suppression of immune responses by tumor-associated macrophages (TAMs) in the tumor microenvironment (TME). Using a human in vitro tri-culture system of macrophages with activated autologous T cells and BRAFV600E mutant melanoma cells, we now show that activated T cells and the synthetic triterpenoid the methyl ester of 2-cyano-3,12-dioxooleana-1,9(11)-dien-28-oic acid (CDDO-Me) attenuate immune suppression. Surface expression of CD206, CD16 and CD163 on melanoma-conditioned macrophages was inhibited by the addition of T cells, suggesting relief of immuno-suppressive macrophage activation. We also demonstrated that addition of CDDO-Me to tri-cultures enhanced T cell-mediated reductions in CCL2, VEGF and IL-6 production in a contact-independent manner. Because these results suggest CDDO-Me alters melanoma-conditioned macrophage activation, we interrogated CDDO-Me-mediated changes in macrophage signaling pathway activation. Our results indicated that CDDO-Me inhibited phosphorylation of STAT3, a known inducer of TAM activation. Collectively, our studies suggest that activated T cells and CDDO-Me synergistically relieve immune suppression in melanoma cultures and implicate the potential utility of CDDO-Me in the treatment of melanoma.",
+    "sentence": "We also demonstrated that addition of CDDO-Me to tri-cultures enhanced T cell-mediated reductions in CCL2, VEGF and IL-6 production in a contact-independent manner.",
+    "reasoning": "The sentence explicitly states that the addition of 'CDDO-Me' (the subject entity) led to 'reductions in CCL2' (the object entity), which signifies a negative correlation between the two. The full name of CDDO-Me is given in the input as a synonym."
+  },
+  {
+    "relation_key": "3529927.177226.0.12",
+    "subject_names": [
+      "Methyl (4aS,6aR,6bS,8aR,12aS,14aR,14bS)-11-Cyano-2,2,6a,6b,9,9,12a-Heptamethyl-10,14-Dioxo-1,3,4,5,6,7,8,8a,14a,14b-Decahydropicene-4a-Carboxylate",
+      "CDDO-Me"
+    ],
+    "object_names": [
+      "CCL2",
+      "MCP-1"
+    ],
+    "article_id": "32370011",
+    "pub_date": "2020-05-01",
+    "score": 0.8182,
+    "title": "CDDO-Me Inhibits Microglial Activation and Monocyte Infiltration by Abrogating NFκB- and p38 MAPK-Mediated Signaling Pathways Following Status Epilepticus.",
+    "abstract": "Following status epilepticus (SE, a prolonged seizure activity), microglial activation, and monocyte infiltration result in the inflammatory responses in the brain that is involved in the epileptogenesis. Therefore, the regulation of microglia/monocyte-mediated neuroinflammation is one of the therapeutic strategies for avoidance of secondary brain injury induced by SE. 2-cyano-3,12-dioxooleana-1,9-dien-28-oic acid methyl ester (CDDO-Me; RTA 402) is an activator of nuclear factor-erythroid 2-related factor 2 (Nrf2), which regulates intracellular redox homeostasis. In addition, CDDO-Me has anti-inflammatory properties that suppress microglial proliferation and its activation, although the underlying mechanisms have not been clarified. In the present study, CDDO-Me ameliorated monocyte infiltration without vasogenic edema formation in the frontoparietal cortex (FPC) following SE, accompanied by abrogating monocyte chemotactic protein-1 (MCP-1)/tumor necrosis factor-α (TNF-α) expressions and p38 mitogen-activated protein kinase (p38 MAPK) phosphorylation. Furthermore, CDDO-Me inhibited nuclear factor-κB (NFκB)-S276 phosphorylation and microglial transformation, independent of Nrf2 expression. Similar to CDDO-Me, SN50 (an NFκB inhibitor) mitigated monocyte infiltration by reducing MCP-1 and p38 MAPK phosphorylation in the FPC following SE. Therefore, these findings suggest, for the first time, that CDDO-Me may attenuate microglia/monocyte-mediated neuroinflammation via modulating NFκB- and p38 MAPK-MCP-1 signaling pathways following SE.",
+    "sentence": "In the present study, CDDO-Me ameliorated monocyte infiltration without vasogenic edema formation in the frontoparietal cortex (FPC) following SE, accompanied by abrogating monocyte chemotactic protein-1 (MCP-1)/tumor necrosis factor-α (TNF-α) expressions and p38 mitogen-activated protein kinase (p38 MAPK) phosphorylation.",
+    "reasoning": "The most direct sentence expressing the negative correlation between CDDO-Me and MCP-1 is found in the abstract. It states that \"CDDO-Me ameliorated monocyte infiltration... accompanied by abrogating monocyte chemotactic protein-1 (MCP-1)... expressions\". The term \"abrogating expressions\" directly indicates a reduction or suppression of MCP-1, which is a negative correlation. The title does not mention MCP-1. While other sentences in the abstract also link CDDO-Me to pathways involving MCP-1, this particular sentence explicitly states the abrogation of MCP-1 expression by CDDO-Me."
+  },
+  {
+    "relation_key": "3529927.177226.0.12",
+    "subject_names": [
+      "Methyl (4aS,6aR,6bS,8aR,12aS,14aR,14bS)-11-Cyano-2,2,6a,6b,9,9,12a-Heptamethyl-10,14-Dioxo-1,3,4,5,6,7,8,8a,14a,14b-Decahydropicene-4a-Carboxylate",
+      "CDDO-Me"
+    ],
+    "object_names": [
+      "CCL2",
+      "MCP-1"
+    ],
+    "article_id": "32300202",
+    "pub_date": "2020-04-16",
+    "score": 0.7308,
+    "title": "CDDO-Me Alters the Tumor Microenvironment in Estrogen Receptor Negative Breast Cancer.",
+    "abstract": "The tumor microenvironment (TME) is an essential contributor to the development and progression of malignancy. Within the TME, tumor associated macrophages (TAMs) mediate angiogenesis, metastasis, and immunosuppression, which inhibits infiltration of tumor-specific cytotoxic CD8+ T cells. In previous work, we demonstrated that the synthetic triterpenoid CDDO-methyl ester (CDDO-Me) converts breast TAMs from a tumor-promoting to a tumor-inhibiting activation state in vitro. We show now that CDDO-Me remodels the breast TME, redirecting TAM activation and T cell tumor infiltration in vivo. We demonstrate that CDDO-Me significantly attenuates IL-10 and VEGF expression but stimulates TNF production, and reduces surface expression of CD206 and CD115, markers of immunosuppressive TAMs. CDDO-Me treatment redirects the TAM transcriptional profile, inducing signaling pathways associated with immune stimulation, and inhibits TAM tumor infiltration, consistent with decreased expression of CCL2. In CDDO-Me-treated mice, both the absolute number and proportion of splenic CD4+ T cells were reduced, while the proportion of CD8+ T cells was significantly increased in both tumors and spleen. Moreover, mice fed CDDO-Me demonstrated significant reductions in numbers of CD4+ Foxp3+ regulatory T cells within tumors. These results demonstrate for the first time that CDDO-Me relieves immunosuppression in the breast TME and unleashes host adaptive anti-tumor immunity.",
+    "sentence": "CDDO-Me treatment redirects the TAM transcriptional profile, inducing signaling pathways associated with immune stimulation, and inhibits TAM tumor infiltration, consistent with decreased expression of CCL2.",
+    "reasoning": "The abstract states that 'CDDO-Me treatment ... inhibits TAM tumor infiltration, consistent with decreased expression of CCL2.' This directly links CDDO-Me with a decrease in CCL2 expression, indicating a negative correlation."
+  },
+  {
+    "relation_key": "2508.486591.2.12",
+    "subject_names": [
+      "(8R,9S,13S,14S,17S)-13-Methyl-6,7,8,9,11,12,14,15,16,17-Decahydrocyclopenta[a]phenanthrene-3,17-Diol",
+      "Estrogen"
+    ],
+    "object_names": [
+      "Il17a",
+      "IL-17"
+    ],
+    "article_id": "30355939",
+    "pub_date": "2018-10-24",
+    "score": 0.5746,
+    "title": "Inhibition of CXCR4 by MicroRNA-1192 Reduces the Activation of Th17 Cells and Expression of Inflammation Factors in a Mouse Model of Vulvovaginal Candidiasis.",
+    "abstract": "BACKGROUND/AIMS: Vulvovaginal candidiasis (VVC) is a disease commonly occurring in sexually active women. The involvement of microRNAs in several kinds of infectious diseases has been highlighted in a number of researches. Therefore, we conducted the present study in order to investigate whether microRNA-1192 (miR-1192) would significantly target CXCR4 in Th17 cells as well as inflammatory factors in mouse models suffering from VVC. METHODS: Seventy-five mice were selected as test subjects for this study, of which twenty-five were used as the normal control, while the rest were treated with estradiol or oil-treated in order to establish VVC mouse models (each n = 25). Protein expressions of CXCR4, IL-6, IL-17, and IL-23 were all measured using both an immunohistochemistry and ELISA. The Th17 cell percentage in peripheral blood and the expression of RORγt in Th17 cells were detected using a flow cytometry. Mouse vaginal epithelial cells were isolated from normal mice, after which the mice were treated with estradiol to regulate their estrogen, followed by treatments involving the miR-1192 mimic, miR-1192 inhibitor, siRNA-CXCR4, and miR-1192 inhibitor + si-CXCR4. The cell cycle, apoptosis, and proliferation were all examined by using an additional flow cytometry as well as the employment of the MTT assay. The miR-1192, CXCR4, IL-6, IL-17, and IL-23 expressions in tissues and cells were both measured using both RT-qPCR and western blot assay techniques. RESULTS: The mice treated with either estradiol or oil had presented to us lowered levels in miR-1192 expression as well as higher levels in both Th17 cell percentage and expression of RORγt in Th17 cells, along with mRNA and protein expressions of CXCR4, IL-6, IL-17, and IL-23. In cell experiments, the mouse vaginal epithelial cells that had been treated with miR-1192 inhibitor had shown us a decreased cell proliferation rate and contrarily increased expressions of CXCR4, IL-6, IL-17, and IL-23 mRNA, protein, and cell apoptosis rate; these results were opposite to the ones found in the mice treated with miR-1192 mimic. CONCLUSION: Our results provided significant evidence that miR-1192 could directly development and progression of VVC by restraining the CXCR4 gene in the VVC mice.",
+    "sentence": "The mice treated with either estradiol or oil had presented to us lowered levels in miR-1192 expression as well as higher levels in both Th17 cell percentage and expression of RORγt in Th17 cells, along with mRNA and protein expressions of CXCR4, IL-6, IL-17, and IL-23.",
+    "reasoning": "The abstract's results section states that mice treated with \"estradiol\" (a form of the subject entity 'Estrogen') exhibited \"higher levels\" of \"IL-17\" (the object entity). This directly indicates a positive correlation between estradiol treatment and IL-17 expression. The title does not mention estrogen or its relation to IL-17."
+  },
+  {
+    "relation_key": "2508.486591.2.12",
+    "subject_names": [
+      "(8R,9S,13S,14S,17S)-13-Methyl-6,7,8,9,11,12,14,15,16,17-Decahydrocyclopenta[a]phenanthrene-3,17-Diol",
+      "Estrogen"
+    ],
+    "object_names": [
+      "Il17a",
+      "IL-17"
+    ],
+    "article_id": "35064703",
+    "pub_date": "2022-01-23",
+    "score": 0.8182,
+    "title": "Estrogen enhanced the expression of IL-17 by tissue-resident memory γδT cells from uterus via interferon regulatory factor 4.",
+    "abstract": "Tissue-resident memory γδT cells at mucosal and epithelial sites play an important role for pathogen clearance, immunosurveillance, and participating in physiological processes. Different from other barrier sites, the immune cells in uterus face the protection against infections and tolerate an allogeneic fetus during a successful pregnancy. In the previous study, we found that tissue-resident memory γδT cells were enriched both in human and murine uterus and highly expressed IL-17 that promoted the invasion of trophocytes in vitro. In the current study, we found that γδT cells in uterus but not in blood or spleens expressed higher levels of estrogen receptors. The injection of estrogen into mice increased the proportion of γδT cells in uterus but not in spleens in vivo via CXCR3-CXCL10 chemokine axis. In addition, we found that estrogen enhanced the production of IL-17 but not IFN-γ in vivo and in vitro via interferon regulatory factor 4 but not RORγt and pSTAT3 at mRNA and protein levels. The analysis of cell transcriptome sequence further identified multiple differentially expressed genes between estrogen and control γδT cells. Our study demonstrated that estrogen directly act on γδT cells in uterus to enhance the production of IL-17 that might promote the invasion of trophocytes. Furthermore, our study might provide a new idea that estrogen increased the prevalence of autoimmune diseases in women by enhancing γδT cell-derived IL-17 production in uterus and uncover the critical pathological roles for estrogen in the development of autoimmune diseases.",
+    "sentence": "Estrogen enhanced the expression of IL-17 by tissue-resident memory γδT cells from uterus via interferon regulatory factor 4.",
+    "reasoning": "The title explicitly states \"Estrogen enhanced the expression of IL-17\", directly indicating a positive correlation between \"Estrogen\" (subject) and \"IL-17\" (object). The term \"enhanced\" confirms the positive correlation type. This sentence perfectly matches all criteria."
+  },
+  {
+    "relation_key": "2508.486591.2.12",
+    "subject_names": [
+      "(8R,9S,13S,14S,17S)-13-Methyl-6,7,8,9,11,12,14,15,16,17-Decahydrocyclopenta[a]phenanthrene-3,17-Diol",
+      "Estrogen"
+    ],
+    "object_names": [
+      "Il17a",
+      "IL-17"
+    ],
+    "article_id": "20623549",
+    "pub_date": "2010-07-14",
+    "score": 0.7308,
+    "title": "Estrogen increases, whereas IL-27 and IFN-gamma decrease, splenocyte IL-17 production in WT mice.",
+    "abstract": "Estrogen-mediated regulation of Th1, Th2 and Treg effector functions are well documented but, surprisingly, there is little information whether estrogen modulates IL-17, a powerful proinflammatory cytokine that plays a pivotal role in several inflammatory and autoimmune diseases. Therefore in the current study, we determined whether estrogen regulates the expression levels of IL-17 in WT C57BL/6 mice. By ELISA, ELISPOT and/or flow cytometric analyses, we found that estrogen upregulated the levels of not only IL-17, but also the IL-17-specific transcription factor retinoic acid-related orphan receptor gamma t (ROR gamma t), in activated splenocytes. IL-17 levels were further enhanced by exposure of activated splenocytes to IL-23, particularly in cells from estrogen-treated mice. Exposure of splenocytes to IL-27 or IFN-gamma at the time of activation markedly inhibited the levels of IL-17 and ROR gamma t. Interestingly, a delay of 24 h in exposure of activated splenocytes to IL-27 or IFN-gamma decreased IL-17 levels (albeit less profoundly) but not ROR gamma t. These findings imply that the suppressive effects of IL-27 and IFN-gamma are more effective prior to the differentiation and commitment of IL-17-secreting cells. Furthermore, inhibition of JAK-2 by AG490 suppressed IL-17 but not ROR gamma t expression, suggesting that other transcription factors are also critical in estrogen-mediated upregulation of IL-17.",
+    "sentence": "Estrogen increases, whereas IL-27 and IFN-gamma decrease, splenocyte IL-17 production in WT mice.",
+    "reasoning": "The title explicitly states \"Estrogen increases ... IL-17 production\", which directly expresses a positive correlation between Estrogen and IL-17. This sentence is highly direct and serves as the paper's main finding regarding this specific correlation. The abstract also contains a similar statement (\"estrogen upregulated the levels of not only IL-17\"), but the instructions prioritize the title when it clearly expresses the relation."
+  },
+  {
+    "relation_key": "2508.486591.2.12",
+    "subject_names": [
+      "(8R,9S,13S,14S,17S)-13-Methyl-6,7,8,9,11,12,14,15,16,17-Decahydrocyclopenta[a]phenanthrene-3,17-Diol",
+      "Estrogen"
+    ],
+    "object_names": [
+      "Il17a",
+      "IL-17"
+    ],
+    "article_id": "31849948",
+    "pub_date": "2019-11-27",
+    "score": 0.8182,
+    "title": "ERα Signaling Increased IL-17A Production in Th17 Cells by Upregulating IL-23R Expression, Mitochondrial Respiration, and Proliferation.",
+    "abstract": "Women have increased prevalence of Th17-mediated autoimmune diseases, including lupus and multiple sclerosis, and severe asthma. While estradiol and progesterone increased IL-17A production in Th17 cells by inhibiting Let7f miRNA expression and increasing IL-23 receptor (IL-23R) expression, it remained unclear how estrogen signaling through the canonical nuclear receptors, estrogen receptor α (ERα) and/or ERβ, regulated this pathway. We hypothesized that estrogen signaling through ERα increased IL-23R expression and IL-17A production from Th17 cells. To test this hypothesis, naïve T cells from WT female, WT male, Esr1-/- and Esr2-/- female mice were differentiated into Th17 cells. IL-17A production and IL-23R expression were significantly increased in Th17 cells from WT female mice compared to Th17 cells from WT male mice. Deletion of ERα (Esr1-/-), but not ERβ (Esr2-/-), significantly decreased IL-17A production and IL-23R expression in Th17 cells by limiting IL-23R expression in a Let-7f dependent manner. ERα deficiency also decreased Th17 cell proliferation as well as decreased T cell metabolism as measured by ATP-linked oxygen consumption rate and proton leakage. Further, we found that Cox20 expression, a protein involved in mitochondrial respiration through assembly of cytochrome c oxidase in the electron transport chain, was increased in Th17 cells from WT female mice compared to Th17 cells from WT male and Esr1-/- female mice. Inhibition of Cox20 decreased IL-17 production in Th17 cells from WT female mice. Combined these studies showed that ERα signaling increased IL-17A production in Th17 cells by upregulating IL-23R expression and promoting mitochondrial respiration and proliferation.",
+    "sentence": "ERα Signaling Increased IL-17A Production in Th17 Cells by Upregulating IL-23R Expression, Mitochondrial Respiration, and Proliferation.",
+    "reasoning": "The title directly states that \"ERα Signaling Increased IL-17A Production\". ERα is a receptor for Estrogen (the subject entity), and IL-17A is a variant of IL-17 (the object entity). The word \"Increased\" clearly indicates a positive correlation between ERα signaling and IL-17A production, matching the requested correlation type. This sentence from the title is the most direct expression of the relation."
+  },
+  {
+    "relation_key": "25474.434605.2.21",
+    "subject_names": [
+      "IL7",
+      "IL-7"
+    ],
+    "object_names": [
+      "Sjogren's Syndrome",
+      "SS"
+    ],
+    "article_id": "33058491",
+    "pub_date": "2020-10-16",
+    "score": 0.836,
+    "title": "Interleukin-7/Interferon Axis Drives T Cell and Salivary Gland Epithelial Cell Interactions in Sjögren's Syndrome.",
+    "abstract": "OBJECTIVE: Primary Sjögren's syndrome (SS) is characterized by a lymphocytic infiltration of salivary glands (SGs) and the presence of an interferon (IFN) signature. SG epithelial cells (SGECs) play an active role in primary SS pathophysiology. We undertook this study to examine the interactions between SGECs and T cells in primary SS and the role of the interleukin-7 (IL-7)/IFN axis. METHODS: Primary cultured SGECs from control subjects and patients with primary SS were stimulated with poly(I-C), IFNα, or IFNγ. T cells were sorted from blood and stimulated with IL-7. CD25 expression was assessed by flow cytometry. SG explants were cultured for 4 days with anti-IL-7 receptor (IL-7R) antagonist antibody (OSE-127), and transcriptomic analysis was performed using the NanoString platform. RESULTS: Serum IL-7 level was increased in patients with primary SS compared to controls and was associated with B cell biomarkers. IL7R expression was decreased in T cells from patients with primary SS compared to controls. SGECs stimulated with poly(I-C), IFNα, or IFNγ secreted IL-7. IL-7 stimulation increased the activation of T cells, as well as IFNγ secretion. Transcriptomic analysis of SG explants showed a correlation between IL7 and IFN expression. Finally, explants cultured with anti-IL-7R antibody showed decreased IFN-stimulated gene expression. CONCLUSION: These results suggest the presence of an IL-7/IFNγ amplification loop involving SGECs and T cells in primary SS. IL-7 was secreted by SGECs stimulated with type I or type II IFN and, in turn, activated T cells that secrete type II IFN. An anti-IL-7R antibody decreased the IFN signature in T cells in primary SS and could be of therapeutic interest.",
+    "sentence": "Serum IL-7 level was increased in patients with primary SS compared to controls and was associated with B cell biomarkers.",
+    "reasoning": "The sentence explicitly states that 'Serum IL-7 level was increased in patients with primary SS compared to controls'. This directly demonstrates a positive correlation, where higher levels of IL-7 are observed in individuals with Sjögren's Syndrome (SS) compared to controls. This aligns perfectly with the specified subject (IL7), object (Sjögren's Syndrome), and correlation type (positive correlation)."
+  },
+  {
+    "relation_key": "25474.434605.2.21",
+    "subject_names": [
+      "IL7",
+      "IL-7"
+    ],
+    "object_names": [
+      "Sjogren's Syndrome",
+      "SS"
+    ],
+    "article_id": "24147035",
+    "pub_date": "2013-10-17",
+    "score": 0.856,
+    "title": "Innate immune signaling induces interleukin-7 production from salivary gland cells and accelerates the development of primary Sjögren's syndrome in a mouse model.",
+    "abstract": "Elevated IL-7 in the target tissues is closely associated with multiple autoimmune disorders, including Sjögren's syndrome (SS). We recently found that IL-7 plays an essential role in the development and onset of primary SS (pSS) in C57BL/6.NOD-Aec1Aec2 mice, a well-defined mouse model of primary SS. However, environmental signals that cause excessive IL-7 production are not well-characterized. Innate immune signaling plays a critical role in shaping the adaptive immune responses including autoimmune responses. We and others have previously shown that innate immune signaling can induce IL-7 expression in lungs and intestines of C57BL/6 mice. In this study, we characterized the effects of poly I:C, a double-stranded RNA analog and toll-like receptor 3 agonist, on the induction of IL-7 expression in salivary glands and on pSS development. We showed that poly I:C administration to C57BL/6 mice rapidly induced IL-7 expression in the salivary glands in a type 1 IFN- and IFN-γ-dependent manner. Moreover, poly I:C-induced IL-7 contributed to the optimal up-regulation of CXCL9 in the salivary glands, which may subsequently promote recruitment of more IFN-γ-producing T cells. Repeated administration of poly I:C to C57BL/6.NOD-Aec1Aec2 mice accelerated the development of SS-like exocrinopathy, and this effect was abolished by the blockade of IL-7 receptor signaling with a neutralizing antibody. Finally, poly I:C or a combination of IFN-α and IFN-γ induced IL-7 gene expression and protein production in a human salivary gland epithelial cell line. Hence, we demonstrate that IL-7 expression in the salivary gland cells can be induced by poly I:C and delineate a crucial mechanism by which innate immune signals facilitate the development of pSS, which is through induction of IL-7 in the target tissues.",
+    "sentence": "We recently found that IL-7 plays an essential role in the development and onset of primary SS (pSS) in C57BL/6.NOD-Aec1Aec2 mice, a well-defined mouse model of primary SS.",
+    "reasoning": "The most direct sentence expressing a positive correlation between IL-7 and Sjögren's Syndrome is found in the abstract. The title describes innate immune signaling inducing IL-7 and accelerating SS, but it does not directly state that IL-7 *itself* accelerates SS. In the abstract, the sentence \"We recently found that IL-7 plays an essential role in the development and onset of primary SS (pSS)...\" clearly identifies IL-7 as having a critical function in the development of Sjögren's Syndrome, indicating a positive correlation. The phrase \"plays an essential role in the development and onset of\" strongly supports a positive correlation between the subject and object entities. Other sentences in the abstract are either less direct, describe a correlation with other entities, or are about methodology."
+  },
+  {
+    "relation_key": "438501.1835712.0.12",
+    "subject_names": [
+      "Electroacupuncture",
+      "EA"
+    ],
+    "object_names": [
+      "IL18",
+      "IL-18"
+    ],
+    "article_id": "34553633",
+    "pub_date": "2021-09-23",
+    "score": 0.7308,
+    "title": "Electroacupuncture inhibits the corneal ROS/TXNIP/NLRP3 signaling pathway in a rat model of dry eye syndrome.",
+    "abstract": "BACKGROUND: Electroacupuncture (EA) treatment has been found to ameliorate clinical symptoms in patients with dry eye, but its mechanisms are still not entirely clear. OBJECTIVE: To study the regulation of EA on ocular surface function and the corneal reactive oxygen species (ROS)/thioredoxin-interacting protein (TXNIP)/Nod-like receptor protein 3 (NLRP3) inflammatory signaling pathway in dry eye syndrome (DES) model rats. METHODS: Male Sprague-Dawley (SD) rats were randomly divided into five groups: Normal, Model, Model + EA, Model + NAC (N-actetylcysteine) and Model + NS (normal saline). The DES model was developed by subcutaneous injection of scopolamine hydrobromide with exposure to an air draft in the latter four groups. After intervention, the Schirmer I test (SIT), tear film break-up time (BUT) and ROS content were measured, the histopathological changes of corneal tissues were observed, and the mRNA and protein expression levels of TXNIP, NLRP3, apoptosis-associated Speck-like protein containing CARD (ASC), caspase-1, interleukin (IL)-1β and IL-18 were detected. RESULTS: Compared with the Model group, the SIT and BUT increased significantly in the Model + EA group after intervention (p < 0.05), and the corneal injury was improved. Corneal ROS content declined in both Model + EA and Model + NAC groups (p < 0.05), and mRNA expression of TXNIP, NLRP3, ASC and caspase-1 also decreased (p < 0.01). Corneal protein expression of TXNIP, NLRP3, IL-1β and IL-18 decreased significantly in the Model + EA group (p < 0.01). CONCLUSION: Inhibiting the ROS/TXNIP/NLRP3 signaling pathway may be the mechanism underlying the role of EA in improving corneal injury in DES model rats.",
+    "sentence": "Corneal protein expression of TXNIP, NLRP3, IL-1β and IL-18 decreased significantly in the Model + EA group (p < 0.01).",
+    "reasoning": "The most direct sentence indicating a negative correlation between Electroacupuncture (EA) and IL18 is found in the Results section of the abstract. It states that \"Corneal protein expression of TXNIP, NLRP3, IL-1β and IL-18 decreased significantly in the Model + EA group\". The \"Model + EA group\" refers to the group treated with Electroacupuncture. A \"decrease\" in IL-18 protein expression in the presence of EA demonstrates a negative correlation. The title does not mention IL-18."
+  },
+  {
+    "relation_key": "438501.1835712.0.12",
+    "subject_names": [
+      "Electroacupuncture",
+      "EA"
+    ],
+    "object_names": [
+      "IL18",
+      "IL-18"
+    ],
+    "article_id": "36301160",
+    "pub_date": "2022-10-28",
+    "score": 0.2941,
+    "title": "[Electroacupuncture ameliorates inflammatory response of mice with acute myocardial ischemia by regulating vascular endothelial growth factor C/vascular endothelial growth factor receptor 3 pathway].",
+    "abstract": "OBJECTIVE: To observe the effect of electroacupuncture (EA) on the cardiac function, lymphatic markers, macrophage and inflammatory cytokines in acute myocardial ischemia (AMI) mice, so as to explore its mechanism in improving AMI. METHODS: Male C57BL/6 mice were randomly divided into sham operation, model, EA, inhibitor and inhibitor+EA groups, with 10 mice in each group. AMI model was established by occlusion of left anterior descending coronary artery. For mice in the EA group and inhibitor+EA group, EA (1 mA, 2 Hz/15 Hz) was applied to bilateral \"Shenmen\"(HT7) and \"Tongli\"(HT5) for 30 min, once daily for consecutive 3 days. Mice in the inhibitor+EA group were given intraperitoneal injection of vascular endothelial growth factor receptor-3 (VEGFR-3) inhibitor SAR131675 30 min before the EA, while mice in the inhibitor group were given intraperitoneal injection of SAR131675 only. The electrocardiogram (ECG) of the neck-thoracic lead was recorded and analyzed by BL-420F biological function experiment system. Histopathologic changes of myocardial tissue were observed after H.E. staining. The contents of lactate dehydrogenase (LDH), cardiac troponin I (cTnI) in serum and interleukin-18 (IL-18) and interleukin-6 (IL-6) in ischemic myocardium were determined by ELISA. The expressions of hyaluronic acid receptor-1 (LYVE-1) and macrophage mar-ker CD68 (CD68) in the myocardial tissue were detected by immunofluorescence assay. The protein expression levels of vascular endothelial growth factor C (VEGF-C) and VEGFR-3 were detected by Western blot. RESULTS: Compared with the sham operation group, the ECG-ST level, the contents of serum LDH and cTnI, and the contents of IL-18 and IL-6 in the myocardial tissue were significantly increased (P<0.01), the expression of LYVE-1 and the protein expression levels of VEGF-C and VEGFR-3 in the myocardial tissue were significantly decreased (P<0.01), while the number of CD68 positive cells was significantly increased (P<0.01) in the model group. Compared with the model, inhibitor and inhibitor+EA groups, the ECG-ST level, the contents of serum LDH and cTnI, and the contents of IL-18 and IL-6 in the myocardial tissue were decreased (P<0.01), the expression of LYVE-1 and the expression level of VEGFR-3 protein were increased (P<0.01), while the number of CD68 positive cells was significantly decreased (P<0.01) in the EA group. Compared with the model and inhibitor groups, the expression level of VEGF-C was increased (P<0.01) in the EA group. Outcomes of H.E. staining showed that the myocardial fibers were disordered with a large number of inflammatory cell infiltration in the model group, which was milder in the EA group. CONCLUSION: Acupuncture can improve the inflammatory injury of AMI mice, which may be related to activate VEGF-C/VEGFR-3 pathway to promote lymphangiogenesis, reduce macrophage infiltration and inflammatory factors. 目的:观察电针对急性心肌缺血(AMI)小鼠心功能、淋巴管标志物、巨噬细胞及炎性细胞因子的影响, 探讨电针治疗AMI的作用机制。方法:将雄性C57BL/6小鼠随机分为假手术组、模型组、电针组、抑制剂组、抑制剂+电针组, 每组10只。采用冠状动脉左前降支结扎法制备AMI模型。电针组、抑制剂+电针组于造模后连续3 d给予电针双侧“神门”“通里”, 30 min/次, 1次/d;抑制剂组仅腹腔注射血管内皮生长因子受体3(VEGFR-3)抑制剂SAR131675, 抑制剂+电针组在电针前30 min腹腔注射SAR131675。用BL-420F型生物机能实验系统采集小鼠心电图数据, 分析ST段电位变化;HE染色法观察小鼠心肌组织病理变化;ELISA法检测血清乳酸脱氢酶(LDH)、心肌肌钙蛋白I(cTnI)及缺血心肌组织中白细胞介素(IL)-18、IL-6的含量;免疫荧光染色法检测小鼠缺血心肌组织淋巴管内皮透明质酸受体-1(LYVE-1)、巨噬细胞标记物CD68的阳性表达;Western blot法检测缺血心肌组织中血管内皮生长因子C(VEGF-C)、VEGFR-3的表达。结果:与假手术组比较, 模型组小鼠ST段电位升高(P<0.01), 血清LDH、cTnI含量及心肌组织中IL-18、1L-6含量均增加(P<0.01), 心肌组织中LYVE-1阳性表达及VEGF-C、VEGFR-3蛋白表达水平均明显降低(P<0.01), CD68阳性表达细胞数量明显增加(P<0.01)。与模型组、抑制剂组及抑制剂+电针组比较, 电针组小鼠ST段电位明显降低(P<0.01), 血清LDH、cTnI含量及心肌组织中IL-18、IL-6含量明显减少(P<0.01), 心肌组织中LYVE-1阳性表达及VEGFR-3蛋白表达水平均明显升高(P<0.01), CD68阳性表达细胞数量明显减少(P<0.01)。与模型组、抑制剂组比较, 电针组小鼠心肌组织中VEGF-C蛋白表达水平明显升高(P<0.01)。HE染色结果显示, 假手术组小鼠心肌纤维、间质未见明显异常;模型组心肌纤维排列紊乱, 有大量炎性细胞浸润;电针组心肌组织损害程度减轻。结论:针刺可改善AMI小鼠炎性损伤, 其机制可能与激活VEGF-C/VEGFR-3信号通路促进淋巴管生成, 减少巨噬细胞浸润, 降低炎性因子释放有关。.",
+    "sentence": "Compared with the model, inhibitor and inhibitor+EA groups, the ECG-ST level, the contents of serum LDH and cTnI, and the contents of IL-18 and IL-6 in the myocardial tissue were decreased (P<0.01), the expression of LYVE-1 and the expression level of VEGFR-3 protein were increased (P<0.01), while the number of CD68 positive cells was significantly decreased (P<0.01) in the EA group.",
+    "reasoning": "The sentence explicitly states that \"the contents of IL-18 and IL-6 in the myocardial tissue were decreased (P<0.01) ... in the EA group\" when compared to other groups. This directly demonstrates a negative correlation between Electroacupuncture (EA) and IL-18."
+  },
+  {
+    "relation_key": "438501.1835712.0.12",
+    "subject_names": [
+      "Electroacupuncture",
+      "EA"
+    ],
+    "object_names": [
+      "IL18",
+      "IL-18"
+    ],
+    "article_id": "31628913",
+    "pub_date": "2019-10-16",
+    "score": 0.7308,
+    "title": "Electroacupuncture ameliorates cardiopulmonary bypass induced apoptosis in lung via ROS/Nrf2/NLRP3 inflammasome pathway.",
+    "abstract": "AIMS: Electroacupuncture (EAc) has a pulmonary protective effect during cardiopulmonary bypass (CPB), but its molecular mechanisms including inflammasome activation signaling pathways remains unclear. MATERIALS AND METHODS: Male Sprague Dawley rats were divided into control, CPB + EAc and CPB groups. Lung injury model was developed by CPB treatment and EAc (2/100 Hz) was carried out before CPB in the CPB + EAc group. Lung tissues were collected at two time points (0.5 h; 2 h) to determine cytokines release by ELISA kits, and protein expressions by Western blot. Serum collected at two time points (0.5 h; 2 h) from CPB and CPB + EAc treated groups were used in NR8383 cells to confirm the effect of EAc. KEY FINDINGS: CPB significantly increased the inflammatory mediators, histological damage and expression of inflammasome related protein and apoptosis, when compared with control group. The level of tumor necrosis factor-α(TNF-α), interleukin (IL)-18 and IL-1β in the CPB + EAc treated group was significantly decreased along with histological changes compared to CPB. Moreover, EAc inhibited the activation of Nod like receptor protein-3 (NLRP3) inflammasome complex, caspase-8 and activated NF-E2-related factor 2 (p-Nrf2). In addition, serum from the CPB + EAc group prevented CPB induced activation of inflammasome and related mediators, reducing ROS generation and apoptosis in NR8383 macrophages. SIGNIFICANCE: These findings indicate that EAc had a critical anti-apoptotic role by suppression of ROS/Nrf2/NLRP3 inflammasome pathway. EAc might be a possible therapeutic treatment for CPB-induced acute lung injury.",
+    "sentence": "The level of tumor necrosis factor-α(TNF-α), interleukin (IL)-18 and IL-1β in the CPB + EAc treated group was significantly decreased along with histological changes compared to CPB.",
+    "reasoning": "The abstract states, \"The level of tumor necrosis factor-α(TNF-α), interleukin (IL)-18 and IL-1β in the CPB + EAc treated group was significantly decreased along with histological changes compared to CPB.\" This sentence directly shows that Electroacupuncture (EAc) treatment leads to a significant decrease in IL-18 levels, thus indicating a negative correlation between Electroacupuncture and IL-18. The subject \"Electroacupuncture\" is represented by \"EAc treated group\" and the object \"IL18\" is represented by \"interleukin (IL)-18\"."
+  },
+  {
+    "relation_key": "438501.1835712.0.12",
+    "subject_names": [
+      "Electroacupuncture",
+      "EA"
+    ],
+    "object_names": [
+      "IL18",
+      "IL-18"
+    ],
+    "article_id": "25219123",
+    "pub_date": "2014-09-16",
+    "score": 0.7308,
+    "title": "[Effect of electroacupuncture stimulation of \"Fenglong\" (ST 40) on expression of inflammatory cytokines of celiac macrophages in hyperlipidemia rats].",
+    "abstract": "OBJECTIVE: To observe the effect of electroacupuncture (EA) stimulation of \"Fenglong\" (ST 40) on celiac inflammatory factors in rats with hyperlipemia (HLP), so as to reveal its mechanism underlying improvement of HLP. METHODS: A total of 40 SD rats were randomized into normal control, high fat forage, high fat + common forage, high fat + EA, and high fat + common forage+ EA groups, with 8 rats in each group. The HLP model was established by feeding the animals with high fat forage for 28 days. EA (2 mA, 2 Hz/100 Hz) was applied to bilateral ST 40 for 30 min, once daily for 28 days. Contents of plasma total cholesterol (TC), triglyceride (TG), low-density lipoprotein cholesterol (LDL-C), high-density lipoprotein cholesterol (HDL-C) were detected by using an automatic biochemistry analyzer. Intercellular adhesion molecule-1 (ICAM-1), monocyte chemoattractant protein 1 (MCP-1), and interleukin-1 gamma (IL-1gamma) in macrophages of the abdominal cavity were detected using flow cytometry (FCM). RESULTS: Compared with the normal control group, the contents of plasma TC and LDL-C, and celiac macrophages' MCP-1, ICAM-1 and IL-1gamma contents were significantly increased in the high fat forage group and high fat + common forage group (P < 0.01). In comparison with the high fat forage group, contents of plasma TC and LDL-C, and macrophages' MCP-1, ICAM-1 and IL-1gamma were considerably down-regulated in the high fat + EA group (P < 0.01). Similarly, the levels of plasma TC and LDL-C, and macrophages' MCP-1, ICAM-1 and IL-1gamma were obviously lower in the high fat+ common forage+ EA group than in the high fat + common forage group (P < 0.01). No significant differences were found in plasma TG and HDL-C levels among the five groups (P > 0.05). CONCLUSION: EA stimulation of \"Fenglong\" (ST 40) has a role in down-regulating contents of plasma TC and LDL-C and celiac macrophages' MCP-1, ICAM-1 and IL-1gamma in the abdominal cavity in hyperlipemia rats, which may contribute to its effect in improving hyperlipemia.",
+    "sentence": "",
+    "reasoning": "The subject \"Electroacupuncture\" (EA) is mentioned multiple times in the title and abstract. The correlation type is \"negative correlation\". However, the object \"IL18\" is not mentioned anywhere in the provided text. The abstract refers to \"IL-1gamma\" (IL-1γ), which is a different cytokine from IL18 (Interleukin-18). Since the specific object entity \"IL18\" is not present, no sentence can express the requested relation."
+  }
+]

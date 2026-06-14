@@ -1,0 +1,33 @@
+
+Loading: C:\Users\Nicol\OneDrive\Datalogi\10. Semester\Code\KG_uncertainty_thesis\Test framework\FINAL_relation_matchings_found\iKraph-OpenTargets\ikraph_drug_disease_opentargets_single_sentence_finalprob.json
+Total entries in file:  7,424
+Entries with mapping_success=True: 7,424
+Inferred phase: 4_3_2  ->  44,831 approved OT pairs (ground truth)
+
+============================================================
+  1. Precision - Recall - F1
+============================================================
+  Total entries in file                      7424
+  Total mapped entries                       7424
+  Total OT positives (ground truth)          44831
+  True Positives  (in OT = True)             1475
+  False Positives (in OT = False)            5949
+  False Negatives (OT pairs missed)          43356
+  Precision                                  0.1987
+  Adjusted recall (accounting for unmapped entries) 0.0329
+  F1 Score                                   0.0565
+
+============================================================
+  2. Score & Probability Statistics
+============================================================
+  Metric                                      In OT   Not in OT
+  --------------------------------------------------------------
+  Count (n)                                    1475        5949
+  Mean of avg_probability                    0.6716      0.6625
+  Median of avg_probability                  0.6789      0.6807
+  Mean of psr_probability                    0.9416      0.8461
+  Median of psr_probability                  0.9998      0.9217
+  Max  of psr_probability                    1.0000      1.0000
+  Mean of article_count                       46.79        5.50
+  Median of article_count                       7.0         2.0
+  Max  of article_count                        3723        3984

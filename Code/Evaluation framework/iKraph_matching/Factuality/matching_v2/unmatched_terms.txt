@@ -1,0 +1,489 @@
+AGT1
+AO-8
+Adults
+Ambulatory blood pressure monitoring
+Anti-TNF-alpha therapy
+Antihypertensive therapy
+Apgar score
+Appendectomy
+Asthma management
+Beta blocker treatment
+Brown Norway rats
+CD66b
+California
+Carotid endarterectomy
+Caucasian
+Combined therapy
+Counselling
+DGE
+DNA adducts
+DNA fragmentation
+DRB1
+Diuretic treatment
+Dothiepin
+Dynamic cardiomyoplasty
+Foradil
+Fundoplication
+GBT
+GC-activated GR
+GER symptoms
+GH secretion
+Glaucomatous
+HER2 monoclonal antibody
+Hospitalization
+Hospitalized male myocardial infarction patients
+IHD
+Increased intraocular pressure
+Individual Optimized Therapy
+Indometacin farnesil
+Induction
+Kenalog
+LFA
+LPL activity
+LV mass
+Laparoscopic Nissen fundoplication
+Long-term treatment
+MC4-R
+NPBC
+Neurokinin A
+Nissen fundoplication
+ONO-1078
+Pallidotomy
+Partial fundoplications
+Patients
+Phlebotomy
+RNA expression
+Radiological
+Regular exercise
+Rogletimide
+SPECT
+SSZ
+Secondary prevention
+Singulair
+Soluble tumour necrosis factor receptors
+Subcutaneous immunotherapy
+T cell
+T cell proliferation
+T cells
+TBFB
+TOLB
+TXA2
+Thalamotomy
+Therapy
+Thermal biofeedback
+Total knee arthroplasty
+Treatment
+Type 1 neurofibromatosis
+Viagra
+Weight loss agents
+Wistar rats
+Women
+YCK
+Yuehchukene
+abdominal       aortae
+ability
+accelerator
+acupuncture therapy
+acute MI
+adipose tissue
+adolescents
+adrenal adenoma
+adults
+affective disorders
+alcohol-induced brain damage
+alpha-acetoxytamoxifen
+alternative       therapy
+alternative oral therapy
+anaemia
+analysis
+angiogenesis
+angioplasty
+anti-IL-5       antibodies
+anti-breast cancer agent
+antibody production
+anticoagulant effect
+anticoagulant prophylaxis
+antihypertensive therapies
+antihypertensive therapy
+antioestrogenic
+appendectomy
+appetite suppressants
+aromatase activity
+arthroplasties
+arthroplasty
+aspirin-intolerant        asthma
+aspirin-intolerant asthma
+assays
+assessment
+assessments
+atherosclerotic aortic plaque
+atopic asthma
+attack
+attacks
+atypical depression
+augmentation
+autoimmune
+balloon angioplasty
+baroreflex
+basic fibroblast growth factor
+basophil
+bendroflumethiazide
+bicycle       ergometer
+biosynthesis
+blood       eosinophil
+blood coagulation
+blood flow
+blood pressure regulation
+blood transfusions
+bone metabolism
+bowel surgery
+brain cortical damage
+brain thrombosis
+breast tissues
+breast tumors
+breathing
+bronchial       asthma
+bronchial asthma
+c-Jun
+cardiac delayed conduction
+cardiac events
+cardiac failure
+cardiac operation
+cardiac patients
+cardiovascular risk factors
+carotid endarterectomy
+case-control study
+catheterization
+catheters
+cell proliferation
+cerebrovascular       stroke
+chemical
+chemopreventive agent
+chronic       valvular disease
+chronic HF
+chronic airway inflammation
+circulatory collapse
+clinic
+clinical visits
+coagulation
+cohort
+cohorts
+coil-embolization procedures
+colectomies
+combined therapy
+conservative therapy
+constriction
+contractile
+control groups
+controlled clinical trials
+coronary angioplasty
+coronary artery reperfusion
+counterpulsation
+cupping
+cysteinyl-LTs
+cytokine production
+cytokine receptors
+cytoplasm
+deep brain stimulation
+degenerative changes
+diet
+differentiation antigen
+digital       imaging microscopy
+disorder
+disorders
+dobutamine stress-echocardiography
+dog's hair
+dothiepin
+drug therapy
+dynamic        cardiomyoplasty
+early awakening
+echocardiography
+elderly
+embolization
+enalapril       treatment
+end point
+endometrium
+energy expenditure
+enzymatic
+epitope
+ergometry
+ergotamine-containing preparations
+esophagectomies
+esophagectomy
+estrogen replacement
+estrogen synthetase
+ethnicity
+exertional dyspnea
+expression
+ferric ion
+fibrin        deposition
+fibrous proteins
+flow
+folate intake
+food intake
+formestane
+fundoplication
+gastric balloon
+gastric motility
+gastroplasty
+geographic region
+glycoprotein IIb-IIIa
+headache severity
+hearts
+hibernation
+high blood       pressure
+high blood pressure
+high-grade dysplasia
+histamine        release
+histamine release
+homeostasis
+homeostatic
+hormone analogues
+hospital admission
+hospital admissions
+hospitalisation
+hospitalization
+hospitalizations
+hospitalized patients
+human
+humans
+hypertensive       emergencies
+hypertensive target       organ disease
+hypoglycaemia
+hypothalamus
+iatrogenic pneumothorax
+images
+immune response
+immunotherapy
+implantation
+inactivation
+inactivity
+inception cohorts
+individual
+individuals
+induction
+inflammatory cell       infiltration
+inflammatory disorder
+injections
+insertions
+insulin-resistant acanthosis nigricans       syndrome
+intermittent AF
+intermittent atrial fibrillation
+intermittent low-dose dobutamine administration
+interstitial cells
+inverse
+iron intake
+ischemic myocardium
+kinase activity
+laparoscopic       fundoplication
+laparoscopic 360 degrees fundoplication
+laparoscopic Nissen       fundoplication
+laparoscopic Toupet fundoplication
+laparoscopic adjustable gastric banding
+laparoscopic antireflux surgery
+laparoscopic fundoplication
+laparoscopic surgery
+left ventricular
+leisure-time physical activity
+leukotriene       receptors
+leukotriene receptor inhibitors
+ligation
+lipolysis
+lipolytic
+lipoprotein lipase       activity
+liver
+livers
+logistic regression analysis
+long-term treatment
+lumbago
+lung
+lung development
+lungs
+macromolecules
+magnitude
+maintenance therapy
+malignancies
+mammary cancer
+mammary carcinoma
+management
+mask
+mass spectrometry
+mast cells
+mean blood pressure
+medical therapy
+medication
+medications
+metabolic suppression
+metoprolol succinate
+microsomes
+migraine       headache
+migraine headache
+migraine headaches
+mild persistent asthma
+monocyte TNF-alpha production
+mononuclear cells
+morphological changes
+motility
+movement
+mucociliary clearance
+mucosal
+mutation
+myograph
+myotomy
+neonatal
+nephrectomy
+nephropathy
+neu proto-oncogene
+neuroleptic agents
+neurons
+neutrophil activation
+newly diagnosed       Parkinson's disease
+non-sustained VT
+nontreatment
+obturation
+occupational exposures
+oesophageal motor function
+oestradiol antagonists
+oestrogen
+oral       amlodipine administration
+organism
+outpatients
+oxidation
+pallidotomy
+partial fundoplications
+particles
+pathogenesis
+people
+peripheric       perfusion
+perirenal       hematoma
+persons
+phacomatosis
+pharmacokinetics
+pharmacologic management
+pharmacological management
+pharmacological treatment
+pharmacotherapy
+phlebotomy
+physiologic       functions
+physiologic functions
+platelet glycoprotein IIb-IIIa       inhibitor
+pneumotachographs
+pollutants
+ponderal index
+positron-emission tomography
+postpartum women
+premedication
+prepulsid
+prerenal azotemia
+prevention
+preventive treatment
+primary prevention
+primary tumor
+probes
+processes
+progestin therapy
+prophylaxis
+protection
+psychotherapy
+pulmonary
+pulmonary        lung function
+receptor fusion protein
+recorder
+rehabilitation therapy
+relationship
+relaxation
+renal blood flow
+renal dopamine       receptor function
+renography
+reoperation
+resistance       training
+resistance training
+respiratory       difficulty
+response element
+responses
+revascularization
+revascularizations
+scanning
+scintigraphy
+screening
+season
+secondary       prevention
+secondary ocular hypertension
+secondary prevention
+sedentary lifestyle
+sedentary lifestyles
+seropositive RA
+severe pain
+severe steroid-dependent asthma
+sexual dimorphism
+signalling pathway
+signs
+simulation
+small
+sodium retention
+sodium-restricted diet
+spirometry
+stent
+steroid treatment
+steroidal substrate analogs
+steroidogenesis
+striatum
+stricture
+stroke volume
+stroma
+study
+succinate       dehydrogenase
+sugars
+sulphasalazine
+sulphonylureas
+summer
+supplementation
+support
+surgical procedures
+surgical treatment
+survivors
+swimming
+swine
+synovectomy
+synovial lining cells
+systemic BP
+systemic corticosteroid therapies
+techniques
+testing
+thalamotomy
+therapeutic intervention
+therapeutic use
+therapies
+thermistor
+thiazide-related diuretic
+thrombolytic
+thrombolytic drug
+thrombolytic tPA therapy
+thrombolytic therapy
+thrombolytics
+thrombotic
+total knee        replacement
+training program
+transcripts
+transfusions
+transient       hypertension
+translational
+treatment method
+treatment regimen
+tumor growth
+uncomplicated hypertension
+upregulation
+uptake
+vascular
+vascular flow
+vasodilatory
+vasomotor       function
+ventricular ectopy
+walk
+walking
+weight reduction
+white
+wire
+woman
+women
+young adults

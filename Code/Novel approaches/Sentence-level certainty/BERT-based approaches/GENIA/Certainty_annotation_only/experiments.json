@@ -1,0 +1,32 @@
+[
+    {
+        "model": "bert",
+        "epochs": 15,
+        "lr": 2e-5,
+        "dropout": 0.0,
+        "batch_size": 16,
+        "weighted": false,
+        "label_smoothing": 0,
+        "patience": 3
+    },
+    {
+        "model": "biobert",
+        "epochs": 15,
+        "lr": 2e-5,
+        "dropout": 0.0,
+        "batch_size": 16,
+        "weighted": false,
+        "label_smoothing": 0,
+        "patience": 3
+    },
+    {
+        "model": "pubmedbert",
+        "epochs": 15,
+        "lr": 2e-5,
+        "dropout": 0.1,
+        "batch_size": 16,
+        "weighted": false,
+        "label_smoothing": 0,
+        "patience": 3
+    }
+]

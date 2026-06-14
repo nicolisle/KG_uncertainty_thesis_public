@@ -1,0 +1,2420 @@
+[
+  {
+    "article_id": "10037184",
+    "ikraph_relation_key": "1530950.15489.0.12",
+    "ikraph_relation_label": "Emodin  --[negative]-->  tyrosine kinase",
+    "correlation_type": "negative",
+    "relation_direction": 12,
+    "ikraph_subject_name": "Emodin",
+    "ikraph_subject_type": "Chemical",
+    "ikraph_object_name": "tyrosine kinase",
+    "ikraph_object_type": "Gene",
+    "ikraph_probability": 0.8182,
+    "ikraph_score": 193,
+    "event_id": "E1",
+    "event_rel_type": "ISA",
+    "factuality_subject": {
+      "tid": "T2",
+      "text": "emodin",
+      "type": "BiologicallyActiveSubstance"
+    },
+    "factuality_object": {
+      "tid": "T1",
+      "text": "Tyrosine kinase inhibitor",
+      "type": "PharmacologicSubstance"
+    },
+    "subject_matched_to": {
+      "tid": "T2",
+      "text": "emodin",
+      "type": "BiologicallyActiveSubstance"
+    },
+    "object_matched_to": {
+      "tid": "T1",
+      "text": "Tyrosine kinase inhibitor",
+      "type": "PharmacologicSubstance"
+    },
+    "factuality_label": "Fact",
+    "match_type": "full",
+    "combined_score": 0.875,
+    "direction_ok": true
+  },
+  {
+    "article_id": "10048507",
+    "ikraph_relation_key": "320982.2899.0.12",
+    "ikraph_relation_label": "Metformin  --[negative]-->  Type 2 Diabetes",
+    "correlation_type": "negative",
+    "relation_direction": 12,
+    "ikraph_subject_name": "Metformin",
+    "ikraph_subject_type": "Chemical",
+    "ikraph_object_name": "Type 2 Diabetes",
+    "ikraph_object_type": "Disease",
+    "ikraph_probability": 0.5746,
+    "ikraph_score": 417,
+    "event_id": "E4",
+    "event_rel_type": "TREATS",
+    "factuality_subject": {
+      "tid": "T29",
+      "text": "metformin",
+      "type": "OrganicChemical"
+    },
+    "factuality_object": {
+      "tid": "T22",
+      "text": "type 2 diabetes",
+      "type": "DiseaseOrSyndrome"
+    },
+    "subject_matched_to": {
+      "tid": "T29",
+      "text": "metformin",
+      "type": "OrganicChemical"
+    },
+    "object_matched_to": {
+      "tid": "T22",
+      "text": "type 2 diabetes",
+      "type": "DiseaseOrSyndrome"
+    },
+    "factuality_label": "Fact",
+    "match_type": "full",
+    "combined_score": 1.2,
+    "direction_ok": true
+  },
+  {
+    "article_id": "10088773",
+    "ikraph_relation_key": "6124.409627.0.21",
+    "ikraph_relation_label": "IL-1ra  --[negative]-->  RA",
+    "correlation_type": "negative",
+    "relation_direction": 21,
+    "ikraph_subject_name": "IL-1ra",
+    "ikraph_subject_type": "Gene",
+    "ikraph_object_name": "RA",
+    "ikraph_object_type": "Disease",
+    "ikraph_probability": 0.8182,
+    "ikraph_score": 393,
+    "event_id": "E24",
+    "event_rel_type": "TREATS",
+    "factuality_subject": {
+      "tid": "T139",
+      "text": "IL-1Ra",
+      "type": "AminoAcidPeptideOrProtein"
+    },
+    "factuality_object": {
+      "tid": "T137",
+      "text": "RA",
+      "type": "DiseaseOrSyndrome"
+    },
+    "subject_matched_to": {
+      "tid": "T137",
+      "text": "RA",
+      "type": "DiseaseOrSyndrome"
+    },
+    "object_matched_to": {
+      "tid": "T139",
+      "text": "IL-1Ra",
+      "type": "AminoAcidPeptideOrProtein"
+    },
+    "factuality_label": "Fact",
+    "match_type": "full",
+    "combined_score": 1.2,
+    "direction_ok": true
+  },
+  {
+    "article_id": "10088773",
+    "ikraph_relation_key": "53449.409627.0.21",
+    "ikraph_relation_label": "IL-1ra  --[negative]-->  Joint Swelling",
+    "correlation_type": "negative",
+    "relation_direction": 21,
+    "ikraph_subject_name": "IL-1ra",
+    "ikraph_subject_type": "Gene",
+    "ikraph_object_name": "Joint Swelling",
+    "ikraph_object_type": "Disease",
+    "ikraph_probability": 0.5746,
+    "ikraph_score": 417,
+    "event_id": "E9",
+    "event_rel_type": "AFFECTS",
+    "factuality_subject": {
+      "tid": "T60",
+      "text": "IL-1Ra",
+      "type": "AminoAcidPeptideOrProtein"
+    },
+    "factuality_object": {
+      "tid": "T61",
+      "text": "joint swelling",
+      "type": "SignOrSymptom"
+    },
+    "subject_matched_to": {
+      "tid": "T61",
+      "text": "joint swelling",
+      "type": "SignOrSymptom"
+    },
+    "object_matched_to": {
+      "tid": "T60",
+      "text": "IL-1Ra",
+      "type": "AminoAcidPeptideOrProtein"
+    },
+    "factuality_label": "Fact",
+    "match_type": "full",
+    "combined_score": 1.0,
+    "direction_ok": true
+  },
+  {
+    "article_id": "10090351",
+    "ikraph_relation_key": "5899561.433181.0.12",
+    "ikraph_relation_label": "Fosinopril  --[negative]-->  VCAM-1",
+    "correlation_type": "negative",
+    "relation_direction": 12,
+    "ikraph_subject_name": "Fosinopril",
+    "ikraph_subject_type": "Chemical",
+    "ikraph_object_name": "VCAM-1",
+    "ikraph_object_type": "Gene",
+    "ikraph_probability": 0.7308,
+    "ikraph_score": 201,
+    "event_id": "E1",
+    "event_rel_type": "INHIBITS",
+    "factuality_subject": {
+      "tid": "T1",
+      "text": "Fosinopril",
+      "type": "OrganophosphorusCompound"
+    },
+    "factuality_object": {
+      "tid": "T3",
+      "text": "vascular cell adhesion molecule-1",
+      "type": "AminoAcidPeptideOrProtein"
+    },
+    "subject_matched_to": {
+      "tid": "T1",
+      "text": "Fosinopril",
+      "type": "OrganophosphorusCompound"
+    },
+    "object_matched_to": {
+      "tid": "T3",
+      "text": "vascular cell adhesion molecule-1",
+      "type": "AminoAcidPeptideOrProtein"
+    },
+    "factuality_label": "Fact",
+    "match_type": "full",
+    "combined_score": 1.2,
+    "direction_ok": true
+  },
+  {
+    "article_id": "10098848",
+    "ikraph_relation_key": "363100.42268.0.12",
+    "ikraph_relation_label": "Amlodipine  --[negative]-->  Stroke",
+    "correlation_type": "negative",
+    "relation_direction": 12,
+    "ikraph_subject_name": "Amlodipine",
+    "ikraph_subject_type": "Chemical",
+    "ikraph_object_name": "Stroke",
+    "ikraph_object_type": "Disease",
+    "ikraph_probability": 0.7308,
+    "ikraph_score": 401,
+    "event_id": "E18",
+    "event_rel_type": "TREATS",
+    "factuality_subject": {
+      "tid": "T119",
+      "text": "amlodipine",
+      "type": "OrganicChemical"
+    },
+    "factuality_object": {
+      "tid": "T129",
+      "text": "cerebrovascular       stroke",
+      "type": "DiseaseOrSyndrome"
+    },
+    "subject_matched_to": {
+      "tid": "T119",
+      "text": "amlodipine",
+      "type": "OrganicChemical"
+    },
+    "object_matched_to": {
+      "tid": "T129",
+      "text": "cerebrovascular       stroke",
+      "type": "DiseaseOrSyndrome"
+    },
+    "factuality_label": "Probable",
+    "match_type": "full",
+    "combined_score": 1.2,
+    "direction_ok": true
+  },
+  {
+    "article_id": "10098848",
+    "ikraph_relation_key": "363100.12114.0.12",
+    "ikraph_relation_label": "Amlodipine  --[negative]-->  Neurodegeneration",
+    "correlation_type": "negative",
+    "relation_direction": 12,
+    "ikraph_subject_name": "Amlodipine",
+    "ikraph_subject_type": "Chemical",
+    "ikraph_object_name": "Neurodegeneration",
+    "ikraph_object_type": "Disease",
+    "ikraph_probability": 0.7308,
+    "ikraph_score": 401,
+    "event_id": "E19",
+    "event_rel_type": "TREATS",
+    "factuality_subject": {
+      "tid": "T119",
+      "text": "amlodipine",
+      "type": "OrganicChemical"
+    },
+    "factuality_object": {
+      "tid": "T130",
+      "text": "neurodegenerative diseases",
+      "type": "DiseaseOrSyndrome"
+    },
+    "subject_matched_to": {
+      "tid": "T119",
+      "text": "amlodipine",
+      "type": "OrganicChemical"
+    },
+    "object_matched_to": {
+      "tid": "T130",
+      "text": "neurodegenerative diseases",
+      "type": "DiseaseOrSyndrome"
+    },
+    "factuality_label": "Probable",
+    "match_type": "full",
+    "combined_score": 1.2,
+    "direction_ok": true
+  },
+  {
+    "article_id": "10098943",
+    "ikraph_relation_key": "2508.3651.0.12",
+    "ikraph_relation_label": "Estrogen  --[negative]-->  AD",
+    "correlation_type": "negative",
+    "relation_direction": 12,
+    "ikraph_subject_name": "Estrogen",
+    "ikraph_subject_type": "Chemical",
+    "ikraph_object_name": "AD",
+    "ikraph_object_type": "Disease",
+    "ikraph_probability": 0.5746,
+    "ikraph_score": 417,
+    "event_id": "E6",
+    "event_rel_type": "TREATS",
+    "factuality_subject": {
+      "tid": "T15",
+      "text": "estrogen",
+      "type": "Hormone"
+    },
+    "factuality_object": {
+      "tid": "T18",
+      "text": "Alzheimer's disease",
+      "type": "DiseaseOrSyndrome"
+    },
+    "subject_matched_to": {
+      "tid": "T15",
+      "text": "estrogen",
+      "type": "Hormone"
+    },
+    "object_matched_to": {
+      "tid": "T18",
+      "text": "Alzheimer's disease",
+      "type": "DiseaseOrSyndrome"
+    },
+    "factuality_label": "Fact",
+    "match_type": "full",
+    "combined_score": 1.2,
+    "direction_ok": true
+  },
+  {
+    "article_id": "10227583",
+    "ikraph_relation_key": "493519.8518.0.12",
+    "ikraph_relation_label": "Pramipexole  --[negative]-->  PD",
+    "correlation_type": "negative",
+    "relation_direction": 12,
+    "ikraph_subject_name": "Pramipexole",
+    "ikraph_subject_type": "Chemical",
+    "ikraph_object_name": "PD",
+    "ikraph_object_type": "Disease",
+    "ikraph_probability": 0.8182,
+    "ikraph_score": 393,
+    "event_id": "E3",
+    "event_rel_type": "TREATS",
+    "factuality_subject": {
+      "tid": "T7",
+      "text": "Pramipexole",
+      "type": "OrganicChemical"
+    },
+    "factuality_object": {
+      "tid": "T12",
+      "text": "Parkinson's disease",
+      "type": "DiseaseOrSyndrome"
+    },
+    "subject_matched_to": {
+      "tid": "T7",
+      "text": "Pramipexole",
+      "type": "OrganicChemical"
+    },
+    "object_matched_to": {
+      "tid": "T12",
+      "text": "Parkinson's disease",
+      "type": "DiseaseOrSyndrome"
+    },
+    "factuality_label": "Fact",
+    "match_type": "full",
+    "combined_score": 1.2,
+    "direction_ok": true
+  },
+  {
+    "article_id": "10329704",
+    "ikraph_relation_key": "71353.3651.2.12",
+    "ikraph_relation_label": "Aldehydes  --[positive]-->  AD",
+    "correlation_type": "positive",
+    "relation_direction": 12,
+    "ikraph_subject_name": "Aldehydes",
+    "ikraph_subject_type": "Chemical",
+    "ikraph_object_name": "AD",
+    "ikraph_object_type": "Disease",
+    "ikraph_probability": 0.7846,
+    "ikraph_score": 396,
+    "event_id": "E9",
+    "event_rel_type": "PREDISPOSES",
+    "factuality_subject": {
+      "tid": "T75",
+      "text": "aldehydes",
+      "type": "OrganicChemical"
+    },
+    "factuality_object": {
+      "tid": "T82",
+      "text": "Alzheimer's disease",
+      "type": "DiseaseOrSyndrome"
+    },
+    "subject_matched_to": {
+      "tid": "T75",
+      "text": "aldehydes",
+      "type": "OrganicChemical"
+    },
+    "object_matched_to": {
+      "tid": "T82",
+      "text": "Alzheimer's disease",
+      "type": "DiseaseOrSyndrome"
+    },
+    "factuality_label": "Possible",
+    "match_type": "full",
+    "combined_score": 1.2,
+    "direction_ok": true
+  },
+  {
+    "article_id": "10334800",
+    "ikraph_relation_key": "320982.2899.0.12",
+    "ikraph_relation_label": "Metformin  --[negative]-->  Type 2 Diabetes",
+    "correlation_type": "negative",
+    "relation_direction": 12,
+    "ikraph_subject_name": "Metformin",
+    "ikraph_subject_type": "Chemical",
+    "ikraph_object_name": "Type 2 Diabetes",
+    "ikraph_object_type": "Disease",
+    "ikraph_probability": 0.7308,
+    "ikraph_score": 401,
+    "event_id": "E3",
+    "event_rel_type": "TREATS",
+    "factuality_subject": {
+      "tid": "T8",
+      "text": "Metformin",
+      "type": "OrganicChemical"
+    },
+    "factuality_object": {
+      "tid": "T12",
+      "text": "type 2 diabetes       mellitus",
+      "type": "DiseaseOrSyndrome"
+    },
+    "subject_matched_to": {
+      "tid": "T8",
+      "text": "Metformin",
+      "type": "OrganicChemical"
+    },
+    "object_matched_to": {
+      "tid": "T12",
+      "text": "type 2 diabetes       mellitus",
+      "type": "DiseaseOrSyndrome"
+    },
+    "factuality_label": "Fact",
+    "match_type": "full",
+    "combined_score": 1.2,
+    "direction_ok": true
+  },
+  {
+    "article_id": "10334800",
+    "ikraph_relation_key": "320982.1771.0.12",
+    "ikraph_relation_label": "Metformin  --[negative]-->  Hypertensive",
+    "correlation_type": "negative",
+    "relation_direction": 12,
+    "ikraph_subject_name": "Metformin",
+    "ikraph_subject_type": "Chemical",
+    "ikraph_object_name": "Hypertensive",
+    "ikraph_object_type": "Disease",
+    "ikraph_probability": 0.8182,
+    "ikraph_score": 193,
+    "event_id": "E1",
+    "event_rel_type": "TREATS",
+    "factuality_subject": {
+      "tid": "T1",
+      "text": "Metformin",
+      "type": "OrganicChemical"
+    },
+    "factuality_object": {
+      "tid": "T4",
+      "text": "hypertension",
+      "type": "DiseaseOrSyndrome"
+    },
+    "subject_matched_to": {
+      "tid": "T1",
+      "text": "Metformin",
+      "type": "OrganicChemical"
+    },
+    "object_matched_to": {
+      "tid": "T4",
+      "text": "hypertension",
+      "type": "DiseaseOrSyndrome"
+    },
+    "factuality_label": "Fact",
+    "match_type": "full",
+    "combined_score": 1.117,
+    "direction_ok": true
+  },
+  {
+    "article_id": "10334800",
+    "ikraph_relation_key": "320982.3108.0.12",
+    "ikraph_relation_label": "Metformin  --[negative]-->  Hypertension",
+    "correlation_type": "negative",
+    "relation_direction": 12,
+    "ikraph_subject_name": "Metformin",
+    "ikraph_subject_type": "Chemical",
+    "ikraph_object_name": "Hypertension",
+    "ikraph_object_type": "Disease",
+    "ikraph_probability": 0.5746,
+    "ikraph_score": 217,
+    "event_id": "E1",
+    "event_rel_type": "TREATS",
+    "factuality_subject": {
+      "tid": "T1",
+      "text": "Metformin",
+      "type": "OrganicChemical"
+    },
+    "factuality_object": {
+      "tid": "T4",
+      "text": "hypertension",
+      "type": "DiseaseOrSyndrome"
+    },
+    "subject_matched_to": {
+      "tid": "T1",
+      "text": "Metformin",
+      "type": "OrganicChemical"
+    },
+    "object_matched_to": {
+      "tid": "T4",
+      "text": "hypertension",
+      "type": "DiseaseOrSyndrome"
+    },
+    "factuality_label": "Fact",
+    "match_type": "full",
+    "combined_score": 1.2,
+    "direction_ok": true
+  },
+  {
+    "article_id": "10344917",
+    "ikraph_relation_key": "493519.8518.0.12",
+    "ikraph_relation_label": "Pramipexole  --[negative]-->  PD",
+    "correlation_type": "negative",
+    "relation_direction": 12,
+    "ikraph_subject_name": "Pramipexole",
+    "ikraph_subject_type": "Chemical",
+    "ikraph_object_name": "PD",
+    "ikraph_object_type": "Disease",
+    "ikraph_probability": 0.8182,
+    "ikraph_score": 393,
+    "event_id": "E1",
+    "event_rel_type": "TREATS",
+    "factuality_subject": {
+      "tid": "T2",
+      "text": "pramipexole",
+      "type": "OrganicChemical"
+    },
+    "factuality_object": {
+      "tid": "T3",
+      "text": "Parkinson's disease",
+      "type": "DiseaseOrSyndrome"
+    },
+    "subject_matched_to": {
+      "tid": "T2",
+      "text": "pramipexole",
+      "type": "OrganicChemical"
+    },
+    "object_matched_to": {
+      "tid": "T3",
+      "text": "Parkinson's disease",
+      "type": "DiseaseOrSyndrome"
+    },
+    "factuality_label": "Fact",
+    "match_type": "full",
+    "combined_score": 1.2,
+    "direction_ok": true
+  },
+  {
+    "article_id": "10347884",
+    "ikraph_relation_key": "159076.3108.0.12",
+    "ikraph_relation_label": "Metoprolol  --[negative]-->  Hypertension",
+    "correlation_type": "negative",
+    "relation_direction": 12,
+    "ikraph_subject_name": "Metoprolol",
+    "ikraph_subject_type": "Chemical",
+    "ikraph_object_name": "Hypertension",
+    "ikraph_object_type": "Disease",
+    "ikraph_probability": 0.6872,
+    "ikraph_score": 406,
+    "event_id": "E13",
+    "event_rel_type": "TREATS",
+    "factuality_subject": {
+      "tid": "T24",
+      "text": "metoprolol",
+      "type": "OrganicChemical"
+    },
+    "factuality_object": {
+      "tid": "T29",
+      "text": "hypertension",
+      "type": "DiseaseOrSyndrome"
+    },
+    "subject_matched_to": {
+      "tid": "T24",
+      "text": "metoprolol",
+      "type": "OrganicChemical"
+    },
+    "object_matched_to": {
+      "tid": "T29",
+      "text": "hypertension",
+      "type": "DiseaseOrSyndrome"
+    },
+    "factuality_label": "Fact",
+    "match_type": "full",
+    "combined_score": 1.2,
+    "direction_ok": true
+  },
+  {
+    "article_id": "10348371",
+    "ikraph_relation_key": "140733.369908.0.12",
+    "ikraph_relation_label": "Indomethacin  --[negative]-->  IL-1β",
+    "correlation_type": "negative",
+    "relation_direction": 12,
+    "ikraph_subject_name": "Indomethacin",
+    "ikraph_subject_type": "Chemical",
+    "ikraph_object_name": "IL-1β",
+    "ikraph_object_type": "Gene",
+    "ikraph_probability": 0.8182,
+    "ikraph_score": 193,
+    "event_id": "E16",
+    "event_rel_type": "INHIBITS",
+    "factuality_subject": {
+      "tid": "T52",
+      "text": "Indomethacin",
+      "type": "OrganicChemical"
+    },
+    "factuality_object": {
+      "tid": "T53",
+      "text": "IL-1",
+      "type": "AminoAcidPeptideOrProtein"
+    },
+    "subject_matched_to": {
+      "tid": "T52",
+      "text": "Indomethacin",
+      "type": "OrganicChemical"
+    },
+    "object_matched_to": {
+      "tid": "T53",
+      "text": "IL-1",
+      "type": "AminoAcidPeptideOrProtein"
+    },
+    "factuality_label": "Fact",
+    "match_type": "full",
+    "combined_score": 1.2,
+    "direction_ok": true
+  },
+  {
+    "article_id": "10370911",
+    "ikraph_relation_key": "21312.8518.0.12",
+    "ikraph_relation_label": "Levodopa  --[negative]-->  PD",
+    "correlation_type": "negative",
+    "relation_direction": 12,
+    "ikraph_subject_name": "Levodopa",
+    "ikraph_subject_type": "Chemical",
+    "ikraph_object_name": "PD",
+    "ikraph_object_type": "Disease",
+    "ikraph_probability": 0.7846,
+    "ikraph_score": 196,
+    "event_id": "E3",
+    "event_rel_type": "TREATS",
+    "factuality_subject": {
+      "tid": "T8",
+      "text": "levodopa",
+      "type": "AminoAcidPeptideOrProtein"
+    },
+    "factuality_object": {
+      "tid": "T7",
+      "text": "advanced Parkinson's       disease",
+      "type": "Finding"
+    },
+    "subject_matched_to": {
+      "tid": "T8",
+      "text": "levodopa",
+      "type": "AminoAcidPeptideOrProtein"
+    },
+    "object_matched_to": {
+      "tid": "T7",
+      "text": "advanced Parkinson's       disease",
+      "type": "Finding"
+    },
+    "factuality_label": "Fact",
+    "match_type": "full",
+    "combined_score": 1.086,
+    "direction_ok": true
+  },
+  {
+    "article_id": "10373219",
+    "ikraph_relation_key": "202330.102010.2.12",
+    "ikraph_relation_label": "Heparin  --[positive]-->  HGF",
+    "correlation_type": "positive",
+    "relation_direction": 12,
+    "ikraph_subject_name": "Heparin",
+    "ikraph_subject_type": "Chemical",
+    "ikraph_object_name": "HGF",
+    "ikraph_object_type": "Gene",
+    "ikraph_probability": 0.7308,
+    "ikraph_score": 401,
+    "event_id": "E10",
+    "event_rel_type": "STIMULATES",
+    "factuality_subject": {
+      "tid": "T58",
+      "text": "heparin",
+      "type": "BiologicallyActiveSubstance"
+    },
+    "factuality_object": {
+      "tid": "T59",
+      "text": "HGF",
+      "type": "AminoAcidPeptideOrProtein"
+    },
+    "subject_matched_to": {
+      "tid": "T58",
+      "text": "heparin",
+      "type": "BiologicallyActiveSubstance"
+    },
+    "object_matched_to": {
+      "tid": "T59",
+      "text": "HGF",
+      "type": "AminoAcidPeptideOrProtein"
+    },
+    "factuality_label": "Fact",
+    "match_type": "full",
+    "combined_score": 1.2,
+    "direction_ok": true
+  },
+  {
+    "article_id": "10373219",
+    "ikraph_relation_key": "1589.102010.0.12",
+    "ikraph_relation_label": "Angiotensin II  --[negative]-->  HGF",
+    "correlation_type": "negative",
+    "relation_direction": 12,
+    "ikraph_subject_name": "Angiotensin II",
+    "ikraph_subject_type": "Chemical",
+    "ikraph_object_name": "HGF",
+    "ikraph_object_type": "Gene",
+    "ikraph_probability": 0.7846,
+    "ikraph_score": 396,
+    "event_id": "E4",
+    "event_rel_type": "INHIBITS",
+    "factuality_subject": {
+      "tid": "T21",
+      "text": "angiotensin II",
+      "type": "AminoAcidPeptideOrProtein"
+    },
+    "factuality_object": {
+      "tid": "T19",
+      "text": "HGF",
+      "type": "AminoAcidPeptideOrProtein"
+    },
+    "subject_matched_to": {
+      "tid": "T21",
+      "text": "angiotensin II",
+      "type": "AminoAcidPeptideOrProtein"
+    },
+    "object_matched_to": {
+      "tid": "T19",
+      "text": "HGF",
+      "type": "AminoAcidPeptideOrProtein"
+    },
+    "factuality_label": "Fact",
+    "match_type": "full",
+    "combined_score": 1.2,
+    "direction_ok": true
+  },
+  {
+    "article_id": "10410920",
+    "ikraph_relation_key": "2384.12082.0.12",
+    "ikraph_relation_label": "Salbutamol  --[negative]-->  Asthma",
+    "correlation_type": "negative",
+    "relation_direction": 12,
+    "ikraph_subject_name": "Salbutamol",
+    "ikraph_subject_type": "Chemical",
+    "ikraph_object_name": "Asthma",
+    "ikraph_object_type": "Disease",
+    "ikraph_probability": 0.6872,
+    "ikraph_score": 406,
+    "event_id": "E17",
+    "event_rel_type": "TREATS",
+    "factuality_subject": {
+      "tid": "T89",
+      "text": "salbutamol",
+      "type": "OrganicChemical"
+    },
+    "factuality_object": {
+      "tid": "T96",
+      "text": "asthma",
+      "type": "DiseaseOrSyndrome"
+    },
+    "subject_matched_to": {
+      "tid": "T89",
+      "text": "salbutamol",
+      "type": "OrganicChemical"
+    },
+    "object_matched_to": {
+      "tid": "T96",
+      "text": "asthma",
+      "type": "DiseaseOrSyndrome"
+    },
+    "factuality_label": "Fact",
+    "match_type": "full",
+    "combined_score": 1.2,
+    "direction_ok": true
+  },
+  {
+    "article_id": "10410920",
+    "ikraph_relation_key": "2384.20384.0.12",
+    "ikraph_relation_label": "Salbutamol  --[negative]-->  Obstruction",
+    "correlation_type": "negative",
+    "relation_direction": 12,
+    "ikraph_subject_name": "Salbutamol",
+    "ikraph_subject_type": "Chemical",
+    "ikraph_object_name": "Obstruction",
+    "ikraph_object_type": "Disease",
+    "ikraph_probability": 0.5025,
+    "ikraph_score": 424,
+    "event_id": "E13",
+    "event_rel_type": "TREATS",
+    "factuality_subject": {
+      "tid": "T37",
+      "text": "salbutamol",
+      "type": "OrganicChemical"
+    },
+    "factuality_object": {
+      "tid": "T42",
+      "text": "obstruction",
+      "type": "PathologicFunction"
+    },
+    "subject_matched_to": {
+      "tid": "T37",
+      "text": "salbutamol",
+      "type": "OrganicChemical"
+    },
+    "object_matched_to": {
+      "tid": "T42",
+      "text": "obstruction",
+      "type": "PathologicFunction"
+    },
+    "factuality_label": "Fact",
+    "match_type": "full",
+    "combined_score": 1.2,
+    "direction_ok": true
+  },
+  {
+    "article_id": "10412882",
+    "ikraph_relation_key": "363100.3108.0.12",
+    "ikraph_relation_label": "Amlodipine  --[negative]-->  Hypertension",
+    "correlation_type": "negative",
+    "relation_direction": 12,
+    "ikraph_subject_name": "Amlodipine",
+    "ikraph_subject_type": "Chemical",
+    "ikraph_object_name": "Hypertension",
+    "ikraph_object_type": "Disease",
+    "ikraph_probability": 0.7308,
+    "ikraph_score": 401,
+    "event_id": "E3",
+    "event_rel_type": "TREATS",
+    "factuality_subject": {
+      "tid": "T7",
+      "text": "Amlodipine",
+      "type": "OrganicChemical"
+    },
+    "factuality_object": {
+      "tid": "T13",
+      "text": "hypertension",
+      "type": "DiseaseOrSyndrome"
+    },
+    "subject_matched_to": {
+      "tid": "T7",
+      "text": "Amlodipine",
+      "type": "OrganicChemical"
+    },
+    "object_matched_to": {
+      "tid": "T13",
+      "text": "hypertension",
+      "type": "DiseaseOrSyndrome"
+    },
+    "factuality_label": "Fact",
+    "match_type": "full",
+    "combined_score": 1.2,
+    "direction_ok": true
+  },
+  {
+    "article_id": "10412882",
+    "ikraph_relation_key": "363100.1771.0.12",
+    "ikraph_relation_label": "Amlodipine  --[negative]-->  Hypertensive",
+    "correlation_type": "negative",
+    "relation_direction": 12,
+    "ikraph_subject_name": "Amlodipine",
+    "ikraph_subject_type": "Chemical",
+    "ikraph_object_name": "Hypertensive",
+    "ikraph_object_type": "Disease",
+    "ikraph_probability": 0.4407,
+    "ikraph_score": 1230,
+    "event_id": "E3",
+    "event_rel_type": "TREATS",
+    "factuality_subject": {
+      "tid": "T7",
+      "text": "Amlodipine",
+      "type": "OrganicChemical"
+    },
+    "factuality_object": {
+      "tid": "T13",
+      "text": "hypertension",
+      "type": "DiseaseOrSyndrome"
+    },
+    "subject_matched_to": {
+      "tid": "T7",
+      "text": "Amlodipine",
+      "type": "OrganicChemical"
+    },
+    "object_matched_to": {
+      "tid": "T13",
+      "text": "hypertension",
+      "type": "DiseaseOrSyndrome"
+    },
+    "factuality_label": "Fact",
+    "match_type": "full",
+    "combined_score": 1.117,
+    "direction_ok": true
+  },
+  {
+    "article_id": "10433350",
+    "ikraph_relation_key": "320982.2147.0.12",
+    "ikraph_relation_label": "Metformin  --[negative]-->  Obesity",
+    "correlation_type": "negative",
+    "relation_direction": 12,
+    "ikraph_subject_name": "Metformin",
+    "ikraph_subject_type": "Chemical",
+    "ikraph_object_name": "Obesity",
+    "ikraph_object_type": "Disease",
+    "ikraph_probability": 0.7308,
+    "ikraph_score": 401,
+    "event_id": "E18",
+    "event_rel_type": "TREATS",
+    "factuality_subject": {
+      "tid": "T122",
+      "text": "metformin",
+      "type": "OrganicChemical"
+    },
+    "factuality_object": {
+      "tid": "T125",
+      "text": "obese",
+      "type": "DiseaseOrSyndrome"
+    },
+    "subject_matched_to": {
+      "tid": "T122",
+      "text": "metformin",
+      "type": "OrganicChemical"
+    },
+    "object_matched_to": {
+      "tid": "T125",
+      "text": "obese",
+      "type": "DiseaseOrSyndrome"
+    },
+    "factuality_label": "Possible",
+    "match_type": "full",
+    "combined_score": 1.2,
+    "direction_ok": true
+  },
+  {
+    "article_id": "10442524",
+    "ikraph_relation_key": "3847.63644.0.12",
+    "ikraph_relation_label": "Steroid  --[negative]-->  IL-8",
+    "correlation_type": "negative",
+    "relation_direction": 12,
+    "ikraph_subject_name": "Steroid",
+    "ikraph_subject_type": "Chemical",
+    "ikraph_object_name": "IL-8",
+    "ikraph_object_type": "Gene",
+    "ikraph_probability": 0.6872,
+    "ikraph_score": 406,
+    "event_id": "E14",
+    "event_rel_type": "INHIBITS",
+    "factuality_subject": {
+      "tid": "T62",
+      "text": "steroids",
+      "type": "Steroid"
+    },
+    "factuality_object": {
+      "tid": "T68",
+      "text": "IL-6",
+      "type": "AminoAcidPeptideOrProtein"
+    },
+    "subject_matched_to": {
+      "tid": "T62",
+      "text": "steroids",
+      "type": "Steroid"
+    },
+    "object_matched_to": {
+      "tid": "T68",
+      "text": "IL-6",
+      "type": "AminoAcidPeptideOrProtein"
+    },
+    "factuality_label": "Fact",
+    "match_type": "full",
+    "combined_score": 1.075,
+    "direction_ok": true
+  },
+  {
+    "article_id": "10442564",
+    "ikraph_relation_key": "23029.2525.0.21",
+    "ikraph_relation_label": "GH  --[negative]-->  GHD",
+    "correlation_type": "negative",
+    "relation_direction": 21,
+    "ikraph_subject_name": "GH",
+    "ikraph_subject_type": "Gene",
+    "ikraph_object_name": "GHD",
+    "ikraph_object_type": "Disease",
+    "ikraph_probability": 0.856,
+    "ikraph_score": 393,
+    "event_id": "E16",
+    "event_rel_type": "TREATS",
+    "factuality_subject": {
+      "tid": "T99",
+      "text": "GH",
+      "type": "AminoAcidPeptideOrProtein"
+    },
+    "factuality_object": {
+      "tid": "T96",
+      "text": "obese",
+      "type": "DiseaseOrSyndrome"
+    },
+    "subject_matched_to": {
+      "tid": "T99",
+      "text": "GH",
+      "type": "AminoAcidPeptideOrProtein"
+    },
+    "object_matched_to": {
+      "tid": "T99",
+      "text": "GH",
+      "type": "AminoAcidPeptideOrProtein"
+    },
+    "factuality_label": "Fact",
+    "match_type": "full",
+    "combined_score": 1.1,
+    "direction_ok": false
+  },
+  {
+    "article_id": "10442564",
+    "ikraph_relation_key": "2147.2525.0.21",
+    "ikraph_relation_label": "GH  --[negative]-->  Obesity",
+    "correlation_type": "negative",
+    "relation_direction": 21,
+    "ikraph_subject_name": "GH",
+    "ikraph_subject_type": "Gene",
+    "ikraph_object_name": "Obesity",
+    "ikraph_object_type": "Disease",
+    "ikraph_probability": 0.856,
+    "ikraph_score": 393,
+    "event_id": "E16",
+    "event_rel_type": "TREATS",
+    "factuality_subject": {
+      "tid": "T99",
+      "text": "GH",
+      "type": "AminoAcidPeptideOrProtein"
+    },
+    "factuality_object": {
+      "tid": "T96",
+      "text": "obese",
+      "type": "DiseaseOrSyndrome"
+    },
+    "subject_matched_to": {
+      "tid": "T96",
+      "text": "obese",
+      "type": "DiseaseOrSyndrome"
+    },
+    "object_matched_to": {
+      "tid": "T99",
+      "text": "GH",
+      "type": "AminoAcidPeptideOrProtein"
+    },
+    "factuality_label": "Fact",
+    "match_type": "full",
+    "combined_score": 1.2,
+    "direction_ok": true
+  },
+  {
+    "article_id": "10443569",
+    "ikraph_relation_key": "61873.8518.0.12",
+    "ikraph_relation_label": "Memantine  --[negative]-->  PD",
+    "correlation_type": "negative",
+    "relation_direction": 12,
+    "ikraph_subject_name": "Memantine",
+    "ikraph_subject_type": "Chemical",
+    "ikraph_object_name": "PD",
+    "ikraph_object_type": "Disease",
+    "ikraph_probability": 0.7308,
+    "ikraph_score": 401,
+    "event_id": "E16",
+    "event_rel_type": "TREATS",
+    "factuality_subject": {
+      "tid": "T66",
+      "text": "Memantine",
+      "type": "OrganicChemical"
+    },
+    "factuality_object": {
+      "tid": "T68",
+      "text": "Parkinson's disease",
+      "type": "DiseaseOrSyndrome"
+    },
+    "subject_matched_to": {
+      "tid": "T66",
+      "text": "Memantine",
+      "type": "OrganicChemical"
+    },
+    "object_matched_to": {
+      "tid": "T68",
+      "text": "Parkinson's disease",
+      "type": "DiseaseOrSyndrome"
+    },
+    "factuality_label": "Fact",
+    "match_type": "full",
+    "combined_score": 1.2,
+    "direction_ok": true
+  },
+  {
+    "article_id": "10456038",
+    "ikraph_relation_key": "21312.8518.0.12",
+    "ikraph_relation_label": "Levodopa  --[negative]-->  PD",
+    "correlation_type": "negative",
+    "relation_direction": 12,
+    "ikraph_subject_name": "Levodopa",
+    "ikraph_subject_type": "Chemical",
+    "ikraph_object_name": "PD",
+    "ikraph_object_type": "Disease",
+    "ikraph_probability": 0.7308,
+    "ikraph_score": 401,
+    "event_id": "E7",
+    "event_rel_type": "TREATS",
+    "factuality_subject": {
+      "tid": "T25",
+      "text": "Levodopa",
+      "type": "AminoAcidPeptideOrProtein"
+    },
+    "factuality_object": {
+      "tid": "T29",
+      "text": "Parkinson's disease",
+      "type": "DiseaseOrSyndrome"
+    },
+    "subject_matched_to": {
+      "tid": "T25",
+      "text": "Levodopa",
+      "type": "AminoAcidPeptideOrProtein"
+    },
+    "object_matched_to": {
+      "tid": "T29",
+      "text": "Parkinson's disease",
+      "type": "DiseaseOrSyndrome"
+    },
+    "factuality_label": "Fact",
+    "match_type": "full",
+    "combined_score": 1.2,
+    "direction_ok": true
+  },
+  {
+    "article_id": "10456038",
+    "ikraph_relation_key": "9222.7870.2.12",
+    "ikraph_relation_label": "Dopamine Agonists  --[positive]-->  dopamine receptors",
+    "correlation_type": "positive",
+    "relation_direction": 12,
+    "ikraph_subject_name": "Dopamine Agonists",
+    "ikraph_subject_type": "Chemical",
+    "ikraph_object_name": "dopamine receptors",
+    "ikraph_object_type": "Gene",
+    "ikraph_probability": 0.7846,
+    "ikraph_score": 396,
+    "event_id": "E8",
+    "event_rel_type": "STIMULATES",
+    "factuality_subject": {
+      "tid": "T39",
+      "text": "Dopamine agonists",
+      "type": "PharmacologicSubstance"
+    },
+    "factuality_object": {
+      "tid": "T44",
+      "text": "dopamine receptors",
+      "type": "AminoAcidPeptideOrProtein"
+    },
+    "subject_matched_to": {
+      "tid": "T39",
+      "text": "Dopamine agonists",
+      "type": "PharmacologicSubstance"
+    },
+    "object_matched_to": {
+      "tid": "T44",
+      "text": "dopamine receptors",
+      "type": "AminoAcidPeptideOrProtein"
+    },
+    "factuality_label": "Fact",
+    "match_type": "full",
+    "combined_score": 1.2,
+    "direction_ok": true
+  },
+  {
+    "article_id": "10463513",
+    "ikraph_relation_key": "12432.18560.0.12",
+    "ikraph_relation_label": "NSAIDs  --[negative]-->  COX-2",
+    "correlation_type": "negative",
+    "relation_direction": 12,
+    "ikraph_subject_name": "NSAIDs",
+    "ikraph_subject_type": "Chemical",
+    "ikraph_object_name": "COX-2",
+    "ikraph_object_type": "Gene",
+    "ikraph_probability": 0.8182,
+    "ikraph_score": 393,
+    "event_id": "E5",
+    "event_rel_type": "INHIBITS",
+    "factuality_subject": {
+      "tid": "T30",
+      "text": "NSAID",
+      "type": "PharmacologicSubstance"
+    },
+    "factuality_object": {
+      "tid": "T31",
+      "text": "COX-2",
+      "type": "AminoAcidPeptideOrProtein"
+    },
+    "subject_matched_to": {
+      "tid": "T30",
+      "text": "NSAID",
+      "type": "PharmacologicSubstance"
+    },
+    "object_matched_to": {
+      "tid": "T31",
+      "text": "COX-2",
+      "type": "AminoAcidPeptideOrProtein"
+    },
+    "factuality_label": "Fact",
+    "match_type": "full",
+    "combined_score": 1.2,
+    "direction_ok": true
+  },
+  {
+    "article_id": "10463513",
+    "ikraph_relation_key": "6071.18560.0.12",
+    "ikraph_relation_label": "NSAID  --[negative]-->  COX-2",
+    "correlation_type": "negative",
+    "relation_direction": 12,
+    "ikraph_subject_name": "NSAID",
+    "ikraph_subject_type": "Chemical",
+    "ikraph_object_name": "COX-2",
+    "ikraph_object_type": "Gene",
+    "ikraph_probability": 0.7308,
+    "ikraph_score": 401,
+    "event_id": "E5",
+    "event_rel_type": "INHIBITS",
+    "factuality_subject": {
+      "tid": "T30",
+      "text": "NSAID",
+      "type": "PharmacologicSubstance"
+    },
+    "factuality_object": {
+      "tid": "T31",
+      "text": "COX-2",
+      "type": "AminoAcidPeptideOrProtein"
+    },
+    "subject_matched_to": {
+      "tid": "T30",
+      "text": "NSAID",
+      "type": "PharmacologicSubstance"
+    },
+    "object_matched_to": {
+      "tid": "T31",
+      "text": "COX-2",
+      "type": "AminoAcidPeptideOrProtein"
+    },
+    "factuality_label": "Fact",
+    "match_type": "full",
+    "combined_score": 1.2,
+    "direction_ok": true
+  },
+  {
+    "article_id": "10477209",
+    "ikraph_relation_key": "320982.4987.0.12",
+    "ikraph_relation_label": "Metformin  --[negative]-->  Impaired Glucose Tolerance",
+    "correlation_type": "negative",
+    "relation_direction": 12,
+    "ikraph_subject_name": "Metformin",
+    "ikraph_subject_type": "Chemical",
+    "ikraph_object_name": "Impaired Glucose Tolerance",
+    "ikraph_object_type": "Disease",
+    "ikraph_probability": 0.8182,
+    "ikraph_score": 393,
+    "event_id": "E13",
+    "event_rel_type": "TREATS",
+    "factuality_subject": {
+      "tid": "T29",
+      "text": "metformin",
+      "type": "OrganicChemical"
+    },
+    "factuality_object": {
+      "tid": "T28",
+      "text": "impaired glucose tolerance",
+      "type": "Finding"
+    },
+    "subject_matched_to": {
+      "tid": "T29",
+      "text": "metformin",
+      "type": "OrganicChemical"
+    },
+    "object_matched_to": {
+      "tid": "T28",
+      "text": "impaired glucose tolerance",
+      "type": "Finding"
+    },
+    "factuality_label": "Fact",
+    "match_type": "full",
+    "combined_score": 1.2,
+    "direction_ok": true
+  },
+  {
+    "article_id": "10506854",
+    "ikraph_relation_key": "2174.20451.0.12",
+    "ikraph_relation_label": "PGE1  --[negative]-->  ANP",
+    "correlation_type": "negative",
+    "relation_direction": 12,
+    "ikraph_subject_name": "PGE1",
+    "ikraph_subject_type": "Chemical",
+    "ikraph_object_name": "ANP",
+    "ikraph_object_type": "Gene",
+    "ikraph_probability": 0.7308,
+    "ikraph_score": 401,
+    "event_id": "E17",
+    "event_rel_type": "INHIBITS",
+    "factuality_subject": {
+      "tid": "T146",
+      "text": "PGE1",
+      "type": "Eicosanoid"
+    },
+    "factuality_object": {
+      "tid": "T147",
+      "text": "ANP",
+      "type": "AminoAcidPeptideOrProtein"
+    },
+    "subject_matched_to": {
+      "tid": "T146",
+      "text": "PGE1",
+      "type": "Eicosanoid"
+    },
+    "object_matched_to": {
+      "tid": "T147",
+      "text": "ANP",
+      "type": "AminoAcidPeptideOrProtein"
+    },
+    "factuality_label": "Fact",
+    "match_type": "full",
+    "combined_score": 1.2,
+    "direction_ok": true
+  },
+  {
+    "article_id": "10512913",
+    "ikraph_relation_key": "49880.75691.0.21",
+    "ikraph_relation_label": "rt-PA  --[negative]-->  Ischemic Stroke",
+    "correlation_type": "negative",
+    "relation_direction": 21,
+    "ikraph_subject_name": "rt-PA",
+    "ikraph_subject_type": "Gene",
+    "ikraph_object_name": "Ischemic Stroke",
+    "ikraph_object_type": "Disease",
+    "ikraph_probability": 0.5746,
+    "ikraph_score": 217,
+    "event_id": "E2",
+    "event_rel_type": "TREATS",
+    "factuality_subject": {
+      "tid": "T6",
+      "text": "recombinant tissue plasminogen activator",
+      "type": "AminoAcidPeptideOrProtein"
+    },
+    "factuality_object": {
+      "tid": "T5",
+      "text": "ischemic stroke",
+      "type": "DiseaseOrSyndrome"
+    },
+    "subject_matched_to": {
+      "tid": "T5",
+      "text": "ischemic stroke",
+      "type": "DiseaseOrSyndrome"
+    },
+    "object_matched_to": {
+      "tid": "T6",
+      "text": "recombinant tissue plasminogen activator",
+      "type": "AminoAcidPeptideOrProtein"
+    },
+    "factuality_label": "Fact",
+    "match_type": "full",
+    "combined_score": 1.2,
+    "direction_ok": true
+  },
+  {
+    "article_id": "10516884",
+    "ikraph_relation_key": "493519.8518.0.12",
+    "ikraph_relation_label": "Pramipexole  --[negative]-->  PD",
+    "correlation_type": "negative",
+    "relation_direction": 12,
+    "ikraph_subject_name": "Pramipexole",
+    "ikraph_subject_type": "Chemical",
+    "ikraph_object_name": "PD",
+    "ikraph_object_type": "Disease",
+    "ikraph_probability": 0.8182,
+    "ikraph_score": 193,
+    "event_id": "E6",
+    "event_rel_type": "TREATS",
+    "factuality_subject": {
+      "tid": "T10",
+      "text": "pramipexole",
+      "type": "OrganicChemical"
+    },
+    "factuality_object": {
+      "tid": "T13",
+      "text": "advanced Parkinson's disease",
+      "type": "Finding"
+    },
+    "subject_matched_to": {
+      "tid": "T10",
+      "text": "pramipexole",
+      "type": "OrganicChemical"
+    },
+    "object_matched_to": {
+      "tid": "T13",
+      "text": "advanced Parkinson's disease",
+      "type": "Finding"
+    },
+    "factuality_label": "Fact",
+    "match_type": "full",
+    "combined_score": 1.086,
+    "direction_ok": true
+  },
+  {
+    "article_id": "10520185",
+    "ikraph_relation_key": "249334.138751.0.12",
+    "ikraph_relation_label": "Prednisolone  --[negative]-->  CD11b",
+    "correlation_type": "negative",
+    "relation_direction": 12,
+    "ikraph_subject_name": "Prednisolone",
+    "ikraph_subject_type": "Chemical",
+    "ikraph_object_name": "CD11b",
+    "ikraph_object_type": "Gene",
+    "ikraph_probability": 0.7846,
+    "ikraph_score": 396,
+    "event_id": "E19",
+    "event_rel_type": "INHIBITS",
+    "factuality_subject": {
+      "tid": "T68",
+      "text": "prednisolone",
+      "type": "PharmacologicSubstance"
+    },
+    "factuality_object": {
+      "tid": "T70",
+      "text": "CD11b",
+      "type": "GeneOrGenome"
+    },
+    "subject_matched_to": {
+      "tid": "T68",
+      "text": "prednisolone",
+      "type": "PharmacologicSubstance"
+    },
+    "object_matched_to": {
+      "tid": "T70",
+      "text": "CD11b",
+      "type": "GeneOrGenome"
+    },
+    "factuality_label": "Fact",
+    "match_type": "full",
+    "combined_score": 1.2,
+    "direction_ok": true
+  },
+  {
+    "article_id": "10530495",
+    "ikraph_relation_key": "16802.57190.2.21",
+    "ikraph_relation_label": "IL-6  --[positive]-->  IBD",
+    "correlation_type": "positive",
+    "relation_direction": 21,
+    "ikraph_subject_name": "IL-6",
+    "ikraph_subject_type": "Gene",
+    "ikraph_object_name": "IBD",
+    "ikraph_object_type": "Disease",
+    "ikraph_probability": 0.836,
+    "ikraph_score": 406,
+    "event_id": "E4",
+    "event_rel_type": "CAUSES",
+    "factuality_subject": {
+      "tid": "T15",
+      "text": "IL-6",
+      "type": "AminoAcidPeptideOrProtein"
+    },
+    "factuality_object": {
+      "tid": "T18",
+      "text": "inflammatory bowel disease",
+      "type": "DiseaseOrSyndrome"
+    },
+    "subject_matched_to": {
+      "tid": "T18",
+      "text": "inflammatory bowel disease",
+      "type": "DiseaseOrSyndrome"
+    },
+    "object_matched_to": {
+      "tid": "T15",
+      "text": "IL-6",
+      "type": "AminoAcidPeptideOrProtein"
+    },
+    "factuality_label": "Possible",
+    "match_type": "full",
+    "combined_score": 1.2,
+    "direction_ok": true
+  },
+  {
+    "article_id": "10534217",
+    "ikraph_relation_key": "5519.8518.0.12",
+    "ikraph_relation_label": "Bromocriptine  --[negative]-->  PD",
+    "correlation_type": "negative",
+    "relation_direction": 12,
+    "ikraph_subject_name": "Bromocriptine",
+    "ikraph_subject_type": "Chemical",
+    "ikraph_object_name": "PD",
+    "ikraph_object_type": "Disease",
+    "ikraph_probability": 0.5746,
+    "ikraph_score": 417,
+    "event_id": "E6",
+    "event_rel_type": "TREATS",
+    "factuality_subject": {
+      "tid": "T16",
+      "text": "bromocriptine",
+      "type": "OrganicChemical"
+    },
+    "factuality_object": {
+      "tid": "T17",
+      "text": "Parkinson's disease",
+      "type": "DiseaseOrSyndrome"
+    },
+    "subject_matched_to": {
+      "tid": "T16",
+      "text": "bromocriptine",
+      "type": "OrganicChemical"
+    },
+    "object_matched_to": {
+      "tid": "T17",
+      "text": "Parkinson's disease",
+      "type": "DiseaseOrSyndrome"
+    },
+    "factuality_label": "Fact",
+    "match_type": "full",
+    "combined_score": 1.2,
+    "direction_ok": true
+  },
+  {
+    "article_id": "10539737",
+    "ikraph_relation_key": "75800.8518.0.12",
+    "ikraph_relation_label": "Vitamin E  --[negative]-->  PD",
+    "correlation_type": "negative",
+    "relation_direction": 12,
+    "ikraph_subject_name": "Vitamin E",
+    "ikraph_subject_type": "Chemical",
+    "ikraph_object_name": "PD",
+    "ikraph_object_type": "Disease",
+    "ikraph_probability": 0.5746,
+    "ikraph_score": 417,
+    "event_id": "E12",
+    "event_rel_type": "TREATS",
+    "factuality_subject": {
+      "tid": "T29",
+      "text": "vitamin E",
+      "type": "Lipid"
+    },
+    "factuality_object": {
+      "tid": "T34",
+      "text": "Parkinson disease",
+      "type": "DiseaseOrSyndrome"
+    },
+    "subject_matched_to": {
+      "tid": "T29",
+      "text": "vitamin E",
+      "type": "Lipid"
+    },
+    "object_matched_to": {
+      "tid": "T34",
+      "text": "Parkinson disease",
+      "type": "DiseaseOrSyndrome"
+    },
+    "factuality_label": "Fact",
+    "match_type": "full",
+    "combined_score": 1.2,
+    "direction_ok": true
+  },
+  {
+    "article_id": "10539737",
+    "ikraph_relation_key": "75800.3651.0.12",
+    "ikraph_relation_label": "Vitamin E  --[negative]-->  AD",
+    "correlation_type": "negative",
+    "relation_direction": 12,
+    "ikraph_subject_name": "Vitamin E",
+    "ikraph_subject_type": "Chemical",
+    "ikraph_object_name": "AD",
+    "ikraph_object_type": "Disease",
+    "ikraph_probability": 0.7308,
+    "ikraph_score": 401,
+    "event_id": "E14",
+    "event_rel_type": "TREATS",
+    "factuality_subject": {
+      "tid": "T29",
+      "text": "vitamin E",
+      "type": "Lipid"
+    },
+    "factuality_object": {
+      "tid": "T35",
+      "text": "Alzheimer disease",
+      "type": "DiseaseOrSyndrome"
+    },
+    "subject_matched_to": {
+      "tid": "T29",
+      "text": "vitamin E",
+      "type": "Lipid"
+    },
+    "object_matched_to": {
+      "tid": "T35",
+      "text": "Alzheimer disease",
+      "type": "DiseaseOrSyndrome"
+    },
+    "factuality_label": "Fact",
+    "match_type": "full",
+    "combined_score": 1.2,
+    "direction_ok": true
+  },
+  {
+    "article_id": "10540197",
+    "ikraph_relation_key": "1112191.50375.0.12",
+    "ikraph_relation_label": "Thalidomide  --[negative]-->  TNF-α",
+    "correlation_type": "negative",
+    "relation_direction": 12,
+    "ikraph_subject_name": "Thalidomide",
+    "ikraph_subject_type": "Chemical",
+    "ikraph_object_name": "TNF-α",
+    "ikraph_object_type": "Gene",
+    "ikraph_probability": 0.8333,
+    "ikraph_score": 391,
+    "event_id": "E17",
+    "event_rel_type": "INHIBITS",
+    "factuality_subject": {
+      "tid": "T83",
+      "text": "thalidomide",
+      "type": "HazardousOrPoisonousSubstance"
+    },
+    "factuality_object": {
+      "tid": "T86",
+      "text": "TNF-alpha",
+      "type": "AminoAcidPeptideOrProtein"
+    },
+    "subject_matched_to": {
+      "tid": "T83",
+      "text": "thalidomide",
+      "type": "HazardousOrPoisonousSubstance"
+    },
+    "object_matched_to": {
+      "tid": "T86",
+      "text": "TNF-alpha",
+      "type": "AminoAcidPeptideOrProtein"
+    },
+    "factuality_label": "Counterfact",
+    "match_type": "full",
+    "combined_score": 1.2,
+    "direction_ok": true
+  },
+  {
+    "article_id": "10540197",
+    "ikraph_relation_key": "1112191.432413.0.12",
+    "ikraph_relation_label": "Thalidomide  --[negative]-->  TNF-α",
+    "correlation_type": "negative",
+    "relation_direction": 12,
+    "ikraph_subject_name": "Thalidomide",
+    "ikraph_subject_type": "Chemical",
+    "ikraph_object_name": "TNF-α",
+    "ikraph_object_type": "Gene",
+    "ikraph_probability": 0.5746,
+    "ikraph_score": 417,
+    "event_id": "E17",
+    "event_rel_type": "INHIBITS",
+    "factuality_subject": {
+      "tid": "T83",
+      "text": "thalidomide",
+      "type": "HazardousOrPoisonousSubstance"
+    },
+    "factuality_object": {
+      "tid": "T86",
+      "text": "TNF-alpha",
+      "type": "AminoAcidPeptideOrProtein"
+    },
+    "subject_matched_to": {
+      "tid": "T83",
+      "text": "thalidomide",
+      "type": "HazardousOrPoisonousSubstance"
+    },
+    "object_matched_to": {
+      "tid": "T86",
+      "text": "TNF-alpha",
+      "type": "AminoAcidPeptideOrProtein"
+    },
+    "factuality_label": "Counterfact",
+    "match_type": "full",
+    "combined_score": 1.2,
+    "direction_ok": true
+  },
+  {
+    "article_id": "10545782",
+    "ikraph_relation_key": "190519.8518.2.12",
+    "ikraph_relation_label": "Al  --[positive]-->  PD",
+    "correlation_type": "positive",
+    "relation_direction": 12,
+    "ikraph_subject_name": "Al",
+    "ikraph_subject_type": "Chemical",
+    "ikraph_object_name": "PD",
+    "ikraph_object_type": "Disease",
+    "ikraph_probability": 0.8182,
+    "ikraph_score": 393,
+    "event_id": "E2",
+    "event_rel_type": "PREDISPOSES",
+    "factuality_subject": {
+      "tid": "T12",
+      "text": "aluminum",
+      "type": "ElementIonOrIsotope"
+    },
+    "factuality_object": {
+      "tid": "T15",
+      "text": "Parkinson's disease",
+      "type": "DiseaseOrSyndrome"
+    },
+    "subject_matched_to": {
+      "tid": "T12",
+      "text": "aluminum",
+      "type": "ElementIonOrIsotope"
+    },
+    "object_matched_to": {
+      "tid": "T15",
+      "text": "Parkinson's disease",
+      "type": "DiseaseOrSyndrome"
+    },
+    "factuality_label": "Probable",
+    "match_type": "full",
+    "combined_score": 1.2,
+    "direction_ok": true
+  },
+  {
+    "article_id": "10545782",
+    "ikraph_relation_key": "8945.8518.2.12",
+    "ikraph_relation_label": "Iron  --[positive]-->  PD",
+    "correlation_type": "positive",
+    "relation_direction": 12,
+    "ikraph_subject_name": "Iron",
+    "ikraph_subject_type": "Chemical",
+    "ikraph_object_name": "PD",
+    "ikraph_object_type": "Disease",
+    "ikraph_probability": 0.8182,
+    "ikraph_score": 393,
+    "event_id": "E5",
+    "event_rel_type": "PREDISPOSES",
+    "factuality_subject": {
+      "tid": "T9",
+      "text": "iron",
+      "type": "BiologicallyActiveSubstance"
+    },
+    "factuality_object": {
+      "tid": "T15",
+      "text": "Parkinson's disease",
+      "type": "DiseaseOrSyndrome"
+    },
+    "subject_matched_to": {
+      "tid": "T9",
+      "text": "iron",
+      "type": "BiologicallyActiveSubstance"
+    },
+    "object_matched_to": {
+      "tid": "T15",
+      "text": "Parkinson's disease",
+      "type": "DiseaseOrSyndrome"
+    },
+    "factuality_label": "Probable",
+    "match_type": "full",
+    "combined_score": 1.2,
+    "direction_ok": true
+  },
+  {
+    "article_id": "10545782",
+    "ikraph_relation_key": "3885.8518.2.12",
+    "ikraph_relation_label": "Mercury  --[positive]-->  PD",
+    "correlation_type": "positive",
+    "relation_direction": 12,
+    "ikraph_subject_name": "Mercury",
+    "ikraph_subject_type": "Chemical",
+    "ikraph_object_name": "PD",
+    "ikraph_object_type": "Disease",
+    "ikraph_probability": 0.8182,
+    "ikraph_score": 393,
+    "event_id": "E4",
+    "event_rel_type": "PREDISPOSES",
+    "factuality_subject": {
+      "tid": "T10",
+      "text": "mercury",
+      "type": "ElementIonOrIsotope"
+    },
+    "factuality_object": {
+      "tid": "T15",
+      "text": "Parkinson's disease",
+      "type": "DiseaseOrSyndrome"
+    },
+    "subject_matched_to": {
+      "tid": "T10",
+      "text": "mercury",
+      "type": "ElementIonOrIsotope"
+    },
+    "object_matched_to": {
+      "tid": "T15",
+      "text": "Parkinson's disease",
+      "type": "DiseaseOrSyndrome"
+    },
+    "factuality_label": "Probable",
+    "match_type": "full",
+    "combined_score": 1.2,
+    "direction_ok": true
+  },
+  {
+    "article_id": "10545782",
+    "ikraph_relation_key": "57.8518.2.12",
+    "ikraph_relation_label": "Zinc  --[positive]-->  PD",
+    "correlation_type": "positive",
+    "relation_direction": 12,
+    "ikraph_subject_name": "Zinc",
+    "ikraph_subject_type": "Chemical",
+    "ikraph_object_name": "PD",
+    "ikraph_object_type": "Disease",
+    "ikraph_probability": 0.8182,
+    "ikraph_score": 393,
+    "event_id": "E3",
+    "event_rel_type": "PREDISPOSES",
+    "factuality_subject": {
+      "tid": "T11",
+      "text": "zinc",
+      "type": "BiologicallyActiveSubstance"
+    },
+    "factuality_object": {
+      "tid": "T15",
+      "text": "Parkinson's disease",
+      "type": "DiseaseOrSyndrome"
+    },
+    "subject_matched_to": {
+      "tid": "T11",
+      "text": "zinc",
+      "type": "BiologicallyActiveSubstance"
+    },
+    "object_matched_to": {
+      "tid": "T15",
+      "text": "Parkinson's disease",
+      "type": "DiseaseOrSyndrome"
+    },
+    "factuality_label": "Probable",
+    "match_type": "full",
+    "combined_score": 1.2,
+    "direction_ok": true
+  },
+  {
+    "article_id": "10546697",
+    "ikraph_relation_key": "2147.52846.0.21",
+    "ikraph_relation_label": "leptin  --[negative]-->  Obesity",
+    "correlation_type": "negative",
+    "relation_direction": 21,
+    "ikraph_subject_name": "leptin",
+    "ikraph_subject_type": "Gene",
+    "ikraph_object_name": "Obesity",
+    "ikraph_object_type": "Disease",
+    "ikraph_probability": 0.836,
+    "ikraph_score": 217,
+    "event_id": "E11",
+    "event_rel_type": "TREATS",
+    "factuality_subject": {
+      "tid": "T171",
+      "text": "leptin",
+      "type": "AminoAcidPeptideOrProtein"
+    },
+    "factuality_object": {
+      "tid": "T176",
+      "text": "obesity",
+      "type": "DiseaseOrSyndrome"
+    },
+    "subject_matched_to": {
+      "tid": "T176",
+      "text": "obesity",
+      "type": "DiseaseOrSyndrome"
+    },
+    "object_matched_to": {
+      "tid": "T171",
+      "text": "leptin",
+      "type": "AminoAcidPeptideOrProtein"
+    },
+    "factuality_label": "Possible",
+    "match_type": "full",
+    "combined_score": 1.2,
+    "direction_ok": true
+  },
+  {
+    "article_id": "10572628",
+    "ikraph_relation_key": "13227.57548.0.12",
+    "ikraph_relation_label": "Isoproterenol  --[negative]-->  IL-2",
+    "correlation_type": "negative",
+    "relation_direction": 12,
+    "ikraph_subject_name": "Isoproterenol",
+    "ikraph_subject_type": "Chemical",
+    "ikraph_object_name": "IL-2",
+    "ikraph_object_type": "Gene",
+    "ikraph_probability": 0.4245,
+    "ikraph_score": 432,
+    "event_id": "E1",
+    "event_rel_type": "INTERACTS_WITH",
+    "factuality_subject": {
+      "tid": "T2",
+      "text": "isoproterenol",
+      "type": "OrganicChemical"
+    },
+    "factuality_object": {
+      "tid": "T3",
+      "text": "IL-2",
+      "type": "GeneOrGenome"
+    },
+    "subject_matched_to": {
+      "tid": "T2",
+      "text": "isoproterenol",
+      "type": "OrganicChemical"
+    },
+    "object_matched_to": {
+      "tid": "T3",
+      "text": "IL-2",
+      "type": "GeneOrGenome"
+    },
+    "factuality_label": "Uncommitted",
+    "match_type": "full",
+    "combined_score": 1.0,
+    "direction_ok": true
+  },
+  {
+    "article_id": "10580457",
+    "ikraph_relation_key": "72134.507414.0.12",
+    "ikraph_relation_label": "Celecoxib  --[negative]-->  COX-2",
+    "correlation_type": "negative",
+    "relation_direction": 12,
+    "ikraph_subject_name": "Celecoxib",
+    "ikraph_subject_type": "Chemical",
+    "ikraph_object_name": "COX-2",
+    "ikraph_object_type": "Gene",
+    "ikraph_probability": 0.7846,
+    "ikraph_score": 396,
+    "event_id": "E2",
+    "event_rel_type": "INHIBITS",
+    "factuality_subject": {
+      "tid": "T12",
+      "text": "celecoxib",
+      "type": "OrganicChemical"
+    },
+    "factuality_object": {
+      "tid": "T13",
+      "text": "cyclooxygenase 2",
+      "type": "AminoAcidPeptideOrProtein"
+    },
+    "subject_matched_to": {
+      "tid": "T12",
+      "text": "celecoxib",
+      "type": "OrganicChemical"
+    },
+    "object_matched_to": {
+      "tid": "T13",
+      "text": "cyclooxygenase 2",
+      "type": "AminoAcidPeptideOrProtein"
+    },
+    "factuality_label": "Fact",
+    "match_type": "full",
+    "combined_score": 1.2,
+    "direction_ok": true
+  },
+  {
+    "article_id": "10600272",
+    "ikraph_relation_key": "363100.3108.0.12",
+    "ikraph_relation_label": "Amlodipine  --[negative]-->  Hypertension",
+    "correlation_type": "negative",
+    "relation_direction": 12,
+    "ikraph_subject_name": "Amlodipine",
+    "ikraph_subject_type": "Chemical",
+    "ikraph_object_name": "Hypertension",
+    "ikraph_object_type": "Disease",
+    "ikraph_probability": 0.7308,
+    "ikraph_score": 201,
+    "event_id": "E2",
+    "event_rel_type": "TREATS",
+    "factuality_subject": {
+      "tid": "T7",
+      "text": "amlodipine",
+      "type": "OrganicChemical"
+    },
+    "factuality_object": {
+      "tid": "T9",
+      "text": "hypertension",
+      "type": "DiseaseOrSyndrome"
+    },
+    "subject_matched_to": {
+      "tid": "T7",
+      "text": "amlodipine",
+      "type": "OrganicChemical"
+    },
+    "object_matched_to": {
+      "tid": "T9",
+      "text": "hypertension",
+      "type": "DiseaseOrSyndrome"
+    },
+    "factuality_label": "Fact",
+    "match_type": "full",
+    "combined_score": 1.2,
+    "direction_ok": true
+  },
+  {
+    "article_id": "10600272",
+    "ikraph_relation_key": "363100.1771.0.12",
+    "ikraph_relation_label": "Amlodipine  --[negative]-->  Hypertensive",
+    "correlation_type": "negative",
+    "relation_direction": 12,
+    "ikraph_subject_name": "Amlodipine",
+    "ikraph_subject_type": "Chemical",
+    "ikraph_object_name": "Hypertensive",
+    "ikraph_object_type": "Disease",
+    "ikraph_probability": 0.8182,
+    "ikraph_score": 393,
+    "event_id": "E27",
+    "event_rel_type": "TREATS",
+    "factuality_subject": {
+      "tid": "T143",
+      "text": "amlodipine",
+      "type": "OrganicChemical"
+    },
+    "factuality_object": {
+      "tid": "T145",
+      "text": "hypertensive",
+      "type": "Finding"
+    },
+    "subject_matched_to": {
+      "tid": "T143",
+      "text": "amlodipine",
+      "type": "OrganicChemical"
+    },
+    "object_matched_to": {
+      "tid": "T145",
+      "text": "hypertensive",
+      "type": "Finding"
+    },
+    "factuality_label": "Fact",
+    "match_type": "full",
+    "combined_score": 1.2,
+    "direction_ok": true
+  },
+  {
+    "article_id": "10630380",
+    "ikraph_relation_key": "455656.2171.0.12",
+    "ikraph_relation_label": "(7-36)amide  --[negative]-->  glucagon",
+    "correlation_type": "negative",
+    "relation_direction": 12,
+    "ikraph_subject_name": "(7-36)amide",
+    "ikraph_subject_type": "Chemical",
+    "ikraph_object_name": "glucagon",
+    "ikraph_object_type": "Gene",
+    "ikraph_probability": 0.5746,
+    "ikraph_score": 417,
+    "event_id": "E4",
+    "event_rel_type": "INHIBITS",
+    "factuality_subject": {
+      "tid": "T24",
+      "text": "amide",
+      "type": "OrganicChemical"
+    },
+    "factuality_object": {
+      "tid": "T33",
+      "text": "glucagon",
+      "type": "AminoAcidPeptideOrProtein"
+    },
+    "subject_matched_to": {
+      "tid": "T24",
+      "text": "amide",
+      "type": "OrganicChemical"
+    },
+    "object_matched_to": {
+      "tid": "T33",
+      "text": "glucagon",
+      "type": "AminoAcidPeptideOrProtein"
+    },
+    "factuality_label": "Fact",
+    "match_type": "full",
+    "combined_score": 1.057,
+    "direction_ok": true
+  },
+  {
+    "article_id": "10634242",
+    "ikraph_relation_key": "5519.8518.0.12",
+    "ikraph_relation_label": "Bromocriptine  --[negative]-->  PD",
+    "correlation_type": "negative",
+    "relation_direction": 12,
+    "ikraph_subject_name": "Bromocriptine",
+    "ikraph_subject_type": "Chemical",
+    "ikraph_object_name": "PD",
+    "ikraph_object_type": "Disease",
+    "ikraph_probability": 0.8182,
+    "ikraph_score": 393,
+    "event_id": "E10",
+    "event_rel_type": "TREATS",
+    "factuality_subject": {
+      "tid": "T15",
+      "text": "bromocriptine",
+      "type": "OrganicChemical"
+    },
+    "factuality_object": {
+      "tid": "T19",
+      "text": "Parkinson's disease",
+      "type": "DiseaseOrSyndrome"
+    },
+    "subject_matched_to": {
+      "tid": "T15",
+      "text": "bromocriptine",
+      "type": "OrganicChemical"
+    },
+    "object_matched_to": {
+      "tid": "T19",
+      "text": "Parkinson's disease",
+      "type": "DiseaseOrSyndrome"
+    },
+    "factuality_label": "Fact",
+    "match_type": "full",
+    "combined_score": 1.2,
+    "direction_ok": true
+  },
+  {
+    "article_id": "10634965",
+    "ikraph_relation_key": "320982.2899.0.12",
+    "ikraph_relation_label": "Metformin  --[negative]-->  Type 2 Diabetes",
+    "correlation_type": "negative",
+    "relation_direction": 12,
+    "ikraph_subject_name": "Metformin",
+    "ikraph_subject_type": "Chemical",
+    "ikraph_object_name": "Type 2 Diabetes",
+    "ikraph_object_type": "Disease",
+    "ikraph_probability": 0.8182,
+    "ikraph_score": 193,
+    "event_id": "E2",
+    "event_rel_type": "TREATS",
+    "factuality_subject": {
+      "tid": "T7",
+      "text": "metformin",
+      "type": "OrganicChemical"
+    },
+    "factuality_object": {
+      "tid": "T6",
+      "text": "type 2 diabetes",
+      "type": "DiseaseOrSyndrome"
+    },
+    "subject_matched_to": {
+      "tid": "T7",
+      "text": "metformin",
+      "type": "OrganicChemical"
+    },
+    "object_matched_to": {
+      "tid": "T6",
+      "text": "type 2 diabetes",
+      "type": "DiseaseOrSyndrome"
+    },
+    "factuality_label": "Fact",
+    "match_type": "full",
+    "combined_score": 1.2,
+    "direction_ok": true
+  },
+  {
+    "article_id": "10641990",
+    "ikraph_relation_key": "21312.8518.0.12",
+    "ikraph_relation_label": "Levodopa  --[negative]-->  PD",
+    "correlation_type": "negative",
+    "relation_direction": 12,
+    "ikraph_subject_name": "Levodopa",
+    "ikraph_subject_type": "Chemical",
+    "ikraph_object_name": "PD",
+    "ikraph_object_type": "Disease",
+    "ikraph_probability": 0.8182,
+    "ikraph_score": 393,
+    "event_id": "E4",
+    "event_rel_type": "TREATS",
+    "factuality_subject": {
+      "tid": "T5",
+      "text": "Levodopa",
+      "type": "AminoAcidPeptideOrProtein"
+    },
+    "factuality_object": {
+      "tid": "T10",
+      "text": "Parkinson's disease",
+      "type": "DiseaseOrSyndrome"
+    },
+    "subject_matched_to": {
+      "tid": "T5",
+      "text": "Levodopa",
+      "type": "AminoAcidPeptideOrProtein"
+    },
+    "object_matched_to": {
+      "tid": "T10",
+      "text": "Parkinson's disease",
+      "type": "DiseaseOrSyndrome"
+    },
+    "factuality_label": "Fact",
+    "match_type": "full",
+    "combined_score": 1.2,
+    "direction_ok": true
+  },
+  {
+    "article_id": "10643226",
+    "ikraph_relation_key": "320982.2899.0.12",
+    "ikraph_relation_label": "Metformin  --[negative]-->  Type 2 Diabetes",
+    "correlation_type": "negative",
+    "relation_direction": 12,
+    "ikraph_subject_name": "Metformin",
+    "ikraph_subject_type": "Chemical",
+    "ikraph_object_name": "Type 2 Diabetes",
+    "ikraph_object_type": "Disease",
+    "ikraph_probability": 0.7308,
+    "ikraph_score": 401,
+    "event_id": "E9",
+    "event_rel_type": "TREATS",
+    "factuality_subject": {
+      "tid": "T50",
+      "text": "metformin",
+      "type": "OrganicChemical"
+    },
+    "factuality_object": {
+      "tid": "T52",
+      "text": "type II diabetes",
+      "type": "DiseaseOrSyndrome"
+    },
+    "subject_matched_to": {
+      "tid": "T50",
+      "text": "metformin",
+      "type": "OrganicChemical"
+    },
+    "object_matched_to": {
+      "tid": "T52",
+      "text": "type II diabetes",
+      "type": "DiseaseOrSyndrome"
+    },
+    "factuality_label": "Fact",
+    "match_type": "full",
+    "combined_score": 1.2,
+    "direction_ok": true
+  },
+  {
+    "article_id": "10643226",
+    "ikraph_relation_key": "320982.2521.0.12",
+    "ikraph_relation_label": "Metformin  --[negative]-->  Insulin Resistance",
+    "correlation_type": "negative",
+    "relation_direction": 12,
+    "ikraph_subject_name": "Metformin",
+    "ikraph_subject_type": "Chemical",
+    "ikraph_object_name": "Insulin Resistance",
+    "ikraph_object_type": "Disease",
+    "ikraph_probability": 0.7308,
+    "ikraph_score": 401,
+    "event_id": "E3",
+    "event_rel_type": "PREVENTS",
+    "factuality_subject": {
+      "tid": "T18",
+      "text": "metformin",
+      "type": "OrganicChemical"
+    },
+    "factuality_object": {
+      "tid": "T20",
+      "text": "insulin resistance",
+      "type": "PathologicFunction"
+    },
+    "subject_matched_to": {
+      "tid": "T18",
+      "text": "metformin",
+      "type": "OrganicChemical"
+    },
+    "object_matched_to": {
+      "tid": "T20",
+      "text": "insulin resistance",
+      "type": "PathologicFunction"
+    },
+    "factuality_label": "Probable",
+    "match_type": "full",
+    "combined_score": 1.2,
+    "direction_ok": true
+  },
+  {
+    "article_id": "10643226",
+    "ikraph_relation_key": "2899.1306.0.21",
+    "ikraph_relation_label": "insulin  --[negative]-->  Type 2 Diabetes",
+    "correlation_type": "negative",
+    "relation_direction": 21,
+    "ikraph_subject_name": "insulin",
+    "ikraph_subject_type": "Gene",
+    "ikraph_object_name": "Type 2 Diabetes",
+    "ikraph_object_type": "Disease",
+    "ikraph_probability": 0.5025,
+    "ikraph_score": 424,
+    "event_id": "E10",
+    "event_rel_type": "TREATS",
+    "factuality_subject": {
+      "tid": "T49",
+      "text": "insulin",
+      "type": "AminoAcidPeptideOrProtein"
+    },
+    "factuality_object": {
+      "tid": "T52",
+      "text": "type II diabetes",
+      "type": "DiseaseOrSyndrome"
+    },
+    "subject_matched_to": {
+      "tid": "T52",
+      "text": "type II diabetes",
+      "type": "DiseaseOrSyndrome"
+    },
+    "object_matched_to": {
+      "tid": "T49",
+      "text": "insulin",
+      "type": "AminoAcidPeptideOrProtein"
+    },
+    "factuality_label": "Fact",
+    "match_type": "full",
+    "combined_score": 1.2,
+    "direction_ok": true
+  },
+  {
+    "article_id": "10666408",
+    "ikraph_relation_key": "2312.19843.2.12",
+    "ikraph_relation_label": "Endotoxin  --[positive]-->  TF",
+    "correlation_type": "positive",
+    "relation_direction": 12,
+    "ikraph_subject_name": "Endotoxin",
+    "ikraph_subject_type": "Chemical",
+    "ikraph_object_name": "TF",
+    "ikraph_object_type": "Gene",
+    "ikraph_probability": 0.7308,
+    "ikraph_score": 401,
+    "event_id": "E18",
+    "event_rel_type": "INTERACTS_WITH",
+    "factuality_subject": {
+      "tid": "T72",
+      "text": "endotoxin",
+      "type": "Carbohydrate"
+    },
+    "factuality_object": {
+      "tid": "T75",
+      "text": "TF",
+      "type": "AminoAcidPeptideOrProtein"
+    },
+    "subject_matched_to": {
+      "tid": "T72",
+      "text": "endotoxin",
+      "type": "Carbohydrate"
+    },
+    "object_matched_to": {
+      "tid": "T75",
+      "text": "TF",
+      "type": "AminoAcidPeptideOrProtein"
+    },
+    "factuality_label": "Fact",
+    "match_type": "full",
+    "combined_score": 1.0,
+    "direction_ok": true
+  },
+  {
+    "article_id": "10666408",
+    "ikraph_relation_key": "37463.19843.0.12",
+    "ikraph_relation_label": "Angiotensin-Converting Enzyme Inhibitors  --[negative]-->  TF",
+    "correlation_type": "negative",
+    "relation_direction": 12,
+    "ikraph_subject_name": "Angiotensin-Converting Enzyme Inhibitors",
+    "ikraph_subject_type": "Chemical",
+    "ikraph_object_name": "TF",
+    "ikraph_object_type": "Gene",
+    "ikraph_probability": 0.7308,
+    "ikraph_score": 201,
+    "event_id": "E1",
+    "event_rel_type": "INHIBITS",
+    "factuality_subject": {
+      "tid": "T1",
+      "text": "Angiotensin-converting enzyme inhibitors",
+      "type": "PharmacologicSubstance"
+    },
+    "factuality_object": {
+      "tid": "T2",
+      "text": "tissue factor",
+      "type": "AminoAcidPeptideOrProtein"
+    },
+    "subject_matched_to": {
+      "tid": "T1",
+      "text": "Angiotensin-converting enzyme inhibitors",
+      "type": "PharmacologicSubstance"
+    },
+    "object_matched_to": {
+      "tid": "T2",
+      "text": "tissue factor",
+      "type": "AminoAcidPeptideOrProtein"
+    },
+    "factuality_label": "Fact",
+    "match_type": "full",
+    "combined_score": 1.2,
+    "direction_ok": true
+  },
+  {
+    "article_id": "10666408",
+    "ikraph_relation_key": "63422.19843.0.12",
+    "ikraph_relation_label": "Captopril  --[negative]-->  TF",
+    "correlation_type": "negative",
+    "relation_direction": 12,
+    "ikraph_subject_name": "Captopril",
+    "ikraph_subject_type": "Chemical",
+    "ikraph_object_name": "TF",
+    "ikraph_object_type": "Gene",
+    "ikraph_probability": 0.7846,
+    "ikraph_score": 396,
+    "event_id": "E10",
+    "event_rel_type": "INHIBITS",
+    "factuality_subject": {
+      "tid": "T41",
+      "text": "Captopril",
+      "type": "AminoAcidPeptideOrProtein"
+    },
+    "factuality_object": {
+      "tid": "T42",
+      "text": "TF",
+      "type": "AminoAcidPeptideOrProtein"
+    },
+    "subject_matched_to": {
+      "tid": "T41",
+      "text": "Captopril",
+      "type": "AminoAcidPeptideOrProtein"
+    },
+    "object_matched_to": {
+      "tid": "T42",
+      "text": "TF",
+      "type": "AminoAcidPeptideOrProtein"
+    },
+    "factuality_label": "Fact",
+    "match_type": "full",
+    "combined_score": 1.2,
+    "direction_ok": true
+  }
+]

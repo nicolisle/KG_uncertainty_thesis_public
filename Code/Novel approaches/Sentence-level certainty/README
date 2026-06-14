@@ -1,0 +1,8 @@
+This folder contains the novel approaches developed for producing a sentence-based uncertainty.
+
+Input:
+ * Evidence sentence
+ * Relation key (ent1.ent2.corrType.corrDir)
+
+Output:
+ * Certainty, factuality and polarity

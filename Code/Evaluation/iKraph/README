@@ -1,0 +1,18 @@
+This evaluation is perfomed on the probabilities and scores provided by iKraph in "Aggregated_PubMedRelList.json".
+This is done both on:
+    * Sentence level certainty by comparing the article-specific probabilities and scores up against the 
+      certainty label of GENIA and Factuality. Here we would want that there is 
+      association between low probablities/scores and lower certainty label. 
+    
+    * Article level certainty by comparing the distribution of probabilities and scores when considering which
+      are validated by Open Targets and DrugBank. Here we would want that there is an association between
+      some aggregated measure of the probabilities/scores of supporting articles and whether they exist in
+      Open Targets / DrugBank. Produces both boxplots and violin plots.
+      The aggregated measures include for each relation:
+        * The average score of supporting articles
+        * The average probability of supporting articles
+        * The max score of the supporting articles
+        * The max probability of the supporting articles
+
+Furthermore, it is tested whether the number of supporting articles for a relation is a better indicator for whether a relation
+exists in Open Targets / DrugBank.

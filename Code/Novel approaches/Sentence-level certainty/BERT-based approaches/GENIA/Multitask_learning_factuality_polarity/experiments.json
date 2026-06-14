@@ -1,0 +1,13 @@
+[
+    {
+        "model": "pubmedbert",
+        "epochs": 15,
+        "lr": 2e-5,
+        "dropout": 0.0,
+        "batch_size": 16,
+        "weighted": false,
+        "label_smoothing": 0.2,
+        "polarity_loss_weight": 1.0,
+        "patience": 3
+    }
+]

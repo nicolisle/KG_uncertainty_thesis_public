@@ -1,0 +1,870 @@
+Best iKraph → Factuality matches  (62 records)
+================================================================================
+Article    : 10037184
+iKraph     : Emodin  --[negative]-->  tyrosine kinase
+  key      : 1530950.15489.0.12
+  types    : Chemical → Gene
+  prob     : 0.8182
+  score    : 193
+Factuality : E1 [ISA]
+  subject  : T2 "emodin" [BiologicallyActiveSubstance]
+  object   : T1 "Tyrosine kinase inhibitor" [PharmacologicSubstance]
+  Emodin matched : T2 "emodin" [BiologicallyActiveSubstance]
+  tyrosine kinase matched  : T1 "Tyrosine kinase inhibitor" [PharmacologicSubstance]
+  label    : Fact
+  match    : full  |  score=0.875  |  dir_ok=True
+--------------------------------------------------------------------------------
+Article    : 10048507
+iKraph     : Metformin  --[negative]-->  Type 2 Diabetes
+  key      : 320982.2899.0.12
+  types    : Chemical → Disease
+  prob     : 0.5746
+  score    : 417
+Factuality : E4 [TREATS]
+  subject  : T29 "metformin" [OrganicChemical]
+  object   : T22 "type 2 diabetes" [DiseaseOrSyndrome]
+  Metformin matched : T29 "metformin" [OrganicChemical]
+  Type 2 Diabetes matched  : T22 "type 2 diabetes" [DiseaseOrSyndrome]
+  label    : Fact
+  match    : full  |  score=1.200  |  dir_ok=True
+--------------------------------------------------------------------------------
+Article    : 10088773
+iKraph     : IL-1ra  --[negative]-->  RA
+  key      : 6124.409627.0.21
+  types    : Gene → Disease
+  prob     : 0.8182
+  score    : 393
+Factuality : E24 [TREATS]
+  subject  : T139 "IL-1Ra" [AminoAcidPeptideOrProtein]
+  object   : T137 "RA" [DiseaseOrSyndrome]
+  IL-1ra matched : T139 "IL-1Ra" [AminoAcidPeptideOrProtein]
+  RA matched  : T137 "RA" [DiseaseOrSyndrome]
+  label    : Fact
+  match    : full  |  score=1.200  |  dir_ok=True
+--------------------------------------------------------------------------------
+Article    : 10088773
+iKraph     : IL-1ra  --[negative]-->  Joint Swelling
+  key      : 53449.409627.0.21
+  types    : Gene → Disease
+  prob     : 0.5746
+  score    : 417
+Factuality : E9 [AFFECTS]
+  subject  : T60 "IL-1Ra" [AminoAcidPeptideOrProtein]
+  object   : T61 "joint swelling" [SignOrSymptom]
+  IL-1ra matched : T60 "IL-1Ra" [AminoAcidPeptideOrProtein]
+  Joint Swelling matched  : T61 "joint swelling" [SignOrSymptom]
+  label    : Fact
+  match    : full  |  score=1.000  |  dir_ok=True
+--------------------------------------------------------------------------------
+Article    : 10090351
+iKraph     : Fosinopril  --[negative]-->  VCAM-1
+  key      : 5899561.433181.0.12
+  types    : Chemical → Gene
+  prob     : 0.7308
+  score    : 201
+Factuality : E1 [INHIBITS]
+  subject  : T1 "Fosinopril" [OrganophosphorusCompound]
+  object   : T3 "vascular cell adhesion molecule-1" [AminoAcidPeptideOrProtein]
+  Fosinopril matched : T1 "Fosinopril" [OrganophosphorusCompound]
+  VCAM-1 matched  : T3 "vascular cell adhesion molecule-1" [AminoAcidPeptideOrProtein]
+  label    : Fact
+  match    : full  |  score=1.200  |  dir_ok=True
+--------------------------------------------------------------------------------
+Article    : 10098848
+iKraph     : Amlodipine  --[negative]-->  Stroke
+  key      : 363100.42268.0.12
+  types    : Chemical → Disease
+  prob     : 0.7308
+  score    : 401
+Factuality : E18 [TREATS]
+  subject  : T119 "amlodipine" [OrganicChemical]
+  object   : T129 "cerebrovascular       stroke" [DiseaseOrSyndrome]
+  Amlodipine matched : T119 "amlodipine" [OrganicChemical]
+  Stroke matched  : T129 "cerebrovascular       stroke" [DiseaseOrSyndrome]
+  label    : Probable
+  match    : full  |  score=1.200  |  dir_ok=True
+--------------------------------------------------------------------------------
+Article    : 10098848
+iKraph     : Amlodipine  --[negative]-->  Neurodegeneration
+  key      : 363100.12114.0.12
+  types    : Chemical → Disease
+  prob     : 0.7308
+  score    : 401
+Factuality : E19 [TREATS]
+  subject  : T119 "amlodipine" [OrganicChemical]
+  object   : T130 "neurodegenerative diseases" [DiseaseOrSyndrome]
+  Amlodipine matched : T119 "amlodipine" [OrganicChemical]
+  Neurodegeneration matched  : T130 "neurodegenerative diseases" [DiseaseOrSyndrome]
+  label    : Probable
+  match    : full  |  score=1.200  |  dir_ok=True
+--------------------------------------------------------------------------------
+Article    : 10098943
+iKraph     : Estrogen  --[negative]-->  AD
+  key      : 2508.3651.0.12
+  types    : Chemical → Disease
+  prob     : 0.5746
+  score    : 417
+Factuality : E6 [TREATS]
+  subject  : T15 "estrogen" [Hormone]
+  object   : T18 "Alzheimer's disease" [DiseaseOrSyndrome]
+  Estrogen matched : T15 "estrogen" [Hormone]
+  AD matched  : T18 "Alzheimer's disease" [DiseaseOrSyndrome]
+  label    : Fact
+  match    : full  |  score=1.200  |  dir_ok=True
+--------------------------------------------------------------------------------
+Article    : 10227583
+iKraph     : Pramipexole  --[negative]-->  PD
+  key      : 493519.8518.0.12
+  types    : Chemical → Disease
+  prob     : 0.8182
+  score    : 393
+Factuality : E3 [TREATS]
+  subject  : T7 "Pramipexole" [OrganicChemical]
+  object   : T12 "Parkinson's disease" [DiseaseOrSyndrome]
+  Pramipexole matched : T7 "Pramipexole" [OrganicChemical]
+  PD matched  : T12 "Parkinson's disease" [DiseaseOrSyndrome]
+  label    : Fact
+  match    : full  |  score=1.200  |  dir_ok=True
+--------------------------------------------------------------------------------
+Article    : 10329704
+iKraph     : Aldehydes  --[positive]-->  AD
+  key      : 71353.3651.2.12
+  types    : Chemical → Disease
+  prob     : 0.7846
+  score    : 396
+Factuality : E9 [PREDISPOSES]
+  subject  : T75 "aldehydes" [OrganicChemical]
+  object   : T82 "Alzheimer's disease" [DiseaseOrSyndrome]
+  Aldehydes matched : T75 "aldehydes" [OrganicChemical]
+  AD matched  : T82 "Alzheimer's disease" [DiseaseOrSyndrome]
+  label    : Possible
+  match    : full  |  score=1.200  |  dir_ok=True
+--------------------------------------------------------------------------------
+Article    : 10334800
+iKraph     : Metformin  --[negative]-->  Type 2 Diabetes
+  key      : 320982.2899.0.12
+  types    : Chemical → Disease
+  prob     : 0.7308
+  score    : 401
+Factuality : E3 [TREATS]
+  subject  : T8 "Metformin" [OrganicChemical]
+  object   : T12 "type 2 diabetes       mellitus" [DiseaseOrSyndrome]
+  Metformin matched : T8 "Metformin" [OrganicChemical]
+  Type 2 Diabetes matched  : T12 "type 2 diabetes       mellitus" [DiseaseOrSyndrome]
+  label    : Fact
+  match    : full  |  score=1.200  |  dir_ok=True
+--------------------------------------------------------------------------------
+Article    : 10334800
+iKraph     : Metformin  --[negative]-->  Hypertensive
+  key      : 320982.1771.0.12
+  types    : Chemical → Disease
+  prob     : 0.8182
+  score    : 193
+Factuality : E1 [TREATS]
+  subject  : T1 "Metformin" [OrganicChemical]
+  object   : T4 "hypertension" [DiseaseOrSyndrome]
+  Metformin matched : T1 "Metformin" [OrganicChemical]
+  Hypertensive matched  : T4 "hypertension" [DiseaseOrSyndrome]
+  label    : Fact
+  match    : full  |  score=1.117  |  dir_ok=True
+--------------------------------------------------------------------------------
+Article    : 10334800
+iKraph     : Metformin  --[negative]-->  Hypertension
+  key      : 320982.3108.0.12
+  types    : Chemical → Disease
+  prob     : 0.5746
+  score    : 217
+Factuality : E1 [TREATS]
+  subject  : T1 "Metformin" [OrganicChemical]
+  object   : T4 "hypertension" [DiseaseOrSyndrome]
+  Metformin matched : T1 "Metformin" [OrganicChemical]
+  Hypertension matched  : T4 "hypertension" [DiseaseOrSyndrome]
+  label    : Fact
+  match    : full  |  score=1.200  |  dir_ok=True
+--------------------------------------------------------------------------------
+Article    : 10344917
+iKraph     : Pramipexole  --[negative]-->  PD
+  key      : 493519.8518.0.12
+  types    : Chemical → Disease
+  prob     : 0.8182
+  score    : 393
+Factuality : E1 [TREATS]
+  subject  : T2 "pramipexole" [OrganicChemical]
+  object   : T3 "Parkinson's disease" [DiseaseOrSyndrome]
+  Pramipexole matched : T2 "pramipexole" [OrganicChemical]
+  PD matched  : T3 "Parkinson's disease" [DiseaseOrSyndrome]
+  label    : Fact
+  match    : full  |  score=1.200  |  dir_ok=True
+--------------------------------------------------------------------------------
+Article    : 10347884
+iKraph     : Metoprolol  --[negative]-->  Hypertension
+  key      : 159076.3108.0.12
+  types    : Chemical → Disease
+  prob     : 0.6872
+  score    : 406
+Factuality : E13 [TREATS]
+  subject  : T24 "metoprolol" [OrganicChemical]
+  object   : T29 "hypertension" [DiseaseOrSyndrome]
+  Metoprolol matched : T24 "metoprolol" [OrganicChemical]
+  Hypertension matched  : T29 "hypertension" [DiseaseOrSyndrome]
+  label    : Fact
+  match    : full  |  score=1.200  |  dir_ok=True
+--------------------------------------------------------------------------------
+Article    : 10348371
+iKraph     : Indomethacin  --[negative]-->  IL-1β
+  key      : 140733.369908.0.12
+  types    : Chemical → Gene
+  prob     : 0.8182
+  score    : 193
+Factuality : E16 [INHIBITS]
+  subject  : T52 "Indomethacin" [OrganicChemical]
+  object   : T53 "IL-1" [AminoAcidPeptideOrProtein]
+  Indomethacin matched : T52 "Indomethacin" [OrganicChemical]
+  IL-1β matched  : T53 "IL-1" [AminoAcidPeptideOrProtein]
+  label    : Fact
+  match    : full  |  score=1.200  |  dir_ok=True
+--------------------------------------------------------------------------------
+Article    : 10370911
+iKraph     : Levodopa  --[negative]-->  PD
+  key      : 21312.8518.0.12
+  types    : Chemical → Disease
+  prob     : 0.7846
+  score    : 196
+Factuality : E3 [TREATS]
+  subject  : T8 "levodopa" [AminoAcidPeptideOrProtein]
+  object   : T7 "advanced Parkinson's       disease" [Finding]
+  Levodopa matched : T8 "levodopa" [AminoAcidPeptideOrProtein]
+  PD matched  : T7 "advanced Parkinson's       disease" [Finding]
+  label    : Fact
+  match    : full  |  score=1.086  |  dir_ok=True
+--------------------------------------------------------------------------------
+Article    : 10373219
+iKraph     : Heparin  --[positive]-->  HGF
+  key      : 202330.102010.2.12
+  types    : Chemical → Gene
+  prob     : 0.7308
+  score    : 401
+Factuality : E10 [STIMULATES]
+  subject  : T58 "heparin" [BiologicallyActiveSubstance]
+  object   : T59 "HGF" [AminoAcidPeptideOrProtein]
+  Heparin matched : T58 "heparin" [BiologicallyActiveSubstance]
+  HGF matched  : T59 "HGF" [AminoAcidPeptideOrProtein]
+  label    : Fact
+  match    : full  |  score=1.200  |  dir_ok=True
+--------------------------------------------------------------------------------
+Article    : 10373219
+iKraph     : Angiotensin II  --[negative]-->  HGF
+  key      : 1589.102010.0.12
+  types    : Chemical → Gene
+  prob     : 0.7846
+  score    : 396
+Factuality : E4 [INHIBITS]
+  subject  : T21 "angiotensin II" [AminoAcidPeptideOrProtein]
+  object   : T19 "HGF" [AminoAcidPeptideOrProtein]
+  Angiotensin II matched : T21 "angiotensin II" [AminoAcidPeptideOrProtein]
+  HGF matched  : T19 "HGF" [AminoAcidPeptideOrProtein]
+  label    : Fact
+  match    : full  |  score=1.200  |  dir_ok=True
+--------------------------------------------------------------------------------
+Article    : 10410920
+iKraph     : Salbutamol  --[negative]-->  Asthma
+  key      : 2384.12082.0.12
+  types    : Chemical → Disease
+  prob     : 0.6872
+  score    : 406
+Factuality : E17 [TREATS]
+  subject  : T89 "salbutamol" [OrganicChemical]
+  object   : T96 "asthma" [DiseaseOrSyndrome]
+  Salbutamol matched : T89 "salbutamol" [OrganicChemical]
+  Asthma matched  : T96 "asthma" [DiseaseOrSyndrome]
+  label    : Fact
+  match    : full  |  score=1.200  |  dir_ok=True
+--------------------------------------------------------------------------------
+Article    : 10410920
+iKraph     : Salbutamol  --[negative]-->  Obstruction
+  key      : 2384.20384.0.12
+  types    : Chemical → Disease
+  prob     : 0.5025
+  score    : 424
+Factuality : E13 [TREATS]
+  subject  : T37 "salbutamol" [OrganicChemical]
+  object   : T42 "obstruction" [PathologicFunction]
+  Salbutamol matched : T37 "salbutamol" [OrganicChemical]
+  Obstruction matched  : T42 "obstruction" [PathologicFunction]
+  label    : Fact
+  match    : full  |  score=1.200  |  dir_ok=True
+--------------------------------------------------------------------------------
+Article    : 10412882
+iKraph     : Amlodipine  --[negative]-->  Hypertension
+  key      : 363100.3108.0.12
+  types    : Chemical → Disease
+  prob     : 0.7308
+  score    : 401
+Factuality : E3 [TREATS]
+  subject  : T7 "Amlodipine" [OrganicChemical]
+  object   : T13 "hypertension" [DiseaseOrSyndrome]
+  Amlodipine matched : T7 "Amlodipine" [OrganicChemical]
+  Hypertension matched  : T13 "hypertension" [DiseaseOrSyndrome]
+  label    : Fact
+  match    : full  |  score=1.200  |  dir_ok=True
+--------------------------------------------------------------------------------
+Article    : 10412882
+iKraph     : Amlodipine  --[negative]-->  Hypertensive
+  key      : 363100.1771.0.12
+  types    : Chemical → Disease
+  prob     : 0.4407
+  score    : 1230
+Factuality : E3 [TREATS]
+  subject  : T7 "Amlodipine" [OrganicChemical]
+  object   : T13 "hypertension" [DiseaseOrSyndrome]
+  Amlodipine matched : T7 "Amlodipine" [OrganicChemical]
+  Hypertensive matched  : T13 "hypertension" [DiseaseOrSyndrome]
+  label    : Fact
+  match    : full  |  score=1.117  |  dir_ok=True
+--------------------------------------------------------------------------------
+Article    : 10433350
+iKraph     : Metformin  --[negative]-->  Obesity
+  key      : 320982.2147.0.12
+  types    : Chemical → Disease
+  prob     : 0.7308
+  score    : 401
+Factuality : E18 [TREATS]
+  subject  : T122 "metformin" [OrganicChemical]
+  object   : T125 "obese" [DiseaseOrSyndrome]
+  Metformin matched : T122 "metformin" [OrganicChemical]
+  Obesity matched  : T125 "obese" [DiseaseOrSyndrome]
+  label    : Possible
+  match    : full  |  score=1.200  |  dir_ok=True
+--------------------------------------------------------------------------------
+Article    : 10442524
+iKraph     : Steroid  --[negative]-->  IL-8
+  key      : 3847.63644.0.12
+  types    : Chemical → Gene
+  prob     : 0.6872
+  score    : 406
+Factuality : E14 [INHIBITS]
+  subject  : T62 "steroids" [Steroid]
+  object   : T68 "IL-6" [AminoAcidPeptideOrProtein]
+  Steroid matched : T62 "steroids" [Steroid]
+  IL-8 matched  : T68 "IL-6" [AminoAcidPeptideOrProtein]
+  label    : Fact
+  match    : full  |  score=1.075  |  dir_ok=True
+--------------------------------------------------------------------------------
+Article    : 10442564
+iKraph     : GH  --[negative]-->  GHD
+  key      : 23029.2525.0.21
+  types    : Gene → Disease
+  prob     : 0.8560
+  score    : 393
+Factuality : E16 [TREATS]
+  subject  : T99 "GH" [AminoAcidPeptideOrProtein]
+  object   : T96 "obese" [DiseaseOrSyndrome]
+  GH matched : T99 "GH" [AminoAcidPeptideOrProtein]
+  GHD matched  : T99 "GH" [AminoAcidPeptideOrProtein]
+  label    : Fact
+  match    : full  |  score=1.100  |  dir_ok=False
+--------------------------------------------------------------------------------
+Article    : 10442564
+iKraph     : GH  --[negative]-->  Obesity
+  key      : 2147.2525.0.21
+  types    : Gene → Disease
+  prob     : 0.8560
+  score    : 393
+Factuality : E16 [TREATS]
+  subject  : T99 "GH" [AminoAcidPeptideOrProtein]
+  object   : T96 "obese" [DiseaseOrSyndrome]
+  GH matched : T99 "GH" [AminoAcidPeptideOrProtein]
+  Obesity matched  : T96 "obese" [DiseaseOrSyndrome]
+  label    : Fact
+  match    : full  |  score=1.200  |  dir_ok=True
+--------------------------------------------------------------------------------
+Article    : 10443569
+iKraph     : Memantine  --[negative]-->  PD
+  key      : 61873.8518.0.12
+  types    : Chemical → Disease
+  prob     : 0.7308
+  score    : 401
+Factuality : E16 [TREATS]
+  subject  : T66 "Memantine" [OrganicChemical]
+  object   : T68 "Parkinson's disease" [DiseaseOrSyndrome]
+  Memantine matched : T66 "Memantine" [OrganicChemical]
+  PD matched  : T68 "Parkinson's disease" [DiseaseOrSyndrome]
+  label    : Fact
+  match    : full  |  score=1.200  |  dir_ok=True
+--------------------------------------------------------------------------------
+Article    : 10456038
+iKraph     : Levodopa  --[negative]-->  PD
+  key      : 21312.8518.0.12
+  types    : Chemical → Disease
+  prob     : 0.7308
+  score    : 401
+Factuality : E7 [TREATS]
+  subject  : T25 "Levodopa" [AminoAcidPeptideOrProtein]
+  object   : T29 "Parkinson's disease" [DiseaseOrSyndrome]
+  Levodopa matched : T25 "Levodopa" [AminoAcidPeptideOrProtein]
+  PD matched  : T29 "Parkinson's disease" [DiseaseOrSyndrome]
+  label    : Fact
+  match    : full  |  score=1.200  |  dir_ok=True
+--------------------------------------------------------------------------------
+Article    : 10456038
+iKraph     : Dopamine Agonists  --[positive]-->  dopamine receptors
+  key      : 9222.7870.2.12
+  types    : Chemical → Gene
+  prob     : 0.7846
+  score    : 396
+Factuality : E8 [STIMULATES]
+  subject  : T39 "Dopamine agonists" [PharmacologicSubstance]
+  object   : T44 "dopamine receptors" [AminoAcidPeptideOrProtein]
+  Dopamine Agonists matched : T39 "Dopamine agonists" [PharmacologicSubstance]
+  dopamine receptors matched  : T44 "dopamine receptors" [AminoAcidPeptideOrProtein]
+  label    : Fact
+  match    : full  |  score=1.200  |  dir_ok=True
+--------------------------------------------------------------------------------
+Article    : 10463513
+iKraph     : NSAIDs  --[negative]-->  COX-2
+  key      : 12432.18560.0.12
+  types    : Chemical → Gene
+  prob     : 0.8182
+  score    : 393
+Factuality : E5 [INHIBITS]
+  subject  : T30 "NSAID" [PharmacologicSubstance]
+  object   : T31 "COX-2" [AminoAcidPeptideOrProtein]
+  NSAIDs matched : T30 "NSAID" [PharmacologicSubstance]
+  COX-2 matched  : T31 "COX-2" [AminoAcidPeptideOrProtein]
+  label    : Fact
+  match    : full  |  score=1.200  |  dir_ok=True
+--------------------------------------------------------------------------------
+Article    : 10463513
+iKraph     : NSAID  --[negative]-->  COX-2
+  key      : 6071.18560.0.12
+  types    : Chemical → Gene
+  prob     : 0.7308
+  score    : 401
+Factuality : E5 [INHIBITS]
+  subject  : T30 "NSAID" [PharmacologicSubstance]
+  object   : T31 "COX-2" [AminoAcidPeptideOrProtein]
+  NSAID matched : T30 "NSAID" [PharmacologicSubstance]
+  COX-2 matched  : T31 "COX-2" [AminoAcidPeptideOrProtein]
+  label    : Fact
+  match    : full  |  score=1.200  |  dir_ok=True
+--------------------------------------------------------------------------------
+Article    : 10477209
+iKraph     : Metformin  --[negative]-->  Impaired Glucose Tolerance
+  key      : 320982.4987.0.12
+  types    : Chemical → Disease
+  prob     : 0.8182
+  score    : 393
+Factuality : E13 [TREATS]
+  subject  : T29 "metformin" [OrganicChemical]
+  object   : T28 "impaired glucose tolerance" [Finding]
+  Metformin matched : T29 "metformin" [OrganicChemical]
+  Impaired Glucose Tolerance matched  : T28 "impaired glucose tolerance" [Finding]
+  label    : Fact
+  match    : full  |  score=1.200  |  dir_ok=True
+--------------------------------------------------------------------------------
+Article    : 10506854
+iKraph     : PGE1  --[negative]-->  ANP
+  key      : 2174.20451.0.12
+  types    : Chemical → Gene
+  prob     : 0.7308
+  score    : 401
+Factuality : E17 [INHIBITS]
+  subject  : T146 "PGE1" [Eicosanoid]
+  object   : T147 "ANP" [AminoAcidPeptideOrProtein]
+  PGE1 matched : T146 "PGE1" [Eicosanoid]
+  ANP matched  : T147 "ANP" [AminoAcidPeptideOrProtein]
+  label    : Fact
+  match    : full  |  score=1.200  |  dir_ok=True
+--------------------------------------------------------------------------------
+Article    : 10512913
+iKraph     : rt-PA  --[negative]-->  Ischemic Stroke
+  key      : 49880.75691.0.21
+  types    : Gene → Disease
+  prob     : 0.5746
+  score    : 217
+Factuality : E2 [TREATS]
+  subject  : T6 "recombinant tissue plasminogen activator" [AminoAcidPeptideOrProtein]
+  object   : T5 "ischemic stroke" [DiseaseOrSyndrome]
+  rt-PA matched : T6 "recombinant tissue plasminogen activator" [AminoAcidPeptideOrProtein]
+  Ischemic Stroke matched  : T5 "ischemic stroke" [DiseaseOrSyndrome]
+  label    : Fact
+  match    : full  |  score=1.200  |  dir_ok=True
+--------------------------------------------------------------------------------
+Article    : 10516884
+iKraph     : Pramipexole  --[negative]-->  PD
+  key      : 493519.8518.0.12
+  types    : Chemical → Disease
+  prob     : 0.8182
+  score    : 193
+Factuality : E6 [TREATS]
+  subject  : T10 "pramipexole" [OrganicChemical]
+  object   : T13 "advanced Parkinson's disease" [Finding]
+  Pramipexole matched : T10 "pramipexole" [OrganicChemical]
+  PD matched  : T13 "advanced Parkinson's disease" [Finding]
+  label    : Fact
+  match    : full  |  score=1.086  |  dir_ok=True
+--------------------------------------------------------------------------------
+Article    : 10520185
+iKraph     : Prednisolone  --[negative]-->  CD11b
+  key      : 249334.138751.0.12
+  types    : Chemical → Gene
+  prob     : 0.7846
+  score    : 396
+Factuality : E19 [INHIBITS]
+  subject  : T68 "prednisolone" [PharmacologicSubstance]
+  object   : T70 "CD11b" [GeneOrGenome]
+  Prednisolone matched : T68 "prednisolone" [PharmacologicSubstance]
+  CD11b matched  : T70 "CD11b" [GeneOrGenome]
+  label    : Fact
+  match    : full  |  score=1.200  |  dir_ok=True
+--------------------------------------------------------------------------------
+Article    : 10530495
+iKraph     : IL-6  --[positive]-->  IBD
+  key      : 16802.57190.2.21
+  types    : Gene → Disease
+  prob     : 0.8360
+  score    : 406
+Factuality : E4 [CAUSES]
+  subject  : T15 "IL-6" [AminoAcidPeptideOrProtein]
+  object   : T18 "inflammatory bowel disease" [DiseaseOrSyndrome]
+  IL-6 matched : T15 "IL-6" [AminoAcidPeptideOrProtein]
+  IBD matched  : T18 "inflammatory bowel disease" [DiseaseOrSyndrome]
+  label    : Possible
+  match    : full  |  score=1.200  |  dir_ok=True
+--------------------------------------------------------------------------------
+Article    : 10534217
+iKraph     : Bromocriptine  --[negative]-->  PD
+  key      : 5519.8518.0.12
+  types    : Chemical → Disease
+  prob     : 0.5746
+  score    : 417
+Factuality : E6 [TREATS]
+  subject  : T16 "bromocriptine" [OrganicChemical]
+  object   : T17 "Parkinson's disease" [DiseaseOrSyndrome]
+  Bromocriptine matched : T16 "bromocriptine" [OrganicChemical]
+  PD matched  : T17 "Parkinson's disease" [DiseaseOrSyndrome]
+  label    : Fact
+  match    : full  |  score=1.200  |  dir_ok=True
+--------------------------------------------------------------------------------
+Article    : 10539737
+iKraph     : Vitamin E  --[negative]-->  PD
+  key      : 75800.8518.0.12
+  types    : Chemical → Disease
+  prob     : 0.5746
+  score    : 417
+Factuality : E12 [TREATS]
+  subject  : T29 "vitamin E" [Lipid]
+  object   : T34 "Parkinson disease" [DiseaseOrSyndrome]
+  Vitamin E matched : T29 "vitamin E" [Lipid]
+  PD matched  : T34 "Parkinson disease" [DiseaseOrSyndrome]
+  label    : Fact
+  match    : full  |  score=1.200  |  dir_ok=True
+--------------------------------------------------------------------------------
+Article    : 10539737
+iKraph     : Vitamin E  --[negative]-->  AD
+  key      : 75800.3651.0.12
+  types    : Chemical → Disease
+  prob     : 0.7308
+  score    : 401
+Factuality : E14 [TREATS]
+  subject  : T29 "vitamin E" [Lipid]
+  object   : T35 "Alzheimer disease" [DiseaseOrSyndrome]
+  Vitamin E matched : T29 "vitamin E" [Lipid]
+  AD matched  : T35 "Alzheimer disease" [DiseaseOrSyndrome]
+  label    : Fact
+  match    : full  |  score=1.200  |  dir_ok=True
+--------------------------------------------------------------------------------
+Article    : 10540197
+iKraph     : Thalidomide  --[negative]-->  TNF-α
+  key      : 1112191.50375.0.12
+  types    : Chemical → Gene
+  prob     : 0.8333
+  score    : 391
+Factuality : E17 [INHIBITS]
+  subject  : T83 "thalidomide" [HazardousOrPoisonousSubstance]
+  object   : T86 "TNF-alpha" [AminoAcidPeptideOrProtein]
+  Thalidomide matched : T83 "thalidomide" [HazardousOrPoisonousSubstance]
+  TNF-α matched  : T86 "TNF-alpha" [AminoAcidPeptideOrProtein]
+  label    : Counterfact
+  match    : full  |  score=1.200  |  dir_ok=True
+--------------------------------------------------------------------------------
+Article    : 10540197
+iKraph     : Thalidomide  --[negative]-->  TNF-α
+  key      : 1112191.432413.0.12
+  types    : Chemical → Gene
+  prob     : 0.5746
+  score    : 417
+Factuality : E17 [INHIBITS]
+  subject  : T83 "thalidomide" [HazardousOrPoisonousSubstance]
+  object   : T86 "TNF-alpha" [AminoAcidPeptideOrProtein]
+  Thalidomide matched : T83 "thalidomide" [HazardousOrPoisonousSubstance]
+  TNF-α matched  : T86 "TNF-alpha" [AminoAcidPeptideOrProtein]
+  label    : Counterfact
+  match    : full  |  score=1.200  |  dir_ok=True
+--------------------------------------------------------------------------------
+Article    : 10545782
+iKraph     : Al  --[positive]-->  PD
+  key      : 190519.8518.2.12
+  types    : Chemical → Disease
+  prob     : 0.8182
+  score    : 393
+Factuality : E2 [PREDISPOSES]
+  subject  : T12 "aluminum" [ElementIonOrIsotope]
+  object   : T15 "Parkinson's disease" [DiseaseOrSyndrome]
+  Al matched : T12 "aluminum" [ElementIonOrIsotope]
+  PD matched  : T15 "Parkinson's disease" [DiseaseOrSyndrome]
+  label    : Probable
+  match    : full  |  score=1.200  |  dir_ok=True
+--------------------------------------------------------------------------------
+Article    : 10545782
+iKraph     : Iron  --[positive]-->  PD
+  key      : 8945.8518.2.12
+  types    : Chemical → Disease
+  prob     : 0.8182
+  score    : 393
+Factuality : E5 [PREDISPOSES]
+  subject  : T9 "iron" [BiologicallyActiveSubstance]
+  object   : T15 "Parkinson's disease" [DiseaseOrSyndrome]
+  Iron matched : T9 "iron" [BiologicallyActiveSubstance]
+  PD matched  : T15 "Parkinson's disease" [DiseaseOrSyndrome]
+  label    : Probable
+  match    : full  |  score=1.200  |  dir_ok=True
+--------------------------------------------------------------------------------
+Article    : 10545782
+iKraph     : Mercury  --[positive]-->  PD
+  key      : 3885.8518.2.12
+  types    : Chemical → Disease
+  prob     : 0.8182
+  score    : 393
+Factuality : E4 [PREDISPOSES]
+  subject  : T10 "mercury" [ElementIonOrIsotope]
+  object   : T15 "Parkinson's disease" [DiseaseOrSyndrome]
+  Mercury matched : T10 "mercury" [ElementIonOrIsotope]
+  PD matched  : T15 "Parkinson's disease" [DiseaseOrSyndrome]
+  label    : Probable
+  match    : full  |  score=1.200  |  dir_ok=True
+--------------------------------------------------------------------------------
+Article    : 10545782
+iKraph     : Zinc  --[positive]-->  PD
+  key      : 57.8518.2.12
+  types    : Chemical → Disease
+  prob     : 0.8182
+  score    : 393
+Factuality : E3 [PREDISPOSES]
+  subject  : T11 "zinc" [BiologicallyActiveSubstance]
+  object   : T15 "Parkinson's disease" [DiseaseOrSyndrome]
+  Zinc matched : T11 "zinc" [BiologicallyActiveSubstance]
+  PD matched  : T15 "Parkinson's disease" [DiseaseOrSyndrome]
+  label    : Probable
+  match    : full  |  score=1.200  |  dir_ok=True
+--------------------------------------------------------------------------------
+Article    : 10546697
+iKraph     : leptin  --[negative]-->  Obesity
+  key      : 2147.52846.0.21
+  types    : Gene → Disease
+  prob     : 0.8360
+  score    : 217
+Factuality : E11 [TREATS]
+  subject  : T171 "leptin" [AminoAcidPeptideOrProtein]
+  object   : T176 "obesity" [DiseaseOrSyndrome]
+  leptin matched : T171 "leptin" [AminoAcidPeptideOrProtein]
+  Obesity matched  : T176 "obesity" [DiseaseOrSyndrome]
+  label    : Possible
+  match    : full  |  score=1.200  |  dir_ok=True
+--------------------------------------------------------------------------------
+Article    : 10572628
+iKraph     : Isoproterenol  --[negative]-->  IL-2
+  key      : 13227.57548.0.12
+  types    : Chemical → Gene
+  prob     : 0.4245
+  score    : 432
+Factuality : E1 [INTERACTS_WITH]
+  subject  : T2 "isoproterenol" [OrganicChemical]
+  object   : T3 "IL-2" [GeneOrGenome]
+  Isoproterenol matched : T2 "isoproterenol" [OrganicChemical]
+  IL-2 matched  : T3 "IL-2" [GeneOrGenome]
+  label    : Uncommitted
+  match    : full  |  score=1.000  |  dir_ok=True
+--------------------------------------------------------------------------------
+Article    : 10580457
+iKraph     : Celecoxib  --[negative]-->  COX-2
+  key      : 72134.507414.0.12
+  types    : Chemical → Gene
+  prob     : 0.7846
+  score    : 396
+Factuality : E2 [INHIBITS]
+  subject  : T12 "celecoxib" [OrganicChemical]
+  object   : T13 "cyclooxygenase 2" [AminoAcidPeptideOrProtein]
+  Celecoxib matched : T12 "celecoxib" [OrganicChemical]
+  COX-2 matched  : T13 "cyclooxygenase 2" [AminoAcidPeptideOrProtein]
+  label    : Fact
+  match    : full  |  score=1.200  |  dir_ok=True
+--------------------------------------------------------------------------------
+Article    : 10600272
+iKraph     : Amlodipine  --[negative]-->  Hypertension
+  key      : 363100.3108.0.12
+  types    : Chemical → Disease
+  prob     : 0.7308
+  score    : 201
+Factuality : E2 [TREATS]
+  subject  : T7 "amlodipine" [OrganicChemical]
+  object   : T9 "hypertension" [DiseaseOrSyndrome]
+  Amlodipine matched : T7 "amlodipine" [OrganicChemical]
+  Hypertension matched  : T9 "hypertension" [DiseaseOrSyndrome]
+  label    : Fact
+  match    : full  |  score=1.200  |  dir_ok=True
+--------------------------------------------------------------------------------
+Article    : 10600272
+iKraph     : Amlodipine  --[negative]-->  Hypertensive
+  key      : 363100.1771.0.12
+  types    : Chemical → Disease
+  prob     : 0.8182
+  score    : 393
+Factuality : E27 [TREATS]
+  subject  : T143 "amlodipine" [OrganicChemical]
+  object   : T145 "hypertensive" [Finding]
+  Amlodipine matched : T143 "amlodipine" [OrganicChemical]
+  Hypertensive matched  : T145 "hypertensive" [Finding]
+  label    : Fact
+  match    : full  |  score=1.200  |  dir_ok=True
+--------------------------------------------------------------------------------
+Article    : 10630380
+iKraph     : (7-36)amide  --[negative]-->  glucagon
+  key      : 455656.2171.0.12
+  types    : Chemical → Gene
+  prob     : 0.5746
+  score    : 417
+Factuality : E4 [INHIBITS]
+  subject  : T24 "amide" [OrganicChemical]
+  object   : T33 "glucagon" [AminoAcidPeptideOrProtein]
+  (7-36)amide matched : T24 "amide" [OrganicChemical]
+  glucagon matched  : T33 "glucagon" [AminoAcidPeptideOrProtein]
+  label    : Fact
+  match    : full  |  score=1.057  |  dir_ok=True
+--------------------------------------------------------------------------------
+Article    : 10634242
+iKraph     : Bromocriptine  --[negative]-->  PD
+  key      : 5519.8518.0.12
+  types    : Chemical → Disease
+  prob     : 0.8182
+  score    : 393
+Factuality : E10 [TREATS]
+  subject  : T15 "bromocriptine" [OrganicChemical]
+  object   : T19 "Parkinson's disease" [DiseaseOrSyndrome]
+  Bromocriptine matched : T15 "bromocriptine" [OrganicChemical]
+  PD matched  : T19 "Parkinson's disease" [DiseaseOrSyndrome]
+  label    : Fact
+  match    : full  |  score=1.200  |  dir_ok=True
+--------------------------------------------------------------------------------
+Article    : 10634965
+iKraph     : Metformin  --[negative]-->  Type 2 Diabetes
+  key      : 320982.2899.0.12
+  types    : Chemical → Disease
+  prob     : 0.8182
+  score    : 193
+Factuality : E2 [TREATS]
+  subject  : T7 "metformin" [OrganicChemical]
+  object   : T6 "type 2 diabetes" [DiseaseOrSyndrome]
+  Metformin matched : T7 "metformin" [OrganicChemical]
+  Type 2 Diabetes matched  : T6 "type 2 diabetes" [DiseaseOrSyndrome]
+  label    : Fact
+  match    : full  |  score=1.200  |  dir_ok=True
+--------------------------------------------------------------------------------
+Article    : 10641990
+iKraph     : Levodopa  --[negative]-->  PD
+  key      : 21312.8518.0.12
+  types    : Chemical → Disease
+  prob     : 0.8182
+  score    : 393
+Factuality : E4 [TREATS]
+  subject  : T5 "Levodopa" [AminoAcidPeptideOrProtein]
+  object   : T10 "Parkinson's disease" [DiseaseOrSyndrome]
+  Levodopa matched : T5 "Levodopa" [AminoAcidPeptideOrProtein]
+  PD matched  : T10 "Parkinson's disease" [DiseaseOrSyndrome]
+  label    : Fact
+  match    : full  |  score=1.200  |  dir_ok=True
+--------------------------------------------------------------------------------
+Article    : 10643226
+iKraph     : Metformin  --[negative]-->  Type 2 Diabetes
+  key      : 320982.2899.0.12
+  types    : Chemical → Disease
+  prob     : 0.7308
+  score    : 401
+Factuality : E9 [TREATS]
+  subject  : T50 "metformin" [OrganicChemical]
+  object   : T52 "type II diabetes" [DiseaseOrSyndrome]
+  Metformin matched : T50 "metformin" [OrganicChemical]
+  Type 2 Diabetes matched  : T52 "type II diabetes" [DiseaseOrSyndrome]
+  label    : Fact
+  match    : full  |  score=1.200  |  dir_ok=True
+--------------------------------------------------------------------------------
+Article    : 10643226
+iKraph     : Metformin  --[negative]-->  Insulin Resistance
+  key      : 320982.2521.0.12
+  types    : Chemical → Disease
+  prob     : 0.7308
+  score    : 401
+Factuality : E3 [PREVENTS]
+  subject  : T18 "metformin" [OrganicChemical]
+  object   : T20 "insulin resistance" [PathologicFunction]
+  Metformin matched : T18 "metformin" [OrganicChemical]
+  Insulin Resistance matched  : T20 "insulin resistance" [PathologicFunction]
+  label    : Probable
+  match    : full  |  score=1.200  |  dir_ok=True
+--------------------------------------------------------------------------------
+Article    : 10643226
+iKraph     : insulin  --[negative]-->  Type 2 Diabetes
+  key      : 2899.1306.0.21
+  types    : Gene → Disease
+  prob     : 0.5025
+  score    : 424
+Factuality : E10 [TREATS]
+  subject  : T49 "insulin" [AminoAcidPeptideOrProtein]
+  object   : T52 "type II diabetes" [DiseaseOrSyndrome]
+  insulin matched : T49 "insulin" [AminoAcidPeptideOrProtein]
+  Type 2 Diabetes matched  : T52 "type II diabetes" [DiseaseOrSyndrome]
+  label    : Fact
+  match    : full  |  score=1.200  |  dir_ok=True
+--------------------------------------------------------------------------------
+Article    : 10666408
+iKraph     : Endotoxin  --[positive]-->  TF
+  key      : 2312.19843.2.12
+  types    : Chemical → Gene
+  prob     : 0.7308
+  score    : 401
+Factuality : E18 [INTERACTS_WITH]
+  subject  : T72 "endotoxin" [Carbohydrate]
+  object   : T75 "TF" [AminoAcidPeptideOrProtein]
+  Endotoxin matched : T72 "endotoxin" [Carbohydrate]
+  TF matched  : T75 "TF" [AminoAcidPeptideOrProtein]
+  label    : Fact
+  match    : full  |  score=1.000  |  dir_ok=True
+--------------------------------------------------------------------------------
+Article    : 10666408
+iKraph     : Angiotensin-Converting Enzyme Inhibitors  --[negative]-->  TF
+  key      : 37463.19843.0.12
+  types    : Chemical → Gene
+  prob     : 0.7308
+  score    : 201
+Factuality : E1 [INHIBITS]
+  subject  : T1 "Angiotensin-converting enzyme inhibitors" [PharmacologicSubstance]
+  object   : T2 "tissue factor" [AminoAcidPeptideOrProtein]
+  Angiotensin-Converting Enzyme Inhibitors matched : T1 "Angiotensin-converting enzyme inhibitors" [PharmacologicSubstance]
+  TF matched  : T2 "tissue factor" [AminoAcidPeptideOrProtein]
+  label    : Fact
+  match    : full  |  score=1.200  |  dir_ok=True
+--------------------------------------------------------------------------------
+Article    : 10666408
+iKraph     : Captopril  --[negative]-->  TF
+  key      : 63422.19843.0.12
+  types    : Chemical → Gene
+  prob     : 0.7846
+  score    : 396
+Factuality : E10 [INHIBITS]
+  subject  : T41 "Captopril" [AminoAcidPeptideOrProtein]
+  object   : T42 "TF" [AminoAcidPeptideOrProtein]
+  Captopril matched : T41 "Captopril" [AminoAcidPeptideOrProtein]
+  TF matched  : T42 "TF" [AminoAcidPeptideOrProtein]
+  label    : Fact
+  match    : full  |  score=1.200  |  dir_ok=True
+--------------------------------------------------------------------------------

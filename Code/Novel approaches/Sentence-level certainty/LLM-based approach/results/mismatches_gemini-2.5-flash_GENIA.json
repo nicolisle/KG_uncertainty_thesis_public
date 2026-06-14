@@ -1,0 +1,380 @@
+[
+  {
+    "gold_label": "Probable",
+    "predicted_label": "Certain",
+    "clue_sentence": "Thus, in addition to inhibiting the COX-2 activity at therapeutic concentrations, triflusal is able to block through its metabolite HTB the expression of new enzyme, and hence the resumption of PGE2 synthesis.",
+    "subject": "HTB",
+    "object": "PGE2",
+    "correlation": "negative",
+    "llm_reasoning": "The sentence states that \"triflusal is able to block through its metabolite HTB the expression of new enzyme, and hence the resumption of PGE2 synthesis.\" The phrase \"is able to block\" presents this action as a demonstrated capability or finding, rather than a speculation or hypothesis. The word \"hence\" further strengthens the direct causal link from the blocking of enzyme expression by HTB to the inhibition of PGE2 synthesis. This language indicates a strong commitment to the described relation."
+  },
+  {
+    "gold_label": "Certain",
+    "predicted_label": "Probable",
+    "clue_sentence": "These data provide the molecular basis for the notion that (1) part of the anti-atherogenic effect of aspirin may be due to the prevention of the adhesion of sensitized T cells to stressed EC; (2) that part of the atherosclerosis-promoting effect of CyA may be due to its potential as an inducer of Hsp60 expression and its inability to down-regulate adhesion molecule expression on EC; and (3) that down-regulation of MCP-1 expression by aspirin may result in decreased recruitment of monocytes into the arterial intima beneath stressed EC.",
+    "subject": "Aspirin",
+    "object": "MCP-1",
+    "correlation": "negative",
+    "llm_reasoning": "The sentence uses the phrase \"may result in\" to describe the effect of aspirin on MCP-1 expression. This language, specifically \"may,\" indicates a possibility or a likelihood rather than an established fact or a direct experimental finding. It aligns with the examples for 'Probable' which include \"may\" and \"could,\" suggesting support for the relation but not declaring it as absolute."
+  },
+  {
+    "gold_label": "Probable",
+    "predicted_label": "Certain",
+    "clue_sentence": "In 16HBE human bronchial epithelial cells, IL-8 expression is regulated predominantly by NF-kappaB, and PG490 but not cyclosporin A can completely inhibit expression of IL-8.",
+    "subject": "Cyclosporin A",
+    "object": "IL-8",
+    "correlation": "negative",
+    "llm_reasoning": "The sentence explicitly states that \"cyclosporin A can *not* completely inhibit expression of IL-8\". This is a direct and unhedged statement, indicating with certainty that cyclosporin A does not have the specified negative correlation (inhibition) with IL-8 expression in this context. The phrasing \"but not\" conveys a definitive experimental finding."
+  },
+  {
+    "gold_label": "Probable",
+    "predicted_label": "Certain",
+    "clue_sentence": "We provide evidence here that virtually all human CD34(+) bone marrow cells express NF-kappaB that can be activated by exposure to phorbol 12-myristate 13-acetate and a variety of cytokines, eg, tumor necrosis factor alpha, interleukin-3, and granulocyte-macrophage colony-stimulating factor.",
+    "subject": "PMA",
+    "object": "NF-kappaB",
+    "correlation": "positive",
+    "llm_reasoning": "The sentence states, \"We provide evidence here that virtually all human CD34(+) bone marrow cells express NF-kappaB that can be activated by exposure to phorbol 12-myristate 13-acetate\". The phrase \"We provide evidence here that... can be activated by\" indicates a direct experimental finding and an established capability, rather than a hypothesis or a possibility. This language aligns with declaring an observed fact."
+  },
+  {
+    "gold_label": "Certain",
+    "predicted_label": "Probable",
+    "clue_sentence": "Transient transfection of deletional VCAM-1 promoter constructs and electrophoretic mobility shift assays suggest that fenofibrate inhibits VCAM-1 transcription in part by inhibiting NF-kappaB.",
+    "subject": "Fenofibrate",
+    "object": "NF-kappaB",
+    "correlation": "negative",
+    "llm_reasoning": "The sentence uses the phrase \"suggest that\", which indicates a leaning towards the relation but with mild hedging. This language falls under the \"Probable\" category as it supports the relation without declaring it as an absolute fact. While experiments were performed, the conclusion is presented as a suggestion rather than a definitive finding."
+  },
+  {
+    "gold_label": "Certain",
+    "predicted_label": "Probable",
+    "clue_sentence": "It also appears that NF-kappaB suppression by RCC-S may contribute to the immunosuppression of host immunity.",
+    "subject": "RCC-S",
+    "object": "NF-kappaB",
+    "correlation": "negative",
+    "llm_reasoning": "The sentence uses the phrases \"appears that\" and \"may contribute to\". \"Appears that\" suggests an observation or inference, while \"may contribute to\" explicitly indicates possibility rather than a definite fact. Both phrases are examples of mild hedging, aligning with the definition of 'Probable'."
+  },
+  {
+    "gold_label": "Certain",
+    "predicted_label": "Probable",
+    "clue_sentence": "Similar selective effects on NF-kappaB transcription are seen with the unrelated antioxidants, N-acetylcysteine (NAC) and vitamin C.",
+    "subject": "NAC",
+    "object": "NF-kappaB",
+    "correlation": "negative",
+    "llm_reasoning": "The sentence states that \"Similar selective effects on NF-kappaB transcription are seen with... NAC\". The phrase \"are seen with\" indicates a direct observation or finding, suggesting a strong commitment to the existence of an effect. However, the term \"selective effects\" does not explicitly specify whether these effects are positive or negative. While the existence of *an* effect is presented with certainty, the particular direction of the correlation (negative correlation) is not explicitly stated or confirmed in the sentence. Without the explicit directional qualifier for the specified correlation type, the full relation (NAC leading to a *negative* correlation with NF-kappaB) is not presented as an absolute fact, even though an effect is certainly present. This makes the certainty for the *specific negative correlation* Probable, rather than Certain."
+  },
+  {
+    "gold_label": "Certain",
+    "predicted_label": "Doubtful",
+    "clue_sentence": "PMA treatment caused a concentration- and time-dependent increase in both c-Fos and Jun immunoreactivity in contrast to cAMP elevation that had only a slight effect.",
+    "subject": "NECA",
+    "object": "AP-1",
+    "correlation": "positive",
+    "llm_reasoning": "The clue sentence describes the effect of \"PMA treatment\" on \"c-Fos and Jun immunoreactivity\". It does not mention \"NECA\" (the specified subject) or \"AP-1\" (the specified object). Therefore, the sentence provides no information, certain, probable, or otherwise, about the correlation between NECA and AP-1. As the sentence does not discuss the specified relation at all, it cannot support it, making its certainty doubtful from this text."
+  },
+  {
+    "gold_label": "Probable",
+    "predicted_label": "Doubtful",
+    "clue_sentence": "The present study was based on reports that antioxidants which eliminate ROS should block the activation of NF-kappa B and subsequently HIV transcription, and thus antioxidants can be used as therapeutic agents for AIDS.",
+    "subject": "Antioxidants",
+    "object": "NF-kappaB",
+    "correlation": "negative",
+    "llm_reasoning": "The sentence states that \"The present study was based on reports that antioxidants... should block the activation of NF-kappa B\". The phrase \"should block\" indicates a theoretical expectation or a hypothesis derived from previous reports, rather than a direct experimental finding or an established fact presented by the authors of this specific study. It frames the relation as a premise for the study, aligning with speculative or hypothetical language."
+  },
+  {
+    "gold_label": "Probable",
+    "predicted_label": "Certain",
+    "clue_sentence": "Alpha-lipoic acid is a potent inhibitor of NF-kappa B activation in human T cells.",
+    "subject": "ALA",
+    "object": "NF-kappaB",
+    "correlation": "negative",
+    "llm_reasoning": "The sentence states \"Alpha-lipoic acid is a potent inhibitor of NF-kappa B activation\". The phrase \"is a potent inhibitor\" expresses a direct and unqualified assertion of the relationship, indicating an established fact or a strong experimental finding. There are no hedging words like \"may,\" \"suggests,\" or \"could.\""
+  },
+  {
+    "gold_label": "Probable",
+    "predicted_label": "Certain",
+    "clue_sentence": "Okadaic acid is a potent inducer of AP-1, NF-kappa B, and tumor necrosis factor-alpha in human B lymphocytes.",
+    "subject": "Okadaic Acid",
+    "object": "NF-kappaB",
+    "correlation": "positive",
+    "llm_reasoning": "The sentence uses the phrase \"is a potent inducer,\" which strongly states a direct and impactful causal relationship. This language indicates an established finding rather than a suggestion, hypothesis, or possibility. It directly declares Okadaic acid's role in inducing NF-kappaB."
+  },
+  {
+    "gold_label": "Certain",
+    "predicted_label": "Doubtful",
+    "clue_sentence": "Furthermore, while PMA activation was inhibited by the PKC inhibitor staurosporin, the TNF alpha effect was unchanged.",
+    "subject": "PMA",
+    "object": "NF-kappaB",
+    "correlation": "positive",
+    "llm_reasoning": "The clue sentence states \"PMA activation was inhibited by the PKC inhibitor staurosporin\", but it does not mention NF-kappaB, the specified object. Therefore, the sentence provides no information regarding a correlation between PMA and NF-kappaB."
+  },
+  {
+    "gold_label": "Certain",
+    "predicted_label": "Doubtful",
+    "clue_sentence": "Phorbol activation was positively modulated by Ca2+ influx while TNF alpha activation was not.",
+    "subject": "Phorbol",
+    "object": "NF-kappaB",
+    "correlation": "positive",
+    "llm_reasoning": "The sentence states that \"Phorbol activation was positively modulated by Ca2+ influx\". This describes how an activation process initiated by Phorbol is influenced by Ca2+ influx. However, the sentence does not explicitly mention NF-kappaB as the target of this activation or as being directly correlated with Phorbol. The specific relation \"Phorbol positive correlation NF-kappaB\" is not directly asserted or even strongly implied in this sentence. Therefore, the sentence provides no evidence for the given relation, making its certainty about this particular relation Doubtful."
+  },
+  {
+    "gold_label": "Certain",
+    "predicted_label": "Probable",
+    "clue_sentence": "A transcription factor, NF-AT, which is essential for early T-cell gene activation, seems to be a specific target of cyclosporin A and FK506 action because transcription directed by this protein is blocked in T cells treated with these drugs, with little or no effect on other transcription factors such as AP-1 and NF-kappa B.",
+    "subject": "FK-506",
+    "object": "NFAT",
+    "correlation": "negative",
+    "llm_reasoning": "The sentence uses the phrase \"seems to be a specific target\" when describing NF-AT's relation to FK-506. While the evidence supporting this (\"transcription directed by this protein is blocked in T cells treated with these drugs\") is stated as a direct finding, the initial framing with \"seems to be\" introduces a mild qualification or inference rather than an absolute statement of fact. This language indicates a strong likelihood but not an undisputed certainty."
+  },
+  {
+    "gold_label": "Probable",
+    "predicted_label": "Certain",
+    "clue_sentence": "NF-kappa B binding activity was inducible by tumor necrosis factor and phorbol myristate acetate in PLB-985.",
+    "subject": "PMA",
+    "object": "NF-kappaB",
+    "correlation": "positive",
+    "llm_reasoning": "The sentence uses the phrase \"was inducible by\", which directly states that phorbol myristate acetate (PMA) caused the induction of NF-kappa B binding activity. This is presented as a direct experimental finding without any hedging or speculative language. Therefore, the certainty is high."
+  },
+  {
+    "gold_label": "Certain",
+    "predicted_label": "Doubtful",
+    "clue_sentence": "Thus these data suggest that the phorbol myristate-induced signal (prolonged protein kinase C activation?) cannot be inhibited by prior incubation with dexamethasone and it also protects the induced mRNA for the degradative action of dexamethasone.",
+    "subject": "Phorbol Myristate",
+    "object": "PKC",
+    "correlation": "positive",
+    "llm_reasoning": "The sentence states \"Thus these data suggest that the phorbol myristate-induced signal (prolonged protein kinase C activation?)\". While \"suggest\" generally implies 'Probable', the critical part for the relation between Phorbol Myristate and PKC is the parenthetical \"(prolonged protein kinase C activation?)\". The question mark explicitly indicates uncertainty or a hypothesis regarding whether the induced signal *is* indeed prolonged protein kinase C activation. This direct questioning makes the relation doubtful."
+  },
+  {
+    "gold_label": "Probable",
+    "predicted_label": "Certain",
+    "clue_sentence": "The CD14 LPS receptor is, however, up-regulated (not down-regulated) in tolerant cells, and LPS can, in fact, still lead to activation of tolerant cells as evidenced by mobilization of the transcription factor nuclear factor kappa B (NF-kappa B).",
+    "subject": "LPS",
+    "object": "NF-kappaB",
+    "correlation": "positive",
+    "llm_reasoning": "The sentence states that \"LPS can, in fact, still lead to activation of tolerant cells as evidenced by mobilization of the transcription factor nuclear factor kappa B (NF-kappa B).\" The phrase \"lead to activation\" directly indicates a positive correlation. The additional phrases \"in fact\" and \"as evidenced by\" further strengthen the assertion, presenting it as a direct finding."
+  },
+  {
+    "gold_label": "Certain",
+    "predicted_label": "Probable",
+    "clue_sentence": "Nuclear run-on assays, transfection studies using various VCAM-1 promoter reporter gene constructs, and electrophoretic mobility shift assays indicated that NO represses VCAM-1 gene transcription, in part, by inhibiting NF-kappa B.",
+    "subject": "NO",
+    "object": "NF-kappaB",
+    "correlation": "negative",
+    "llm_reasoning": "The sentence uses the phrase \"indicated that\" to present the findings. \"Indicated that\" is a mild hedging term, suggesting support for the relation but not stating it as an absolute, unchallenged fact. It aligns with the examples provided for 'Probable' certainty (e.g., \"suggest\", \"indicate\"). The phrase \"in part\" also adds a qualification, further supporting a probable rather than certain assertion."
+  },
+  {
+    "gold_label": "Certain",
+    "predicted_label": "Probable",
+    "clue_sentence": "Regulation of granulocyte-macrophage colony-stimulating factor and E-selectin expression in endothelial cells by cyclosporin A and the T-cell transcription factor NFAT.",
+    "subject": "Cyclosporin A",
+    "object": "GM-CSF",
+    "correlation": "negative",
+    "llm_reasoning": "The sentence states that \"Regulation of ... [GM-CSF] ... by cyclosporin A\" occurs. This is a factual statement indicating that Cyclosporin A influences GM-CSF expression. It is not speculative or hedged, implying that a regulatory relationship exists. However, the term \"regulation\" does not specify the direction of this effect (i.e., whether it is positive or negative). Since the requested correlation type is 'negative correlation', and the sentence does not explicitly state that the regulation is negative (e.g., inhibition, decrease), the full relation including the specific negative direction is not declared as an absolute fact. The sentence supports the existence of an interaction but does not confirm the specific negative direction. This makes the certainty of the *specific negative correlation* 'Probable'."
+  },
+  {
+    "gold_label": "Certain",
+    "predicted_label": "Probable",
+    "clue_sentence": "Functional antagonism between vitamin D3 and retinoic acid in the regulation of CD14 and CD23 expression during monocytic differentiation of U-937 cells.",
+    "subject": "Vitamin D(3)",
+    "object": "CD14",
+    "correlation": "positive",
+    "llm_reasoning": "The sentence states \"Functional antagonism between vitamin D3 and retinoic acid in the regulation of CD14\". This indicates that Vitamin D3 is involved in the regulation of CD14, which is a direct statement of an effect. However, the sentence does not specify the *direction* of this regulation for Vitamin D3 (i.e., whether it's a positive or negative correlation). While a regulatory role is clearly stated, the specific \"positive correlation\" asked for in the relation is not explicitly confirmed by the sentence. Since the general regulation is stated as a fact but the specific direction is missing, it falls short of 'Certain' for the *specific positive correlation*. It is not 'Doubtful' because a clear regulatory role is asserted. Therefore, 'Probable' is the most fitting label, as the sentence strongly suggests a relation but lacks the explicit direction for the specified correlation type."
+  },
+  {
+    "gold_label": "Certain",
+    "predicted_label": "Doubtful",
+    "clue_sentence": "ALD-induced calcium mobilization and PKC activation are independent of tyrosine protein kinase activity as shown by the lack of effect of herbimycin, a tyrosine-protein kinase-specific inhibitor.",
+    "subject": "Herbimycin",
+    "object": "protein kinase B",
+    "correlation": "negative",
+    "llm_reasoning": "The clue sentence explicitly mentions \"Herbimycin\" and its role as a \"tyrosine-protein kinase-specific inhibitor\". It also discusses \"tyrosine protein kinase activity\" and \"PKC activation\". However, the specified object \"protein kinase B\" is not mentioned anywhere in the sentence. Since the object of the relation is not present in the text, the sentence cannot provide any information, certain or otherwise, about a correlation involving \"protein kinase B\". Therefore, the existence of this specific correlation cannot be confirmed or even suggested by this sentence."
+  },
+  {
+    "gold_label": "Certain",
+    "predicted_label": "Probable",
+    "clue_sentence": "The inhibition of NF-kappa B activation by antioxidants and specific protease inhibitors may provide a pharmacological basis for interfering with these acute processes.",
+    "subject": "Antioxidants",
+    "object": "NF-kappaB",
+    "correlation": "negative",
+    "llm_reasoning": "The sentence uses the phrase \"may provide,\" which indicates a possibility or potential, rather than a confirmed fact or direct experimental finding. This type of hedging language (\"may\") places the statement in the 'Probable' category, as it leans towards the relation but with a qualification."
+  },
+  {
+    "gold_label": "Probable",
+    "predicted_label": "Certain",
+    "clue_sentence": "Few known genes (IL-2, members of the IL-8 family, interferon-gamma) are induced in T cells only through the combined effect of phorbol myristic acetate (PMA) and a Ca(2+)-ionophore, and expression of only these genes can be fully suppressed by Cyclosporin A (CyA).",
+    "subject": "Cyclosporin A",
+    "object": "IL-2",
+    "correlation": "negative",
+    "llm_reasoning": "The sentence states that the \"expression of only these genes can be fully suppressed by Cyclosporin A (CyA)\". \"These genes\" includes IL-2. The phrase \"can be fully suppressed\" is a strong statement indicating a direct and complete negative effect, presenting it as an established fact or capability without hedging."
+  },
+  {
+    "gold_label": "Probable",
+    "predicted_label": "Certain",
+    "clue_sentence": "Few known genes (IL-2, members of the IL-8 family, interferon-gamma) are induced in T cells only through the combined effect of phorbol myristic acetate (PMA) and a Ca(2+)-ionophore, and expression of only these genes can be fully suppressed by Cyclosporin A (CyA).",
+    "subject": "Cyclosporin A",
+    "object": "IL-8",
+    "correlation": "negative",
+    "llm_reasoning": "The sentence states that the \"expression of only these genes can be fully suppressed by Cyclosporin A\". \"These genes\" includes members of the IL-8 family. The phrase \"fully suppressed by\" indicates a strong and definite negative correlation, suggesting a complete inhibitory effect. This language is indicative of a direct finding or established fact, similar to \"decreases\" or \"inhibits\"."
+  },
+  {
+    "gold_label": "Certain",
+    "predicted_label": "Doubtful",
+    "clue_sentence": "Hemin induction of K562 cells does not facilitate the binding of NF-E2 to its recognition site.",
+    "subject": "Hemin",
+    "object": "NF-E2",
+    "correlation": "positive",
+    "llm_reasoning": "The sentence uses definitive language (\"does not facilitate\") to state that a positive correlation (facilitation/binding) between Hemin and NF-E2 does not occur. Since the sentence is certain about the absence of a positive correlation, it makes the existence of a positive correlation doubtful."
+  },
+  {
+    "gold_label": "Certain",
+    "predicted_label": "Doubtful",
+    "clue_sentence": "The present study examined the effect of ADT pretreatment on NF-kappa B activation in response to a variety of stimuli such as H2O2, phorbol myristate acetate (PMA) or tumor necrosis factor alpha (TNF alpha).",
+    "subject": "H2O2",
+    "object": "NF-kappaB",
+    "correlation": "positive",
+    "llm_reasoning": "The sentence states that the study \"examined the effect of ADT pretreatment on NF-kappa B activation in response to a variety of stimuli such as H2O2\". This indicates that H2O2 was used as a stimulus to investigate its effect on NF-kappa B activation. However, the sentence only describes the experimental design or the scope of the study, not the actual findings or the outcome of H2O2 on NF-kappa B. It does not state that H2O2 *causes* or *is positively correlated* with NF-kappa B activation. Thus, the relationship itself is not asserted in this sentence."
+  },
+  {
+    "gold_label": "Certain",
+    "predicted_label": "Probable",
+    "clue_sentence": "Various antioxidants, such as pyrrolidine dithiocarbamate, p-bromophenacyl-bromide and nordihydroguaiaretic acid could strongly reduce NF-kappaB translocation, demonstrating the importance of oxidative species in the transduction mechanism.",
+    "subject": "NDGA",
+    "object": "NF-kappaB",
+    "correlation": "negative",
+    "llm_reasoning": "The sentence states that NDGA \"could strongly reduce\" NF-kappaB translocation. The word \"could\" introduces a degree of hedging or expresses potential/ability rather than an unequivocal direct statement of fact. While \"strongly reduce\" indicates a significant effect, the modal verb \"could\" aligns with the examples for \"Probable\" certainty, such as \"may\" or \"could\". It suggests the relation is supported but not declared as an absolute, unhedged fact."
+  },
+  {
+    "gold_label": "Certain",
+    "predicted_label": "Doubtful",
+    "clue_sentence": "In contrast, neither ascorbate nor AZT affected NF-kappa B activity under all three induction conditions in the ACH-2 cell line.",
+    "subject": "H2O2",
+    "object": "NF-kappaB",
+    "correlation": "positive",
+    "llm_reasoning": "The clue sentence discusses the effect of \"ascorbate\" and \"AZT\" on \"NF-kappa B activity\", explicitly stating that they \"neither affected\" it. However, the requested subject of the relation is \"H2O2\", which is not mentioned anywhere in the sentence in relation to NF-kappaB. Therefore, the sentence provides no information, neither positive nor negative, regarding the specified relation between H2O2 and NF-kappaB. This absence of information about the target relation makes the certainty \"Doubtful\"."
+  },
+  {
+    "gold_label": "Certain",
+    "predicted_label": "Doubtful",
+    "clue_sentence": "In contrast, neither ascorbate nor AZT affected NF-kappa B activity under all three induction conditions in the ACH-2 cell line.",
+    "subject": "PMA",
+    "object": "NF-kappaB",
+    "correlation": "positive",
+    "llm_reasoning": "The clue sentence states that \"neither ascorbate nor AZT affected NF-kappa B activity.\" It does not mention \"PMA\", which is the specified subject of the relation. Therefore, the sentence provides no information or commitment regarding a correlation (positive or otherwise) between PMA and NF-kappaB activity. Without any evidence in the sentence, the existence of this correlation, as inferred from this sentence, remains doubtful."
+  },
+  {
+    "gold_label": "Certain",
+    "predicted_label": "Doubtful",
+    "clue_sentence": "Investigating cytokines known to affect B cell differentiation, we have recently shown that IL-6 production is augmented by RA.",
+    "subject": "RA",
+    "object": "IL-2",
+    "correlation": "positive",
+    "llm_reasoning": "The clue sentence states, \"we have recently shown that IL-6 production is augmented by RA.\" This sentence establishes a positive correlation between RA and IL-6. However, the requested object is IL-2, not IL-6. Since the sentence does not mention IL-2 in relation to RA, it provides no information about the correlation between RA and IL-2. Therefore, based on this sentence alone, the certainty of a positive correlation between RA and IL-2 is doubtful."
+  },
+  {
+    "gold_label": "Probable",
+    "predicted_label": "Certain",
+    "clue_sentence": "We show that in parental K562 cells, the HSF2-alpha isoform is predominantly expressed and HSF2 can be activated upon hemin treatment.",
+    "subject": "Hemin",
+    "object": "HSF2",
+    "correlation": "positive",
+    "llm_reasoning": "The sentence uses the phrase \"We show that\", which is a strong indicator of a direct experimental finding. Although \"can be activated\" implies potential rather than a definite, always-occurring event, when combined with \"We show that\", it means the authors have experimentally demonstrated or observed this potential or capability. This constitutes a direct finding from their work."
+  },
+  {
+    "gold_label": "Probable",
+    "predicted_label": "Certain",
+    "clue_sentence": "Chronic steroid therapy was able to deplete the T cell products IL-2 and IFN-gamma, whereas the activation of tissue-infiltrating macrophages was only partially affected.",
+    "subject": "Steroid",
+    "object": "IL-2",
+    "correlation": "negative",
+    "llm_reasoning": "The sentence uses the phrase \"was able to deplete\", which indicates a direct observed effect of chronic steroid therapy on IL-2 levels. This language states the relation as an experimental finding rather than a hypothesis or speculation. It does not use hedging terms."
+  },
+  {
+    "gold_label": "Probable",
+    "predicted_label": "Certain",
+    "clue_sentence": "Chronic steroid therapy was able to deplete the T cell products IL-2 and IFN-gamma, whereas the activation of tissue-infiltrating macrophages was only partially affected.",
+    "subject": "Steroid",
+    "object": "IFN-gamma",
+    "correlation": "negative",
+    "llm_reasoning": "The sentence uses the phrase \"was able to deplete,\" which indicates a direct and observed effect of steroid therapy on IFN-gamma levels. This language expresses a factual finding or an established capability, leaving no room for speculation or mild hedging. Therefore, the certainty is high."
+  },
+  {
+    "gold_label": "Probable",
+    "predicted_label": "Certain",
+    "clue_sentence": "Although IL-2Rbeta is constitutively expressed by lymphocytes, its expression can be further induced by a number of stimuli, including phorbol 12-myristate 13-acetate (PMA).",
+    "subject": "PMA",
+    "object": "CD25",
+    "correlation": "positive",
+    "llm_reasoning": "The sentence states that the expression of IL-2Rbeta \"can be further induced by a number of stimuli, including phorbol 12-myristate 13-acetate (PMA)\". The phrase \"can be induced by\" in this context describes an established capability or a known phenomenon, rather than a mere possibility or a hypothesis. It presents PMA as one of the stimuli that causes this induction. This language is strong and declarative, indicating a direct finding or an established fact."
+  },
+  {
+    "gold_label": "Certain",
+    "predicted_label": "Probable",
+    "clue_sentence": "Activation of NF-kappa B can be inhibited in vivo by treatment with antioxidants, corticosteroids, and the induction of endotoxin tolerance.",
+    "subject": "Corticosteroids",
+    "object": "NF-kappaB",
+    "correlation": "negative",
+    "llm_reasoning": "The sentence states that activation of NF-kappa B \"can be inhibited\" by treatment with corticosteroids. The phrase \"can be inhibited\" indicates a potential or capability for inhibition, which serves as a mild qualification or hedging compared to a direct statement like \"is inhibited\" or \"inhibits\". This language suggests the relation is probable rather than certain or doubtful."
+  },
+  {
+    "gold_label": "Probable",
+    "predicted_label": "Certain",
+    "clue_sentence": "Neutrophils pretreated with NH2Cl (30-50 microM) showed a marked decrease in the respiratory burst activity induced by phorbol 12-myristate 13-acetate (PMA), which is a potent PKC activator.",
+    "subject": "PMA",
+    "object": "PKC",
+    "correlation": "positive",
+    "llm_reasoning": "The sentence explicitly states that PMA \"is a potent PKC activator\". The word \"is\" presents this as a direct and established fact, without any hedging or speculative language. The term \"potent activator\" further strengthens this assertion."
+  },
+  {
+    "gold_label": "Probable",
+    "predicted_label": "Certain",
+    "clue_sentence": "Accordingly, electrophoretic mobility shift assays (EMSAs) indicated that pyrrolidine DTC (PDTC) prevented NF-kappaB, and NFAT DNA-binding activity in T cells stimulated with either phorbol myristate acetate plus ionophore or antibodies against the CD3-T-cell receptor complex and simultaneously activated the binding of AP-1.",
+    "subject": "PDTC",
+    "object": "NF-kappaB",
+    "correlation": "negative",
+    "llm_reasoning": "The sentence states that EMSAs \"indicated that PDTC prevented NF-kappaB ... DNA-binding activity\". The phrase \"indicated that\" reports a direct experimental finding, and \"prevented\" is a strong, definitive verb describing the action, leaving little room for doubt or speculation within the context of the experiment described."
+  },
+  {
+    "gold_label": "Probable",
+    "predicted_label": "Certain",
+    "clue_sentence": "Accordingly, electrophoretic mobility shift assays (EMSAs) indicated that pyrrolidine DTC (PDTC) prevented NF-kappaB, and NFAT DNA-binding activity in T cells stimulated with either phorbol myristate acetate plus ionophore or antibodies against the CD3-T-cell receptor complex and simultaneously activated the binding of AP-1.",
+    "subject": "PDTC",
+    "object": "AP-1",
+    "correlation": "positive",
+    "llm_reasoning": "The sentence states that Electrophoretic Mobility Shift Assays (EMSAs) \"indicated that PDTC ... simultaneously activated the binding of AP-1.\" The verb \"activated\" is a strong, direct term indicating a clear experimental finding of a positive effect, aligning with language typically associated with 'Certain' claims (e.g., \"causes,\" \"results in,\" \"increased\"). While \"indicated that\" might sometimes be milder, in the context of describing a direct experimental outcome, especially with a strong action verb like \"activated,\" it signifies a factual observation rather than a hypothesis or speculation."
+  },
+  {
+    "gold_label": "Certain",
+    "predicted_label": "Doubtful",
+    "clue_sentence": "PURPOSE: To demonstrate that leukocyte adhesion to cultured corneal endothelial cells is mediated by the CD18 antigen, and to determine whether dexamethasone directly suppresses adhesion by inhibiting activation of nuclear factor kappa B (NFkappaB).",
+    "subject": "Dexamethasone",
+    "object": "NF-kappaB",
+    "correlation": "negative",
+    "llm_reasoning": "The sentence states the *purpose* of the study is \"to determine whether dexamethasone directly suppresses adhesion by inhibiting activation of nuclear factor kappa B (NFkappaB).\" The phrase \"to determine whether\" indicates that the relation is being investigated as a hypothesis or possibility, not presented as an established fact or finding. This expresses explicit uncertainty."
+  },
+  {
+    "gold_label": "Certain",
+    "predicted_label": "Doubtful",
+    "clue_sentence": "This activation of NF-kappa B was inhibited by the antioxidant and H2O2 scavenger pyrrolidine dithiocarbamate and the proteasome inhibitor PSI.",
+    "subject": "oxLDL",
+    "object": "NF-kappaB",
+    "correlation": "positive",
+    "llm_reasoning": "The target relation is 'oxLDL positive correlation NF-kappaB'. The provided sentence states that \"This activation of NF-kappa B was inhibited by the antioxidant and H2O2 scavenger pyrrolidine dithiocarbamate and the proteasome inhibitor PSI.\" The subject entity, 'oxLDL', is not mentioned anywhere in this sentence. The sentence refers to \"This activation of NF-kappa B\", implying that the activation by a specific entity (presumably oxLDL from prior context, but not stated here) has already been established. However, this sentence itself does not describe or confirm any correlation (positive or negative) between oxLDL and NF-kappaB. Since the subject of the relation is entirely absent from the sentence, the sentence provides no evidence for the stated correlation. Therefore, it is doubtful that this sentence supports the specified relation."
+  },
+  {
+    "gold_label": "Doubtful",
+    "predicted_label": "Probable",
+    "clue_sentence": "Additionally, proposed pathways of NF-kappaB activation have been based on indirect evidence provided by experiments which used antioxidants to inhibit active NF-kappaB formation.",
+    "subject": "Antioxidants",
+    "object": "NF-kappaB",
+    "correlation": "negative",
+    "llm_reasoning": "The sentence states that the evidence for proposed pathways is \"indirect\" and is \"provided by experiments which used antioxidants to inhibit active NF-kappaB formation.\" While the experiments themselves might have shown inhibition, the overall framing that this provides \"indirect evidence\" for a pathway introduces a qualification. This suggests the relation (antioxidants inhibit NF-kappaB) is supported by findings but is not presented as an established, direct fact without hedging. Therefore, it leans towards probable rather than certain."
+  },
+  {
+    "gold_label": "Certain",
+    "predicted_label": "Doubtful",
+    "clue_sentence": "Elucidation of the mechanism involved in this inhibition of IgE production shows that epsilon germline transcription is decreased by RA, whereas production of interferon-gamma (IFN-gamma) was not enhanced in the presence of RA.",
+    "subject": "RA",
+    "object": "IFN-gamma",
+    "correlation": "positive",
+    "llm_reasoning": "The clue sentence explicitly states that the production of interferon-gamma (IFN-gamma) \"was not enhanced in the presence of RA.\" This is a direct finding that contradicts the idea of a positive correlation between RA and IFN-gamma. Since the sentence definitively states the opposite of a positive correlation, the certainty that a positive correlation exists is doubtful."
+  }
+]

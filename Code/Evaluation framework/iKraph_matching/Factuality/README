@@ -1,0 +1,84 @@
+# Files Overview
+
+## **Aggregated_PubMedRelList.json**
+
+This file represents a partial knowledge graph, containing relations in the form of a Python dictionary. Each entry describes a relationship between two entities, including correlation and direction.
+
+### **Key Format**
+`ent1.ent2.correlationType.relationDirection`
+
+- **ent1, ent2**: `biokdeid` identifiers of the two nodes (entities) involved in the relation.
+- **correlationType**: Indicates the type of correlation:
+  - `0`: Negative correlation
+  - `2`: Positive correlation
+- **relationDirection**: Specifies the direction of the relation:
+  - `12`: From `ent1` to `ent2`
+  - `21`: From `ent2` to `ent1`
+
+This structured format allows efficient representation and traversal of entity relations within the knowledge graph.
+
+---
+
+## **NER_ID_dict_cap_final.json**
+
+This file contains detailed metadata about the nodes (entities) present in the `Aggregated_PubMedRelList.json` knowledge graph.
+
+### **Key Fields**
+- **type**: The category of the entity (e.g., `Chemical`, `Gene`, `Disease`).
+- **subtype**: Additional classification details, if available.
+- **id**: Entity-specific identifier, if applicable.
+- **biokdeid**: A unique identifier linking the entity to the knowledge graph.
+- **species**: A list of associated species, if relevant.
+- **official name**: The formal name of the entity.
+- **common name**: The commonly used name of the entity.
+
+This file provides essential information for understanding and contextualizing the entities included in the knowledge graph.
+
+---
+
+## **GeneEntities.json**
+
+This file contains metadata for entities classified as `Gene`, extracted from `NER_ID_dict_cap_final.json`.
+
+---
+
+## **ChemEntities.json**
+
+This file contains metadata for entities classified as `Chemical`, extracted from `NER_ID_dict_cap_final.json`.
+
+---
+
+## **DrugEntities.json**
+
+This file contains metadata for entities classified as `Drug`, extracted from `NER_ID_dict_cap_final.json`.
+
+---
+
+## **DiseaseEntities.json**
+
+This file contains metadata for entities classified as `Disease`, extracted from `NER_ID_dict_cap_final.json`.
+
+---
+
+## **covid_drug_with_validID_underClinicTrial.json**
+
+This file contains information about drugs related to COVID-19 that are under clinical trials. Each entry includes details such as the name and associated date.
+
+---
+
+## **DBRelations.json**
+
+This file contains relationships extracted from external databases in the form of a Python dictionary. Each key-value pair describes a relationship, including its source and metadata.
+
+### **Key Format**
+`ent1.ent2.correlationType.relationDirection`
+
+### **Value Format**
+```json
+[
+  "source",   // Database source of the relation (e.g., "Hetionet")
+  "probability", // Calibrated probability of the relationship (e.g., 0.9)
+  "score",     // Calibrated score of the relationship (e.g., 1)
+  "Time"   // NA for all data points since time information is not available from external databases
+]
+```
